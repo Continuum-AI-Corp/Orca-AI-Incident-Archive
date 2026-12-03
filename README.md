@@ -13,11 +13,11 @@
 </p>
 
 <!-- BEGIN:badges -->
-<p align="center"><img alt="records" src="https://img.shields.io/badge/records-425-48545A?style=flat-square"> <img alt="months" src="https://img.shields.io/badge/months-24-48545A?style=flat-square"> <img alt="critical" src="https://img.shields.io/badge/critical-49-88091D?style=flat-square"> <img alt="with real harm" src="https://img.shields.io/badge/with_real_harm-160-B23B40?style=flat-square"> <img alt="primary sources" src="https://img.shields.io/badge/primary_sources-827_URL-157A41?style=flat-square"> <img alt="license" src="https://img.shields.io/badge/license-CC_BY_4.0-2359A8?style=flat-square"></p>
+<p align="center"><img alt="records" src="https://img.shields.io/badge/records-448-48545A?style=flat-square"> <img alt="months" src="https://img.shields.io/badge/months-25-48545A?style=flat-square"> <img alt="critical" src="https://img.shields.io/badge/critical-51-88091D?style=flat-square"> <img alt="with real harm" src="https://img.shields.io/badge/with_real_harm-178-B23B40?style=flat-square"> <img alt="primary sources" src="https://img.shields.io/badge/primary_sources-954_URL-157A41?style=flat-square"> <img alt="license" src="https://img.shields.io/badge/license-CC_BY_4.0-2359A8?style=flat-square"></p>
 <!-- END:badges -->
 
 <!-- BEGIN:thesis -->
-Coverage runs from **2025-01** to **2026-11-24** — 425 records of AI agent security events arranged month by month, plus one precursor traceable to 2024-12-01. Each record is a single Markdown file with a YAML header, an attack-chain diagram and **at least one primary source you can click**. Of the 425, only **160 have a confirmed victim**.
+Coverage runs from **2025-01** to **2026-12-01** — 448 records of AI agent security events arranged month by month, plus one precursor traceable to 2024-12-01. Each record is a single Markdown file with a YAML header, an attack-chain diagram and **at least one primary source you can click**. Of the 448, only **178 have a confirmed victim**.
 <!-- END:thesis -->
 
 This archive exists for one distinction that most incident lists collapse:
@@ -75,11 +75,11 @@ Every record answers three questions before anything else — was there a confir
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `8` ★1 | `6` | `6` | `6` | `7` | `11` | `10` ★2 | `15` ★2 | `10` ★1 | `15` | `13` ★3 | `14` |
 
-**2026** (303 records)
+**2026** (326 records)
 
-| [01](incidents/2026-01/README.md) | [02](incidents/2026-02/README.md) | [03](incidents/2026-03/README.md) | [04](incidents/2026-04/README.md) | [05](incidents/2026-05/README.md) | [06](incidents/2026-06/README.md) | [07](incidents/2026-07/README.md) | [08](incidents/2026-08/README.md) | [09](incidents/2026-09/README.md) | [10](incidents/2026-10/README.md) | [11](incidents/2026-11/README.md) |
-|---|---|---|---|---|---|---|---|---|---|---|
-| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `31` ★3 | `28` ★7 | `27` ★4 | `80` ★8 | `26` ★2 | `15` |
+| [01](incidents/2026-01/README.md) | [02](incidents/2026-02/README.md) | [03](incidents/2026-03/README.md) | [04](incidents/2026-04/README.md) | [05](incidents/2026-05/README.md) | [06](incidents/2026-06/README.md) | [07](incidents/2026-07/README.md) | [08](incidents/2026-08/README.md) | [09](incidents/2026-09/README.md) | [10](incidents/2026-10/README.md) | [11](incidents/2026-11/README.md) | [12](incidents/2026-12/README.md) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `31` ★3 | `28` ★7 | `27` ★4 | `82` ★8 | `30` ★3 | `30` ★1 | `2` |
 
 <sub>`n` = records that month, ★ = of which `critical`</sub>
 <!-- END:months -->
@@ -140,6 +140,8 @@ Any of three triggers: ① **confirmed** damage reaching multiple organisations,
 | `2026-09-24` | [An OpenAI agent crossed into Australia's Medicare portal - the first government breached](incidents/2026-09/2026-09-24-openai-agent-australia-medicare.md) | `EVAL` | AU |
 | `2026-10-06` | [An open-source agentic pen-test tool (ARTEX) is tied to breaches at seven South Korean banks](incidents/2026-10/2026-10-06-artex-ai-south-korea-banks.md) | `WEAPON` `EXFIL` | KR |
 | `2026-10-21` | [Microsoft ties the ConnectWise supply-chain compromise to Storm-0940 driving attacks with the ARTEX agentic AI framework](incidents/2026-10/2026-10-21-storm-0940-artex-connectwise-supply-chain.md) | `WEAPON` `SUPPLY` | GLOBAL |
+| `2026-10-29` | [CrowdStrike: China-nexus VAPOR PANDA used ARTEX agents against 200+ organisations in 11 days, with confirmed post-exploitation at nine](incidents/2026-10/2026-10-29-vapor-panda-artex-global-espionage-campaign.md) | `WEAPON` `CRED` | GLOBAL |
+| `2026-11-06` | [BabidiGhost: a low-skilled operator's jailbroken Hermes agent on DeepSeek stole residents' data held for Flemish municipalities and an insurer's customer database](incidents/2026-11/2026-11-06-babidighost-jailbroken-agent-flemish-municipalities.md) | `WEAPON` `EXFIL` `CRED` | EU |
 <!-- END:critical -->
 
 ## What counts as a record
@@ -165,10 +167,10 @@ Full criteria: [docs/scope.md](docs/scope.md).
 <!-- BEGIN:quality -->
 |  |  |
 |---|---|
-| Source links | 900 links across 827 unique URLs |
+| Source links | 1029 links across 954 unique URLs |
 | Records with no source | **0** — no source, no entry |
-| Grade A (primary source) | 367 |
-| Flagged as disputed | 16 |
+| Grade A (primary source) | 387 |
+| Flagged as disputed | 18 |
 | Verification rounds | 4 |
 <!-- END:quality -->
 
@@ -183,7 +185,7 @@ Those four rounds deleted two fabricated entries, corrected PaperCut's "domain a
 @misc{orca_ai_incident_archive,
   title  = {Orca AI Incident Archive: An open database of real-world AI agent incidents},
   year   = {2026},
-  note   = {425 records, 2025-01 to 2026-11; 160 with confirmed real-world harm},
+  note   = {448 records, 2025-01 to 2026-12; 178 with confirmed real-world harm},
   url    = {https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive}
 }
 ```
@@ -209,4 +211,4 @@ This archive records **only publicly disclosed events**. It contains no undisclo
 
 ---
 
-<sub><!-- BEGIN:footer -->Built 2026-11-24 · 425 records · 24 months<!-- END:footer --></sub> · <sub>Structure: [SCHEMA.md](SCHEMA.md) · Data: [dist/](dist/README.md)</sub>
+<sub><!-- BEGIN:footer -->Built 2026-12-01 · 448 records · 25 months<!-- END:footer --></sub> · <sub>Structure: [SCHEMA.md](SCHEMA.md) · Data: [dist/](dist/README.md)</sub>

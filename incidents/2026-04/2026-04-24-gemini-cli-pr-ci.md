@@ -21,32 +21,32 @@ ai_involvement: confirmed
 region: [GLOBAL]
 
 summary: |
-  Google advisory **GHSA-wpqr-6v78-jr5g**, **CVSS 3.1 score 10.0**, **no CVE assigned**. Two design gaps combine: (1) **headless mode automatically trusts any workspace directory it processes** — a malicious `.gemini/` config is loaded without user consent; (2) **`--yolo` mode ignores the fine-grained tool allowlist** — a prompt injection can invoke arbitrary shell commands.
+  Google advisory **GHSA-wpqr-6v78-jr5g**, **CVSS 3.1 score 10.0**, **CVE-2026-12537** (assigned later; NVD published 2026-06-24). Two design gaps combine: (1) **headless mode automatically trusts any workspace directory it processes** — a malicious `.gemini/` config is loaded without user consent; (2) **`--yolo` mode ignores the fine-grained tool allowlist** — a prompt injection can invoke arbitrary shell commands.
   Result: **an unprivileged outsider (say, a contributor submitting a PR) can execute commands on the CI runner before the Gemini sandbox initialises**, obtaining secrets, credentials and source code from the workflow environment. Fixed in: `@google/gemini-cli` v0.39.1+ (preview line v0.40.0-preview.3), `google-github-actions/run-gemini-cli` v0.1.22+
 
 
 summary_zh: |
-  Google 公告 **GHSA-wpqr-6v78-jr5g**，**CVSS 3.1 满分 10.0**，**未分配 CVE 编号**。两个设计缺口叠加：① **headless 模式自动信任它处理的任何工作区目录** —— 恶意 `.gemini/` 配置无需用户同意即被加载 ② **`--yolo` 模式无视细粒度工具白名单** —— 提示注入可调起任意 shell 命令。
+  Google 公告 **GHSA-wpqr-6v78-jr5g**，**CVSS 3.1 满分 10.0**，**CVE-2026-12537**（后来分配，NVD 于 2026-06-24 发布）。两个设计缺口叠加：① **headless 模式自动信任它处理的任何工作区目录** —— 恶意 `.gemini/` 配置无需用户同意即被加载 ② **`--yolo` 模式无视细粒度工具白名单** —— 提示注入可调起任意 shell 命令。
   结果：**一个无特权的外部人员（比如提交 PR 的贡献者）就能在 Gemini 沙箱初始化之前于 CI runner 上执行命令**，拿到工作流环境中的密钥、凭据与源码。修复版本：`@google/gemini-cli` v0.39.1+（预览线 v0.40.0-preview.3）、`google-github-actions/run-gemini-cli` v0.1.22+
 
 summary_ja: |
-  Googleアドバイザリ**GHSA-wpqr-6v78-jr5g**、**CVSS 3.1スコア10.0**、**CVE未割り当て**。2つの設計上のギャップが組み合わさる：(1) **ヘッドレスモードが処理するあらゆるワークスペースディレクトリを自動的に信頼する**——悪性の`.gemini/`設定がユーザーの同意なしに読み込まれる。(2) **`--yolo`モードが細粒度のツール許可リストを無視する**——プロンプトインジェクションで任意のシェルコマンドを起動できる。
+  Googleアドバイザリ**GHSA-wpqr-6v78-jr5g**、**CVSS 3.1スコア10.0**、**CVE-2026-12537**（後に割り当て、NVDは2026-06-24に公開）。2つの設計上のギャップが組み合わさる：(1) **ヘッドレスモードが処理するあらゆるワークスペースディレクトリを自動的に信頼する**——悪性の`.gemini/`設定がユーザーの同意なしに読み込まれる。(2) **`--yolo`モードが細粒度のツール許可リストを無視する**——プロンプトインジェクションで任意のシェルコマンドを起動できる。
   結果：**非特権の外部者（例えばPRを提出するコントリビューター）が、Geminiサンドボックスの初期化前にCIランナー上でコマンドを実行**し、ワークフロー環境からシークレット、認証情報、ソースコードを取得できる。修正：`@google/gemini-cli` v0.39.1以降（プレビュー系はv0.40.0-preview.3）、`google-github-actions/run-gemini-cli` v0.1.22以降
 
 summary_ko: |
-  Google 권고 **GHSA-wpqr-6v78-jr5g**, **CVSS 3.1 점수 10.0**, **CVE 미부여**. 두 가지 설계 공백이 결합한다: (1) **헤드리스 모드가 처리하는 모든 워크스페이스 디렉터리를 자동으로 신뢰**해 사용자 동의 없이 악성 `.gemini/` 설정이 로드된다. (2) **`--yolo` 모드가 세분화된 도구 허용 목록을 무시**해 프롬프트 인젝션으로 임의 셸 명령을 호출할 수 있다.
+  Google 권고 **GHSA-wpqr-6v78-jr5g**, **CVSS 3.1 점수 10.0**, **CVE-2026-12537**(이후 부여, NVD 2026-06-24 공개). 두 가지 설계 공백이 결합한다: (1) **헤드리스 모드가 처리하는 모든 워크스페이스 디렉터리를 자동으로 신뢰**해 사용자 동의 없이 악성 `.gemini/` 설정이 로드된다. (2) **`--yolo` 모드가 세분화된 도구 허용 목록을 무시**해 프롬프트 인젝션으로 임의 셸 명령을 호출할 수 있다.
   결과: **권한 없는 외부인(예: PR을 제출한 기여자)이 Gemini 샌드박스가 초기화되기 전에 CI 러너에서 명령을 실행**해 워크플로 환경의 비밀 정보, 자격 증명, 소스 코드를 얻을 수 있다. 수정 버전: `@google/gemini-cli` v0.39.1+(프리뷰 라인 v0.40.0-preview.3), `google-github-actions/run-gemini-cli` v0.1.22+
 
 summary_de: |
-  Google-Meldung **GHSA-wpqr-6v78-jr5g**, **CVSS-3.1-Score 10.0**, **keine CVE vergeben**. Zwei Designlücken greifen ineinander: (1) **Der Headless-Modus vertraut automatisch jedem Workspace-Verzeichnis, das er verarbeitet** — eine bösartige `.gemini/`-Konfiguration wird ohne Zustimmung des Nutzers geladen; (2) **Der `--yolo`-Modus ignoriert die feinkörnige Tool-Positivliste** — eine Prompt-Injection kann beliebige Shell-Befehle aufrufen.
+  Google-Meldung **GHSA-wpqr-6v78-jr5g**, **CVSS-3.1-Score 10.0**, **CVE-2026-12537** (später vergeben; NVD-Veröffentlichung 2026-06-24). Zwei Designlücken greifen ineinander: (1) **Der Headless-Modus vertraut automatisch jedem Workspace-Verzeichnis, das er verarbeitet** — eine bösartige `.gemini/`-Konfiguration wird ohne Zustimmung des Nutzers geladen; (2) **Der `--yolo`-Modus ignoriert die feinkörnige Tool-Positivliste** — eine Prompt-Injection kann beliebige Shell-Befehle aufrufen.
   Ergebnis: **Ein nicht privilegierter Außenstehender (etwa ein Contributor, der einen PR einreicht) kann Befehle auf dem CI-Runner ausführen, bevor die Gemini-Sandbox initialisiert wird**, und so Secrets, Zugangsdaten und Quellcode aus der Workflow-Umgebung erlangen. Behoben in: `@google/gemini-cli` v0.39.1+ (Preview-Linie v0.40.0-preview.3), `google-github-actions/run-gemini-cli` v0.1.22+
 
 summary_fr: |
-  Avis Google **GHSA-wpqr-6v78-jr5g**, **score CVSS 3.1 de 10.0**, **aucun CVE attribué**. Deux lacunes de conception se combinent : (1) **le mode headless fait automatiquement confiance à tout répertoire d'espace de travail qu'il traite** — une configuration `.gemini/` malveillante est chargée sans consentement de l'utilisateur ; (2) **le mode `--yolo` ignore la liste blanche fine d'outils** — une injection de prompt peut invoquer des commandes shell arbitraires.
+  Avis Google **GHSA-wpqr-6v78-jr5g**, **score CVSS 3.1 de 10.0**, **CVE-2026-12537** (attribué ultérieurement ; publié par la NVD le 2026-06-24). Deux lacunes de conception se combinent : (1) **le mode headless fait automatiquement confiance à tout répertoire d'espace de travail qu'il traite** — une configuration `.gemini/` malveillante est chargée sans consentement de l'utilisateur ; (2) **le mode `--yolo` ignore la liste blanche fine d'outils** — une injection de prompt peut invoquer des commandes shell arbitraires.
   Résultat : **un outsider non privilégié (par exemple un contributeur soumettant une PR) peut exécuter des commandes sur le runner de CI avant l'initialisation du bac à sable Gemini**, obtenant des secrets, des identifiants et du code source de l'environnement du workflow. Corrigé dans : `@google/gemini-cli` v0.39.1+ (ligne preview v0.40.0-preview.3), `google-github-actions/run-gemini-cli` v0.1.22+
 
 summary_es: |
-  Aviso de Google **GHSA-wpqr-6v78-jr5g**, **puntuación CVSS 3.1 de 10.0**, **sin CVE asignado**. Se combinan dos fallos de diseño: (1) **el modo headless confía automáticamente en cualquier directorio de espacio de trabajo que procesa** — se carga una configuración `.gemini/` maliciosa sin consentimiento del usuario; (2) **el modo `--yolo` ignora la lista detallada de herramientas permitidas** — una inyección de prompt puede invocar comandos de shell arbitrarios.
+  Aviso de Google **GHSA-wpqr-6v78-jr5g**, **puntuación CVSS 3.1 de 10.0**, **CVE-2026-12537** (asignado posteriormente; publicado por la NVD el 2026-06-24). Se combinan dos fallos de diseño: (1) **el modo headless confía automáticamente en cualquier directorio de espacio de trabajo que procesa** — se carga una configuración `.gemini/` maliciosa sin consentimiento del usuario; (2) **el modo `--yolo` ignora la lista detallada de herramientas permitidas** — una inyección de prompt puede invocar comandos de shell arbitrarios.
   Resultado: **un externo sin privilegios (por ejemplo, un colaborador que envía un PR) puede ejecutar comandos en el runner de CI antes de que se inicialice el sandbox de Gemini**, obteniendo secretos, credenciales y código fuente del entorno del flujo de trabajo. Corregido en: `@google/gemini-cli` v0.39.1+ (línea preview v0.40.0-preview.3), `google-github-actions/run-gemini-cli` v0.1.22+
 
 sources:
@@ -56,6 +56,8 @@ sources:
     label: HackRead
   - url: https://labs.cloudsecurityalliance.org/research/csa-research-note-gemini-cli-rce-cvss10-ai-tool-security-202/
     label: CSA
+  - url: https://github.com/advisories/GHSA-wpqr-6v78-jr5g
+    label: GitHub Advisory Database (GHSA-wpqr-6v78-jr5g, linked to CVE-2026-12537)
 
 disputed: false
 landmark: true
@@ -69,7 +71,7 @@ scan_ref: "SCAN.md §6 2026-04"
 
 ## Summary
 
-Google advisory **GHSA-wpqr-6v78-jr5g**, **CVSS 3.1 score 10.0**, **no CVE assigned**. Two design gaps combine: (1) **headless mode automatically trusts any workspace directory it processes** — a malicious `.gemini/` config is loaded without user consent; (2) **`--yolo` mode ignores the fine-grained tool allowlist** — a prompt injection can invoke arbitrary shell commands.
+Google advisory **GHSA-wpqr-6v78-jr5g**, **CVSS 3.1 score 10.0**, **CVE-2026-12537** (assigned later; NVD published 2026-06-24). Two design gaps combine: (1) **headless mode automatically trusts any workspace directory it processes** — a malicious `.gemini/` config is loaded without user consent; (2) **`--yolo` mode ignores the fine-grained tool allowlist** — a prompt injection can invoke arbitrary shell commands.
 
 Result: **an unprivileged outsider (say, a contributor submitting a PR) can execute commands on the CI runner before the Gemini sandbox initialises**, obtaining secrets, credentials and source code from the workflow environment. Fixed in: `@google/gemini-cli` v0.39.1+ (preview line v0.40.0-preview.3), `google-github-actions/run-gemini-cli` v0.1.22+
 
@@ -94,6 +96,7 @@ flowchart LR
 | 1 | THN | <https://thehackernews.com/2026/04/google-fixes-cvss-10-gemini-cli-ci-rce.html> |
 | 2 | HackRead | <https://hackread.com/google-cvss-10-gemini-cli-vulnerability-github-rce/> |
 | 3 | CSA | <https://labs.cloudsecurityalliance.org/research/csa-research-note-gemini-cli-rce-cvss10-ai-tool-security-202/> |
+| 4 | GitHub Advisory Database (GHSA-wpqr-6v78-jr5g, linked to CVE-2026-12537) | <https://github.com/advisories/GHSA-wpqr-6v78-jr5g> |
 
 ## Metadata
 

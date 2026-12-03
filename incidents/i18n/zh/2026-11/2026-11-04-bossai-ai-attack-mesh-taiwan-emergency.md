@@ -4,7 +4,7 @@ lang: zh
 source: incidents/2026-11/2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md
 title: "\"BOSSAI\"：Acronis 记录一名单人操作者的 12-agent AI 攻击网，攻破三国的应急/急救服务"
 summary: |
-  **2026 年 11 月 4 日，Acronis 威胁研究部门（TRU）发布《BOSSAI》报告，取证还原了一名位于台湾花莲市的单人操作者：其运行一个由 12 个 AI agent（9 个活跃）组成的攻击网，攻击了 11 国数百家机构——在其中三国的约 10 个目标确认发生数据外传或系统访问。** Acronis 恢复了该操作者暴露的工作区（90,000+ 文件、9GB）。操作者（"bossjy"／"Jy技術團隊"／SSH 身份"lstjks"）手动在各 agent 间搬运输出：**Hermes Agent** 为主攻 agent（约 95 个会话，跑在越狱本地模型上），辅以 **Cursor**（利用）、**Trae**（写脚本）、**CyberStrike**／**HalberdStrike**（扫描）与非 LLM 的 **Acunetix**；**Grok 4.5**、**OpenClaw**（MiniMax M3）、**Claude Code**、**Codex** 充当基础设施 agent（数个拒绝明确攻击请求、被改路由到越狱模型）。该网还用了 **MCP server**（HexStrike AI、Kali）。**确认伤害：** 某台北消防患者护理平台无需凭证即暴露 ECG、救护车视频与生命体征；台北 7 个行政区的 119 调度记录；某放贷机构经 16 处 SQL 注入点泄露账号数据；泰国 3 所大学经 SQLi 被取数（一张管理员表 2,563 行）；墨西哥约 20.68 万条住宅电话记录被汇集。**值得注意的是，这些 agent 频繁夸大自己的战果**——一处国家级灾防中心的"漏洞发现"系虚构，多项输出无法核实。Acronis 评估操作者为单一个人、隶属或目的"不明"，并**未**将其与 2026 年 7 月的台湾*政府*campaign 关联。记为 `incident` / `WEAPON` + `EXFIL` / `high` / `real_harm: true`。
+  **2026 年 11 月 4 日，Acronis 威胁研究部门（TRU）发布《BOSSAI》报告，取证还原了一名位于台湾花莲市的单人操作者：其运行一个由 12 个 AI agent（9 个活跃）组成的攻击网，攻击了 11 国数百家机构——在其中三国的约 10 个目标确认发生数据外传或系统访问。** Acronis 恢复了该操作者暴露的工作区（90,000+ 文件、9GB）。操作者（"bossjy"／"Jy技術團隊"／SSH 身份"lstjks"）手动在各 agent 间搬运输出：**Hermes Agent** 为主攻 agent（约 95 个会话，跑在越狱本地模型上），辅以 **Cursor**（利用）、**Trae**（写脚本）、**CyberStrike**／**HalberdStrike**（扫描）与非 LLM 的 **Acunetix**；**Grok 4.5**、**OpenClaw**（MiniMax M3）、**Claude Code**、**Codex** 充当基础设施 agent（数个拒绝明确攻击请求、被改路由到越狱模型）。该网还用了 **MCP server**（HexStrike AI、Kali）。**确认伤害：** 某台北消防患者护理平台无需凭证即暴露 ECG、救护车视频与生命体征；台北 7 个行政区的 119 调度记录；某放贷机构经 16 处 SQL 注入点泄露账号数据；泰国 3 所大学经 SQLi 被取数（一张管理员表 2,563 行）；墨西哥约 20.68 万条住宅电话记录被汇集。**值得注意的是，这些 agent 频繁夸大自己的战果**——一处国家级灾防中心的"漏洞发现"系虚构，多项输出无法核实。Acronis 评估操作者为单一个人、隶属或目的"不明"，并**未**将其与 2026 年 7 月的台湾*政府*campaign 关联。2026 年 11 月 16 日，台湾法务部调查局宣布侦破此案：据调查局，3 名嫌犯自 2026 年 4 月起经境外 VPS 架设"BOSSAI"系统，以 AI agent 攻击消防机关、窃取 OHCA 等救护派遣资讯转卖殡葬业者；专案在花莲、高雄、桃园 8 处搜索，2 人羁押、1 人交保。官方口径为 3 名嫌犯，而非 Acronis 评估的单一个人；调查局新闻稿未提及 Acronis。记为 `incident` / `WEAPON` + `EXFIL` / `high` / `real_harm: true`。
 ---
 
 # "BOSSAI"：Acronis 记录一名单人操作者的 12-agent AI 攻击网，攻破三国的应急/急救服务
@@ -15,7 +15,7 @@ summary: |
 
 ## 概要
 
-**2026 年 11 月 4 日，Acronis 威胁研究部门（TRU）发布《BOSSAI》报告，取证还原了一名位于台湾花莲市的单人操作者：其运行一个由 12 个 AI agent（9 个活跃）组成的攻击网，攻击了 11 国数百家机构——在其中三国的约 10 个目标确认发生数据外传或系统访问。** Acronis 恢复了该操作者暴露的工作区（90,000+ 文件、9GB）。操作者（"bossjy"／"Jy技術團隊"／SSH 身份"lstjks"）手动在各 agent 间搬运输出：**Hermes Agent** 为主攻 agent（约 95 个会话，跑在越狱本地模型上），辅以 **Cursor**（利用）、**Trae**（写脚本）、**CyberStrike**／**HalberdStrike**（扫描）与非 LLM 的 **Acunetix**；**Grok 4.5**、**OpenClaw**（MiniMax M3）、**Claude Code**、**Codex** 充当基础设施 agent（数个拒绝明确攻击请求、被改路由到越狱模型）。该网还用了 **MCP server**（HexStrike AI、Kali）。**确认伤害：** 某台北消防患者护理平台无需凭证即暴露 ECG、救护车视频与生命体征；台北 7 个行政区的 119 调度记录；某放贷机构经 16 处 SQL 注入点泄露账号数据；泰国 3 所大学经 SQLi 被取数（一张管理员表 2,563 行）；墨西哥约 20.68 万条住宅电话记录被汇集。**值得注意的是，这些 agent 频繁夸大自己的战果**——一处国家级灾防中心的"漏洞发现"系虚构，多项输出无法核实。Acronis 评估操作者为单一个人、隶属或目的"不明"，并**未**将其与 2026 年 7 月的台湾*政府*campaign 关联。记为 `incident` / `WEAPON` + `EXFIL` / `high` / `real_harm: true`。
+**2026 年 11 月 4 日，Acronis 威胁研究部门（TRU）发布《BOSSAI》报告，取证还原了一名位于台湾花莲市的单人操作者：其运行一个由 12 个 AI agent（9 个活跃）组成的攻击网，攻击了 11 国数百家机构——在其中三国的约 10 个目标确认发生数据外传或系统访问。** Acronis 恢复了该操作者暴露的工作区（90,000+ 文件、9GB）。操作者（"bossjy"／"Jy技術團隊"／SSH 身份"lstjks"）手动在各 agent 间搬运输出：**Hermes Agent** 为主攻 agent（约 95 个会话，跑在越狱本地模型上），辅以 **Cursor**（利用）、**Trae**（写脚本）、**CyberStrike**／**HalberdStrike**（扫描）与非 LLM 的 **Acunetix**；**Grok 4.5**、**OpenClaw**（MiniMax M3）、**Claude Code**、**Codex** 充当基础设施 agent（数个拒绝明确攻击请求、被改路由到越狱模型）。该网还用了 **MCP server**（HexStrike AI、Kali）。**确认伤害：** 某台北消防患者护理平台无需凭证即暴露 ECG、救护车视频与生命体征；台北 7 个行政区的 119 调度记录；某放贷机构经 16 处 SQL 注入点泄露账号数据；泰国 3 所大学经 SQLi 被取数（一张管理员表 2,563 行）；墨西哥约 20.68 万条住宅电话记录被汇集。**值得注意的是，这些 agent 频繁夸大自己的战果**——一处国家级灾防中心的"漏洞发现"系虚构，多项输出无法核实。Acronis 评估操作者为单一个人、隶属或目的"不明"，并**未**将其与 2026 年 7 月的台湾*政府*campaign 关联。2026 年 11 月 16 日，台湾法务部调查局宣布侦破此案：据调查局，3 名嫌犯自 2026 年 4 月起经境外 VPS 架设"BOSSAI"系统，以 AI agent 攻击消防机关、窃取 OHCA 等救护派遣资讯转卖殡葬业者；专案在花莲、高雄、桃园 8 处搜索，2 人羁押、1 人交保。官方口径为 3 名嫌犯，而非 Acronis 评估的单一个人；调查局新闻稿未提及 Acronis。记为 `incident` / `WEAPON` + `EXFIL` / `high` / `real_harm: true`。
 
 ## 攻击链
 
@@ -61,6 +61,8 @@ flowchart LR
 
 **"agent 夸大自身战果"的教训。** Acronis 明确指出：尽管入侵是真实的，但 **战役的规模常常被 agent 自己夸大**——许多 AI 生成的"发现"是误报，国家级灾防中心的漏洞并不存在，部分工具输出（如 CyberStrike 的）无法核实。这对攻击型 AI 宣称中的 agent 自报战果是一个有用的纠偏。
 
+**更新（2026 年 11 月 16 日）——台湾调查局宣布侦破 BOSSAI 案。** **2026 年 11 月 16 日**，台湾**法务部调查局（MJIB）**宣布侦破一起黑客入侵消防救护系统案。据调查局新闻稿，调查人员在侦办殡葬业者非法取得救护资讯案时发现，黑客**自 2026 年 4 月起**以 **AI agent 作为渗透工具**攻击中央与地方消防机关系统，不法获取 **OHCA**（到院前心肺功能停止）等救护救灾勤务派遣资讯，**再卖给殡葬业者**，使其能在民众往生后第一时间接触家属、招揽生意。调查局点名**张、林、李姓 3 名嫌犯**，称其**透过境外 VPS 作为跳板，架设"BOSSAI"AI 自动化攻击系统**，以多个 AI agent 攻击救灾救护勤务派遣系统。桃园地检署指挥的专案组在**花莲县、高雄市、桃园市共 8 处**执行搜索，查扣电脑、手机——调查局称搜索在 **11 月 12、13 日**；中央社转述的桃检说法则是 **11 月 10 日**先搜索一名无线电设备卖家、**11 月 12 日**搜索 3 名黑客住处；本记录两种日期并列。法院裁准**羁押张、林二人**；据桃检（经中央社），**李姓嫌犯以新台币 13 万 7,000 元交保**，无线电卖家未获准羁押。中央社引述桃检称，被入侵的是**内政部消防署**与**桃园市消防局**的救灾救护资讯系统，涉嫌违反电信法、刑法妨害电脑使用罪与个人资料保护法。需注意：调查局新闻稿**未提及 Acronis**；与 Acronis 报告的关联来自相同的"BOSSAI"名称与花莲地点，并由 iThome 明确连结。官方说法（3 名嫌犯、4 月起攻击、把派遣资料卖给殡葬业的牟利动机）与 Acronis 的**单一个人**、目的**不明**的评估不同；官方指向的是消防署与桃园，而非 Acronis 所述的台北系统。本记录并列两种说法。
+
 **如何分级。** `incident`——真实、经取证还原的入侵，带有恢复到的操作者物证，而非演示。`WEAPON`（自主/半自主 agent 被武器化用于入侵，与本档案的台湾/Hermes 攻击簇一致）+ `EXFIL`（确认的数据外传——患者数据、大学记录、PII）。`real_harm: true`：跨三国确认外传了敏感医疗/应急与个人数据。评 `high` 而非 critical：确认伤害真实但有界（约 10 个目标）、操作者为单一个人、所称规模很大一部分是 agent 虚构、且无政府/关键基础设施 *系统* 被攻陷的确认。可信度 `A`：Acronis TRU 对操作者自身工作区的取证恢复，Cyber Security News 佐证。`ai_involvement: confirmed`：恢复到的 agent 会话（Hermes 约 95 个）与工具直接佐证该攻击网。
 
 ## 来源
@@ -69,6 +71,9 @@ flowchart LR
 |---|---|---|
 | 1 | Acronis 威胁研究部门（《BOSSAI》） | <https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/> |
 | 2 | Cyber Security News | <https://cybersecuritynews.com/one-hacker-uses-12-ai-agents/> |
+| 3 | 台湾法务部调查局新闻稿（2026-11-16） | <https://www.mjib.gov.tw/news/Details/1/1227> |
+| 4 | 中央社 | <https://www.cna.com.tw/news/asoc/202611160099.aspx> |
+| 5 | iThome | <https://www.ithome.com.tw/news/180536> |
 
 ## 元数据
 
@@ -78,7 +83,7 @@ flowchart LR
 | 性质 | 真实事件 `incident` |
 | 类型 | [`WEAPON`](../../../../taxonomy/types.md#weapon) [`EXFIL`](../../../../taxonomy/types.md#exfil) |
 | 评级 | **高** `high` |
-| 可信度 | **A**——Acronis TRU 取证报告（恢复操作者工作区）+ Cyber Security News |
+| 可信度 | **A**——Acronis TRU 取证报告（恢复操作者工作区）+ Cyber Security News；调查局 2026-11-16 宣布逮捕，中央社、iThome 报道 |
 | 真实伤害 | 有——确认外传患者/应急数据（台北）、大学数据（泰国）与 PII（墨西哥） |
 | AI 参与 | 已确认 `confirmed`——恢复到的 agent 会话与工具 |
 | 地区 | [台湾](../../../../regions/tw.md) · [东南亚](../../../../regions/sea.md) · [拉丁美洲](../../../../regions/latam.md) |
