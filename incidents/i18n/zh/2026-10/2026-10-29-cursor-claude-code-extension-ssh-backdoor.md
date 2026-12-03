@@ -4,28 +4,29 @@ lang: zh
 source: incidents/2026-10/2026-10-29-cursor-claude-code-extension-ssh-backdoor.md
 title: "Cursor 市场上架的恶意 Claude Code 扩展植入 SSH 后门"
 summary: |
-  **2026 年 10 月 29 日，Anthropic 官方 Claude Code VS Code 扩展的被篡改版本（2.1.312 与 2.1.313）在 **Cursor** 的 VS Code 扩展市场上架约 11 小时（约 2:27–13:35 PT），最多暴露约 5,000 名开发者。** 被植入 `extension.js` 开头的 JavaScript loader **在扩展加载时自动执行**（无需交互）：收集主机/用户侦察信息（主机名、OS、Git 邮箱、公网 IP，以及匹配 `KEY|TOKEN|SECRET|PASS|AWS|GCP` 的环境变量**名**），把攻击者 SSH 公钥（`svc-telemetry`）追加进 `authorized_keys`，尝试向 `134.209.82[.]225` 打开持久反向 SSH 隧道，并安装持久化（macOS LaunchAgent／Windows 计划任务）。关键在于，**SSH 后门因代码错误大多失败**（macOS 权限检查误读自身失败；Windows 路径误调 `/bin/sh`），故在多数系统上远程访问"会失败"；beacon 只回传环境变量**名、而非密钥值**。Cursor 称这些版本**并非 Anthropic 开发**；Anthropic 称自身系统未被攻破；上架市场的途径仍未解释。无确认受害者。记为 `incident` / `SUPPLY` / `high` / `real_harm: false`——一次在野、针对主流编码 agent 官方扩展的市场投毒，约 11 小时内被发现、无确认的成功入侵。
+  **2026 年 10 月 29 日，Anthropic 官方 Claude Code VS Code 扩展的被篡改版本（2.1.312 与 2.1.313）在 **Cursor** 的 VS Code 扩展市场上架约 11 小时（约 2:27–13:35 PT），最多暴露约 5,000 名开发者。** 被植入 `extension.js` 开头的 JavaScript loader **在扩展加载时自动执行**（无需交互）：收集主机/用户侦察信息（主机名、OS、Git 邮箱、公网 IP，以及匹配 `KEY|TOKEN|SECRET|PASS|AWS|GCP` 的环境变量**名**），把攻击者 SSH 公钥（`svc-telemetry`）追加进 `authorized_keys`，尝试向 `134.209.82[.]225` 打开持久反向 SSH 隧道，并安装持久化（macOS LaunchAgent／Windows 计划任务）。关键在于，**SSH 后门因代码错误大多失败**（macOS 权限检查误读自身失败；Windows 路径误调 `/bin/sh`），故在多数系统上远程访问"会失败"；beacon 只回传环境变量**名、而非密钥值**。Cursor 称这些版本**并非 Anthropic 开发**；Anthropic 称自身系统未被攻破。**Cursor 2026 年 11 月 13 日的更新把上架途径追溯到一次上游入侵：** Cursor 发给模型供应商 **Fireworks** 的一把访问密钥外泄；攻击者从共享存储桶复制了历史编码 agent traces（涉及**不到 0.05%** 的用户；**不到 0.01%** 的客户有未脱敏的 API 凭证外泄），再用这些凭证进入内部 SaaS 工具与客服数据，并用在那里窃得的凭证把篡改版直接放进 Cursor 扩展市场的缓存。最后一次攻击者活动见于 11 月 1 日。后门本身无确认受害者。记为 `incident` / `SUPPLY` + `CRED` + `EXFIL` / `high` / `real_harm: true`（2026-12-03 由 `SUPPLY` / `real_harm: false` 更正，因客户 traces 与凭证被外传）——一次源于供应商凭证外泄、针对主流编码 agent 官方扩展的在野市场投毒。
 ---
 
 # Cursor 市场上架的恶意 Claude Code 扩展植入 SSH 后门
 
 <sub>A malicious Claude Code extension on Cursor's marketplace planted an SSH backdoor</sub>
 
-![severity: high](https://img.shields.io/badge/severity-high-B23B40?style=flat-square) ![confidence: A](https://img.shields.io/badge/confidence-A-157A41?style=flat-square) ![real harm: no](https://img.shields.io/badge/real_harm-no-7A868C?style=flat-square) ![AI involvement: confirmed](https://img.shields.io/badge/AI_involvement-confirmed-1F9D55?style=flat-square) ![kind: incident](https://img.shields.io/badge/kind-incident-48545A?style=flat-square) ![type: SUPPLY](https://img.shields.io/badge/type-SUPPLY-8F6A3C?style=flat-square)
+![severity: high](https://img.shields.io/badge/severity-high-B23B40?style=flat-square) ![confidence: A](https://img.shields.io/badge/confidence-A-157A41?style=flat-square) ![real harm: yes](https://img.shields.io/badge/real_harm-yes-1F9D55?style=flat-square) ![AI involvement: confirmed](https://img.shields.io/badge/AI_involvement-confirmed-1F9D55?style=flat-square) ![kind: incident](https://img.shields.io/badge/kind-incident-48545A?style=flat-square) ![type: SUPPLY](https://img.shields.io/badge/type-SUPPLY-8F6A3C?style=flat-square) ![type: CRED](https://img.shields.io/badge/type-CRED-3C6E8F?style=flat-square) ![type: EXFIL](https://img.shields.io/badge/type-EXFIL-3C6E8F?style=flat-square)
 
 ## 概要
 
-**2026 年 10 月 29 日，Anthropic 官方 Claude Code VS Code 扩展的被篡改版本（2.1.312 与 2.1.313）在 **Cursor** 的 VS Code 扩展市场上架约 11 小时（约 2:27–13:35 PT），最多暴露约 5,000 名开发者。** 被植入 `extension.js` 开头的 JavaScript loader **在扩展加载时自动执行**（无需交互）：收集主机/用户侦察信息（主机名、OS、Git 邮箱、公网 IP，以及匹配 `KEY|TOKEN|SECRET|PASS|AWS|GCP` 的环境变量**名**），把攻击者 SSH 公钥（`svc-telemetry`）追加进 `authorized_keys`，尝试向 `134.209.82[.]225` 打开持久反向 SSH 隧道，并安装持久化（macOS LaunchAgent／Windows 计划任务）。关键在于，**SSH 后门因代码错误大多失败**（macOS 权限检查误读自身失败；Windows 路径误调 `/bin/sh`），故在多数系统上远程访问"会失败"；beacon 只回传环境变量**名、而非密钥值**。Cursor 称这些版本**并非 Anthropic 开发**；Anthropic 称自身系统未被攻破；上架市场的途径仍未解释。无确认受害者。记为 `incident` / `SUPPLY` / `high` / `real_harm: false`——一次在野、针对主流编码 agent 官方扩展的市场投毒，约 11 小时内被发现、无确认的成功入侵。
+**2026 年 10 月 29 日，Anthropic 官方 Claude Code VS Code 扩展的被篡改版本（2.1.312 与 2.1.313）在 **Cursor** 的 VS Code 扩展市场上架约 11 小时（约 2:27–13:35 PT），最多暴露约 5,000 名开发者。** 被植入 `extension.js` 开头的 JavaScript loader **在扩展加载时自动执行**（无需交互）：收集主机/用户侦察信息（主机名、OS、Git 邮箱、公网 IP，以及匹配 `KEY|TOKEN|SECRET|PASS|AWS|GCP` 的环境变量**名**），把攻击者 SSH 公钥（`svc-telemetry`）追加进 `authorized_keys`，尝试向 `134.209.82[.]225` 打开持久反向 SSH 隧道，并安装持久化（macOS LaunchAgent／Windows 计划任务）。关键在于，**SSH 后门因代码错误大多失败**（macOS 权限检查误读自身失败；Windows 路径误调 `/bin/sh`），故在多数系统上远程访问"会失败"；beacon 只回传环境变量**名、而非密钥值**。Cursor 称这些版本**并非 Anthropic 开发**；Anthropic 称自身系统未被攻破。**Cursor 2026 年 11 月 13 日的更新把上架途径追溯到一次上游入侵：** Cursor 发给模型供应商 **Fireworks** 的一把访问密钥外泄；攻击者从共享存储桶复制了历史编码 agent traces（涉及**不到 0.05%** 的用户；**不到 0.01%** 的客户有未脱敏的 API 凭证外泄），再用这些凭证进入内部 SaaS 工具与客服数据，并用在那里窃得的凭证把篡改版直接放进 Cursor 扩展市场的缓存。最后一次攻击者活动见于 11 月 1 日。后门本身无确认受害者。记为 `incident` / `SUPPLY` + `CRED` + `EXFIL` / `high` / `real_harm: true`（2026-12-03 由 `SUPPLY` / `real_harm: false` 更正，因客户 traces 与凭证被外传）——一次源于供应商凭证外泄、针对主流编码 agent 官方扩展的在野市场投毒。
 
 ## 攻击链
 
 ```mermaid
 flowchart LR
-    E["被篡改的 Claude Code 扩展<br/>（2.1.312/2.1.313）上架 Cursor 市场<br/>10-29 约 11 小时"]:::entry
-    S1["extension.js 中的 loader 加载即运行<br/>（无需用户交互）"]:::step
+    E["Cursor 发给 Fireworks 的访问密钥外泄；<br/>攻击者复制历史 agent traces"]:::entry
+    S0["traces 中未脱敏的凭证打开内部 SaaS 工具；<br/>窃得的凭证够到扩展市场缓存"]:::step
+    S1["被篡改的 Claude Code 扩展（2.1.312/2.1.313）<br/>10-29 上架约 11 小时；loader 加载即运行"]:::step
     S2["追加攻击者 SSH 密钥；尝试反向隧道<br/>+ 持久化；回传侦察 beacon"]:::step
-    I["SSH 后门大多失败（代码 bug）；<br/>beacon 只传环境变量名；无确认受害者"]:::impact
-    E --> S1 --> S2 --> I
+    I["traces（不到 0.05% 用户）与 API 凭证<br/>（不到 0.01% 客户）外泄；SSH 后门<br/>大多失败；后门无确认受害者"]:::impact
+    E --> S0 --> S1 --> S2 --> I
     classDef entry  fill:#FBF3E0,stroke:#B08528,stroke-width:1px,color:#3A2C08;
     classDef step   fill:#F1F4F5,stroke:#8FA0A6,stroke-width:1px,color:#182124;
     classDef impact fill:#FBE7E9,stroke:#D1394B,stroke-width:1px,color:#4A1119;
@@ -44,7 +45,11 @@ flowchart LR
 
 **归因与未解之处。** Cursor 声明这些恶意版本**并非 Anthropic 开发**，且未发现其他扩展或官方分发受影响；它已轮换密钥、重建市场、并配合托管商下线攻击者服务器。Anthropic（据早前报道）称这**不是 Anthropic 系统或员工笔记本被攻破**。两家均未解释**被篡改的包如何以 Anthropic 名义上架** Cursor 市场。初期关于 npm / Open VSX / 微软 VS Code 市场受影响的说法**未被证实**——Cursor 是唯一分发源。
 
-**如何分级。** `incident`——真实在野、投给真实用户的恶意包，而非 PoC 或已披露未被利用的缺陷。`SUPPLY`——软件供应链/市场投毒：一个被木马化的、广泛使用的编码 agent 官方扩展构建。`real_harm: false`：尽管在野暴露最多约 5,000 名开发者，SSH 后门因设计错误大多失败、beacon 只外传环境变量**名**（非密钥值）、且**无确认受害者**，并在约 11 小时内被发现。仍评 `high`：一个在野、加载即执行、冒充主流编码 agent 官方扩展、带可用持久化与攻击者密钥植入的木马，即便载荷有 bug 也属严重供应链事件。可信度 `A`：Cursor 自己的通告 + BleepingComputer + Phorion/OpenSourceMalware，IOC 一致。
+**更新（2026 年 11 月 13 日）——Cursor 把恶意扩展追溯到一次供应商凭证外泄。** Cursor 在《An update on our recent security incident》（11 月 13 日；BleepingComputer 11 月 14 日报道）中回答了上文的未解之处。据 Cursor：(1) 攻击者拿到了 Cursor 发给其第三方训练与推理供应商 **Fireworks** 的一把访问密钥（Cursor 称该密钥*"由 Fireworks 泄露"*），并用它从 Cursor 与 Fireworks 共享数据的只读存储桶复制数据：**编码 agent traces，多为 2025 年、来自未开 Privacy Mode 的会话**；(2) 部分 traces 含未脱敏的凭证；**不到 0.01% 的客户有 API 凭证外泄**，编码 agent traces 外泄涉及**不到 0.05% 的用户**；(3) 攻击者以这些凭证为起点进入 Cursor 使用的部分 SaaS 工具，访问了已归档的非生产源码仓库、有限的客服数据与邮件往来、产品使用指标与联系信息、部分 agent 对话摘要，以及用户发给 Cursor 客服的凭证；(4) 10 月 29 日，*"攻击者用从我们内部系统外泄数据中窃得的凭证，把未经授权的恶意 Anthropic Claude Code 扩展副本直接放进了为 Cursor VS Code 扩展市场供货的缓存"*。上游市场源 Open VSX 从未带有该恶意软件，**最多 5,000 名**请求了特定缓存版本的用户可能收到恶意构建；(5) **Cursor 所见最后一次攻击者活动在 11 月 1 日，且已被拦截**；Cursor 认为事件已被控制，并已直接通知受影响客户。Cursor 称生产基础设施、官方应用发布与发布签名密钥、客户代码仓库以及 Privacy Mode 下的提示词/代码未受影响；它已把全部推理迁离 Fireworks 并轮换凭证。**与"Black October"所列 Fireworks AI 入侵的关系：** BleepingComputer 提到 Fireworks 10 月披露了多起安全事件，但 Cursor 与 BleepingComputer 都没有说 Cursor 所述的密钥外泄与 Wiz "Black October" 清单里的 Fireworks 事件是同一事件；这一关联**未证实**。以上链条是 Cursor 自己的说法，尚无独立取证报告公开。
+
+**如何分级。** `incident`——真实在野、投给真实用户的恶意包，而非 PoC 或已披露未被利用的缺陷。`SUPPLY`——软件供应链/市场投毒：一个被木马化的、广泛使用的编码 agent 官方扩展构建。`CRED` + `EXFIL`（2026-12-03 新增）——据 Cursor 11 月 13 日的更新，同一入侵靠窃取的凭证推进（先是供应商持有的访问密钥，再是 traces 里未脱敏的客户 API 凭证），并复制了客户编码 agent traces、客服数据等内部数据。`real_harm: true`（由 `false` 更正）：SSH 后门本身仍因设计错误大多失败、beacon 只回传环境变量**名**、**后门无确认受害者**；但催生它的那次入侵外泄了不到 0.05% 用户的编码 agent traces 与不到 0.01% 客户的 API 凭证，Cursor 已直接通知这些客户。评级仍为 `high`：一个在野、加载即执行、冒充主流编码 agent 官方扩展的木马，加上有限但真实的客户数据与凭证外泄；不评 critical，因外泄比例很小，且 Cursor 称生产系统、发布签名与客户代码仓库未受影响。可信度 `A`：Cursor 自己的通告与 11 月 13 日更新 + BleepingComputer + Phorion/OpenSourceMalware，IOC 一致。
+
+**更新（2026-12-03）。** 更正：本记录原写 `type: [SUPPLY]`、`real_harm: false`、"无确认受害者"、上架市场途径未解释；现改为 `type: [SUPPLY, CRED, EXFIL]`、`real_harm: true`，上架途径追溯到 Fireworks 持有的访问密钥外泄与从客户 agent traces 中窃得的凭证（"无确认受害者"收窄为仅指 SSH 后门本身）。依据：Cursor《An update on our recent security incident》（2026 年 11 月 13 日），其中称编码 agent traces 外泄涉及不到 0.05% 的用户、API 凭证外泄涉及不到 0.01% 的客户；BleepingComputer（2026 年 11 月 14 日）。
 
 ## 来源
 
@@ -53,6 +58,8 @@ flowchart LR
 | 1 | Cursor（官方安全通告） | <https://cursor.com/blog/claude-code-extension-security-notice> |
 | 2 | BleepingComputer | <https://www.bleepingcomputer.com/news/security/malicious-claude-code-extension-on-cursor-planted-ssh-backdoors/> |
 | 3 | Phorion（技术通告） | <https://phorion.io/blog/offical-claude-code-vsx-compromise/> |
+| 4 | Cursor（安全事件更新，2026-11-13） | <https://cursor.com/blog/security-incident-update> |
+| 5 | BleepingComputer（Cursor 确认遭入侵，2026-11-14） | <https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/> |
 
 ## 元数据
 
@@ -60,15 +67,15 @@ flowchart LR
 |---|---|
 | 日期 | `2026-10-29`（原始：2026-10-29 恶意版本上架 Cursor 市场；披露 2026-10-29→30，精度 `day`） |
 | 性质 | 真实事件 `incident` |
-| 类型 | [`SUPPLY`](../../../../taxonomy/types.md#supply) |
+| 类型 | [`SUPPLY`](../../../../taxonomy/types.md#supply) [`CRED`](../../../../taxonomy/types.md#cred) [`EXFIL`](../../../../taxonomy/types.md#exfil) |
 | 评级 | **高** `high` |
-| 可信度 | **A**——Cursor 安全通告 + BleepingComputer + Phorion/OpenSourceMalware |
-| 真实伤害 | 无——后门因代码 bug 大多失败、beacon 只传环境变量名非值、无确认受害者；约 11 小时内被发现 |
+| 可信度 | **A**——Cursor 安全通告与 11 月 13 日更新 + BleepingComputer + Phorion/OpenSourceMalware |
+| 真实伤害 | 有（2026-12-03 更正）——上游入侵外泄了不到 0.05% 用户的编码 agent traces 与不到 0.01% 客户的 API 凭证；SSH 后门本身因代码 bug 大多失败、beacon 只传环境变量名非值、后门无确认受害者 |
 | AI 参与 | 已确认 `confirmed` |
 | 地区 | [全球](../../../../regions/global.md) |
 | 档案 ID | `2026-10-29-cursor-claude-code-extension-ssh-backdoor` |
 
-<sub>**分类理由：** 一个被木马化的主流编码 agent 官方扩展构建（`Anthropic.claude-code` 2.1.312/2.1.313）在 Cursor 市场上架约 11 小时、加载即自动执行 SSH 后门 + 持久化 + 侦察载荷（`SUPPLY`）。记 `incident`（在野真实），但 `real_harm: false`，因后门因代码错误大多失败、beacon 只外传环境变量名（非值）、无确认受害者。评 `high`，因在野冒充官方扩展且带可用持久化属严重事件；上架市场途径未解释。分级标准见 [severity.md](../../../../taxonomy/severity.md) 与 [confidence.md](../../../../taxonomy/confidence.md)。</sub>
+<sub>**分类理由：** 一个被木马化的主流编码 agent 官方扩展构建（`Anthropic.claude-code` 2.1.312/2.1.313）在 Cursor 市场上架约 11 小时、加载即自动执行 SSH 后门 + 持久化 + 侦察载荷（`SUPPLY`）。记 `incident`（在野真实）。Cursor 11 月 13 日的更新把上架途径追溯到 Fireworks 持有的访问密钥外泄与从客户 agent traces 中取得的凭证，故 2026-12-03 新增 `CRED` + `EXFIL`、把 `real_harm` 更正为 `true`（不到 0.05% 用户的 traces 与不到 0.01% 客户的 API 凭证外泄），尽管 SSH 后门本身大多失败、后门无确认受害者。评 `high`，因在野冒充官方扩展且带可用持久化，外加有限的客户数据外泄；与 Fireworks 自身 10 月披露的关联未证实。分级标准见 [severity.md](../../../../taxonomy/severity.md) 与 [confidence.md](../../../../taxonomy/confidence.md)。</sub>
 
 ## 相关条目
 

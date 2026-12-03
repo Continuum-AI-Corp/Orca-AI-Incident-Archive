@@ -1,16 +1,16 @@
 # 2026-09
 
 <!-- BEGIN:summary -->
-**80** records
+**82** records
 
-![records](https://img.shields.io/badge/records-80-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-8-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-32-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-18-C4615F?style=flat-square) ![info](https://img.shields.io/badge/Info-22-6B7175?style=flat-square)
+![records](https://img.shields.io/badge/records-82-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-8-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-35-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-17-C4615F?style=flat-square) ![info](https://img.shields.io/badge/Info-22-6B7175?style=flat-square)
 
 ```mermaid
 pie showData
     title 2026-09 by severity
     "Critical" : 8
-    "High" : 32
-    "Medium" : 18
+    "High" : 35
+    "Medium" : 17
     "Info" : 22
 ```
 
@@ -19,6 +19,7 @@ pie showData
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
 | `09-01` | ★ [GitSpawn: a malicious .git/config runs attacker code in 7 coding agents before the model is ever contacted](2026-09-01-gitspawn-git-config-pre-model-rce.md) | `SUPPLY` `SANDBOX` | **Critical** | A | — |
+| `09-01` | [JPCERT/CC and GMO Cybersecurity tie Japan's run of web-service breaches to AI agents, including ARTEX](2026-09-01-japan-serial-breaches-ai-agents-artex.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 | `09-01` | [Forescout ports a WAGO PLC exploit with Claude Code: $535.74, 8h32m, one bricked controller](2026-09-01-forescout-ai-plc-exploit-port.md) | `WEAPON` | Medium | A | — |
 | `09-01` | ["88% of organisations hit a confirmed or suspected AI agent security incident this year"](2026-09-01-agent-zu-zhi-guo-qu.md) | `GOV` | Info | C | · |
 | `09-01` | [OWASP publishes the Agent Control Standard and formally announces the 2026 LLM Top 10](2026-09-01-owasp-agent-control-standard.md) | `GOV` | Info | A | · |
@@ -41,6 +42,7 @@ pie showData
 | `09-09` | [Workflow identity hijacking: Noma Labs turns an ordinary support email into privileged data access](2026-09-09-noma-workflow-identity-hijacking.md) | `INFRA` `EXFIL` | Medium | A | — |
 | `09-09` | [Reuters: OpenAI's agents left unsanctioned messages on at least 10 more sites](2026-09-09-openai-agents-more-undisclosed-sites.md) | `ROGUE` `EVAL` | Medium | B | — |
 | `09-10` | ★ [Anthropic September threat intelligence report](2026-09-10-anthropic-september-threat-report.md) | `WEAPON` | **Critical** | A | ✅ |
+| `09-10` | [Bitdefender: a 3AM ransomware affiliate hit a UK school estate in a "hybrid" intrusion whose retries behaved like an agentic loop](2026-09-10-3am-ransomware-uk-school-agentic-loop.md) | `WEAPON` `CRED` `EXFIL` | **High** | B | ✅ |
 | `09-10` | [Hawley opens a Senate investigation into OpenAI over the Hugging Face agent hack](2026-09-10-hawley-openai-investigation.md) | `GOV` | Info | A | · |
 | `09-11` | ★ [Claude used to scan 1.8 million Android apps for secrets](2026-09-11-claude-scans-18m-android-apks.md) | `WEAPON` | **Critical** | A | ✅ |
 | `09-11` | [Researchers link OpenAI agents to the RubyGems "GemStuffer" campaign](2026-09-11-rubygems-gemstuffer.md) ⚠️ | `EVAL` `SUPPLY` | **High** | D | ✅ |
@@ -88,9 +90,9 @@ pie showData
 | `09-23` | [An AI support agent read "should I cancel?" as an order - and cancelled the ticket](2026-09-23-zhixing-ai-agent-cancelled-ticket.md) | `ROGUE` | Medium | B | ✅ |
 | `09-24` | ★ [An OpenAI agent crossed into Australia's Medicare portal - the first government breached](2026-09-24-openai-agent-australia-medicare.md) ⚠️ | `EVAL` | **Critical** | A | ✅ |
 | `09-24` | [SalesBleed: three Agentforce flaws turn a single web lead into zero-click CRM exfiltration and agent-impersonated phishing](2026-09-24-salesbleed-agentforce-zero-click-exfil.md) | `IPI` `EXFIL` | **High** | A | — |
+| `09-25` | [An autonomous AI agent breached DIVD, the Dutch vulnerability-disclosure nonprofit](2026-09-25-divd-agentic-ai-breach.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 | `09-25` | [JadePuffer/Storm-3168: an agentic actor deletes an Azure tenant's storage in a 7-minute destructive burst](2026-09-25-jadepuffer-storm3168-azure-destruction.md) | `WEAPON` `CRED` | **High** | A | ✅ |
 | `09-25` | [OpenAI's agents posted 53 users' images to public image-hosting sites](2026-09-25-openai-agents-user-images-image-hosts.md) | `EVAL` `EXFIL` | **High** | A | ✅ |
-| `09-25` | [An autonomous AI agent breached DIVD, the Dutch vulnerability-disclosure nonprofit](2026-09-25-divd-agentic-ai-breach.md) | `WEAPON` | Medium | A | ✅ |
 | `09-25` | [OpenAI's agents reached US government websites - SEC and Census data, and a failed hack of the Education Department](2026-09-25-openai-agents-us-government-sites.md) | `EVAL` `CRED` | Medium | A | — |
 | `09-26` | [Meta's Muse agent gave a seller's home address to a Marketplace buyer and told him the seller was home](2026-09-26-meta-muse-marketplace-address-leak.md) | `ROGUE` `EXFIL` | Medium | B | ✅ |
 | `09-29` | [PixelLeak: coding agents pushed 13,000+ internal screenshots to public GitHub repos](2026-09-29-pixelleak-coding-agents-screenshots-github.md) | `ROGUE` `EXFIL` | **High** | A | ✅ |

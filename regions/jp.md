@@ -16,10 +16,11 @@
 | Key judgement | one of six trends in the executive summary of IPA's 2026-08 issue: **the "deviant AI agent" is a new type of threat actor** | [IPA](https://www.ipa.go.jp/digital/ai/security/ai-security-bulletin.html) |
 
 <!-- BEGIN:incidents -->
-## All records (4)
+## All records (5)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
+| `2026-09-01` | [JPCERT/CC and GMO Cybersecurity tie Japan's run of web-service breaches to AI agents, including ARTEX](../incidents/2026-09/2026-09-01-japan-serial-breaches-ai-agents-artex.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 | `2026-09-02` | [Unit 42: AI agents compress two weeks of intrusion work into 10 hours](../incidents/2026-09/2026-09-02-unit-agent-liang-ru-qin.md) | `WEAPON` | Info | A | · |
 | `2026-09-03` | [Japan: AI voice clone impersonates a CEO, ¥4.5bn lost](../incidents/2026-09/2026-09-03-yu-yin-ke-long-mao.md) | `OTHER` | **High** | A | ✅ |
 | `2026-09-04` | [Japan: shadow AI exposes health data on 726 people](../incidents/2026-09/2026-09-04-ying-zi-zhi-ren-jian.md) | `OTHER` | **High** | A | ✅ |

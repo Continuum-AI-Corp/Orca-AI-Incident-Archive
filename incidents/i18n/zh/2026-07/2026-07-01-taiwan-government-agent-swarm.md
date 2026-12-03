@@ -4,7 +4,7 @@ lang: zh
 source: incidents/2026-07/2026-07-01-taiwan-government-agent-swarm.md
 title: "台湾核安会等政府机构被 agent 蜂群攻破"
 summary: |
-  见下方展开。⚠️ **v1 严重低估了这条（原列为 C 级单行）**
+  见下方展开。⚠️ **v1 严重低估了这条（原列为 C 级单行）** 更新：据媒体转述，台湾数位发展部（数发部）2026 年 11 月 11 日表示，境外黑客自 7 月起以 AI agent 工具攻击政府机关，近期扩大至企业与电商平台——十余家企业受害、逾 100 万份个资受影响，已通报案件近半与 AI 攻击有关（含 ARTEX）；数发部未明确把这与本记录的战役挂钩，官方原稿未找到。
 ---
 
 # 台湾核安会等政府机构被 agent 蜂群攻破
@@ -15,7 +15,7 @@ summary: |
 
 ## 概要
 
-见下方展开。⚠️ **v1 严重低估了这条（原列为 C 级单行）**
+见下方展开。⚠️ **v1 严重低估了这条（原列为 C 级单行）** 更新：据媒体转述，台湾数位发展部（数发部）2026 年 11 月 11 日表示，境外黑客自 7 月起以 AI agent 工具攻击政府机关，近期扩大至企业与电商平台——十余家企业受害、逾 100 万份个资受影响，已通报案件近半与 AI 攻击有关（含 ARTEX）；数发部未明确把这与本记录的战役挂钩，官方原稿未找到。
 
 ## 攻击链
 
@@ -42,6 +42,8 @@ flowchart LR
 | 绕过护栏 | Hermes 与 OpenClaw 本身都有阻止攻击性使用的安全检查 —— 操作者**把整场战役包装成「获授权的渗透测试」**，直接绕过 |
 | 自主度 | Dream 称为「**near-autonomous**」而非完全自主：框架有「学习循环」，模型自主搜索漏洞库与 GitHub 找可用技术，并能自我纠错。但研究者对 CyberScoop 表示，**做到这个程度需要的工作远不止「跑一个模型」** |
 
+**更新（2026 年 11 月 11 日）——数位发展部：AI agent 攻击已扩散到企业。** 据 CIO Taiwan、NOWnews、经济日报与 iThome 报道，台湾**数位发展部（数发部）**及其资通安全署在 **2026 年 11 月 11 日**记者会上表示，**境外黑客自 2026 年 7 月起运用 AI agent 工具攻击台湾政府机关**，近期攻击**扩大至企业与网络平台（含电商）**：已有**十余家企业及平台**通报受害，**逾 100 万份个资**受影响（以订单、姓名、Email 为主，部分含电话、地址；尚未发现信用卡资料外泄）。据资安署，**已通报案件中近半数经调查与 AI 攻击有关**，包括 AI 自动化攻击结合 **ARTEX** 渗透测试工具的案例；攻击者多利用 PHP、Node.js、GitLab 等环境的已知高风险漏洞，并透过高权限 API 大量取数。数发部称已取得 Anthropic、OpenAI、Google、Microsoft 的资安模型，用于扫描政府与关键基础设施网站（"以 AI 对抗 AI"）。注意：**数发部官方新闻稿原稿未找到**——以上为经媒体转述的政府口径；数发部**未点名 Dream 报告，也未明确把企业受害潮与本记录的 2026 年 7 月战役挂钩**（两者唯一的联系是数发部所说"7 月起以 AI agent 攻击政府机关"）；"近半数""逾 100 万份"涵盖全部已通报企业案件，并非单一攻击者。
+
 ## 来源
 
 | # | 来源 | 链接 |
@@ -49,6 +51,10 @@ flowchart LR
 | 1 | The Register | <https://www.theregister.com/security/2026/08/12/near-autonomous-ai-agents-attack-taiwans-nuclear-safety-agency/5287055> |
 | 2 | CNN | <https://www.cnn.com/2026/08/13/tech/china-taiwan-ai-agent-cyberattack-intl-hnk> |
 | 3 | CyberScoop | <https://cyberscoop.com/near-autonomous-ai-attack-government-target-taiwan/> |
+| 4 | CIO Taiwan（数发部 2026-11-11 记者会） | <https://www.cio.com.tw/122623/> |
+| 5 | NOWnews | <https://www.nownews.com/news/6891318> |
+| 6 | 经济日报（udn） | <https://money.udn.com/money/story/5648/9872050> |
+| 7 | iThome | <https://www.ithome.com.tw/news/180535> |
 
 ## 元数据
 

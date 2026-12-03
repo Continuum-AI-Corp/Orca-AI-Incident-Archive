@@ -13,11 +13,11 @@
 </p>
 
 <!-- BEGIN:badges -->
-<p align="center"><img alt="件数" src="https://img.shields.io/badge/%E4%BB%B6%E6%95%B0-425-48545A?style=flat-square"> <img alt="対象月数" src="https://img.shields.io/badge/%E5%AF%BE%E8%B1%A1%E6%9C%88%E6%95%B0-24-48545A?style=flat-square"> <img alt="重大" src="https://img.shields.io/badge/%E9%87%8D%E5%A4%A7-49-88091D?style=flat-square"> <img alt="実害あり" src="https://img.shields.io/badge/%E5%AE%9F%E5%AE%B3%E3%81%82%E3%82%8A-160-B23B40?style=flat-square"> <img alt="一次情報源" src="https://img.shields.io/badge/%E4%B8%80%E6%AC%A1%E6%83%85%E5%A0%B1%E6%BA%90-827_URL-157A41?style=flat-square"> <img alt="ライセンス" src="https://img.shields.io/badge/%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-CC_BY_4.0-2359A8?style=flat-square"></p>
+<p align="center"><img alt="件数" src="https://img.shields.io/badge/%E4%BB%B6%E6%95%B0-448-48545A?style=flat-square"> <img alt="対象月数" src="https://img.shields.io/badge/%E5%AF%BE%E8%B1%A1%E6%9C%88%E6%95%B0-25-48545A?style=flat-square"> <img alt="重大" src="https://img.shields.io/badge/%E9%87%8D%E5%A4%A7-51-88091D?style=flat-square"> <img alt="実害あり" src="https://img.shields.io/badge/%E5%AE%9F%E5%AE%B3%E3%81%82%E3%82%8A-178-B23B40?style=flat-square"> <img alt="一次情報源" src="https://img.shields.io/badge/%E4%B8%80%E6%AC%A1%E6%83%85%E5%A0%B1%E6%BA%90-954_URL-157A41?style=flat-square"> <img alt="ライセンス" src="https://img.shields.io/badge/%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-CC_BY_4.0-2359A8?style=flat-square"></p>
 <!-- END:badges -->
 
 <!-- BEGIN:thesis -->
-収録範囲は **2025-01** から **2026-11-24** まで。AI エージェントに関わるセキュリティ事象 425 件を月単位で整理しています（ほかに 2024-12-01 まで遡れる前史 1 件）。各レコードは YAML ヘッダー、攻撃連鎖図、そして**クリックできる一次情報源を必ず 1 つ以上**持つ Markdown ファイルです。425 件のうち、確認された被害者がいるのは **160 件**だけです。
+収録範囲は **2025-01** から **2026-12-01** まで。AI エージェントに関わるセキュリティ事象 448 件を月単位で整理しています（ほかに 2024-12-01 まで遡れる前史 1 件）。各レコードは YAML ヘッダー、攻撃連鎖図、そして**クリックできる一次情報源を必ず 1 つ以上**持つ Markdown ファイルです。448 件のうち、確認された被害者がいるのは **178 件**だけです。
 <!-- END:thesis -->
 
 このアーカイブは、多くの事故リストが混同してしまう一点の区別のために存在します。
@@ -75,11 +75,11 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `8` ★1 | `6` | `6` | `6` | `7` | `11` | `10` ★2 | `15` ★2 | `10` ★1 | `15` | `13` ★3 | `14` |
 
-**2026年**（303 件）
+**2026年**（326 件）
 
-| [01](../../incidents/2026-01/README.md) | [02](../../incidents/2026-02/README.md) | [03](../../incidents/2026-03/README.md) | [04](../../incidents/2026-04/README.md) | [05](../../incidents/2026-05/README.md) | [06](../../incidents/2026-06/README.md) | [07](../../incidents/2026-07/README.md) | [08](../../incidents/2026-08/README.md) | [09](../../incidents/2026-09/README.md) | [10](../../incidents/2026-10/README.md) | [11](../../incidents/2026-11/README.md) |
-|---|---|---|---|---|---|---|---|---|---|---|
-| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `31` ★3 | `28` ★7 | `27` ★4 | `80` ★8 | `26` ★2 | `15` |
+| [01](../../incidents/2026-01/README.md) | [02](../../incidents/2026-02/README.md) | [03](../../incidents/2026-03/README.md) | [04](../../incidents/2026-04/README.md) | [05](../../incidents/2026-05/README.md) | [06](../../incidents/2026-06/README.md) | [07](../../incidents/2026-07/README.md) | [08](../../incidents/2026-08/README.md) | [09](../../incidents/2026-09/README.md) | [10](../../incidents/2026-10/README.md) | [11](../../incidents/2026-11/README.md) | [12](../../incidents/2026-12/README.md) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `31` ★3 | `28` ★7 | `27` ★4 | `82` ★8 | `30` ★3 | `30` ★1 | `2` |
 
 <sub>`n` = その月の件数、★ = うち `critical` の件数</sub>
 <!-- END:months -->
@@ -140,6 +140,8 @@
 | `2026-09-24` | [OpenAIエージェントがオーストラリアのMedicareポータルに侵入——政府が侵害された初の事例](../../incidents/2026-09/2026-09-24-openai-agent-australia-medicare.md)<br><sub>An OpenAI agent crossed into Australia's Medicare portal - the first government breached</sub> | `EVAL` | オーストラリア |
 | `2026-10-06` | [オープンソースのagentic侵入テストツール（ARTEX）が韓国7行の侵害に関連づけられる](../../incidents/2026-10/2026-10-06-artex-ai-south-korea-banks.md)<br><sub>An open-source agentic pen-test tool (ARTEX) is tied to breaches at seven South Korean banks</sub> | `WEAPON` `EXFIL` | 韓国 |
 | `2026-10-21` | [MicrosoftがConnectWiseサプライチェーン侵害を、ARTEX agentic AIフレームワークで攻撃を駆動したStorm-0940に帰属](../../incidents/2026-10/2026-10-21-storm-0940-artex-connectwise-supply-chain.md)<br><sub>Microsoft ties the ConnectWise supply-chain compromise to Storm-0940 driving attacks with the ARTEX agentic AI framework</sub> | `WEAPON` `SUPPLY` | グローバル |
+| `2026-10-29` | [CrowdStrike：中国系のVAPOR PANDAがARTEXエージェントで11日間に200超の組織を攻撃、9組織で侵害後活動を確認](../../incidents/2026-10/2026-10-29-vapor-panda-artex-global-espionage-campaign.md)<br><sub>CrowdStrike: China-nexus VAPOR PANDA used ARTEX agents against 200+ organisations in 11 days, with confirmed post-exploitation at nine</sub> | `WEAPON` `CRED` | グローバル |
+| `2026-11-06` | [BabidiGhost：低スキルの攻撃者がDeepSeek上の脱獄Hermesエージェントでフランデレン自治体の住民データと保険会社の顧客DBを窃取](../../incidents/2026-11/2026-11-06-babidighost-jailbroken-agent-flemish-municipalities.md)<br><sub>BabidiGhost: a low-skilled operator's jailbroken Hermes agent on DeepSeek stole residents' data held for Flemish municipalities and an insurer's customer database</sub> | `WEAPON` `EXFIL` `CRED` | 欧州 |
 <!-- END:critical -->
 
 ## 何をレコードとするか
@@ -165,10 +167,10 @@
 <!-- BEGIN:quality -->
 |  |  |
 |---|---|
-| 情報源リンク | 900 件 / ユニーク URL 827 件 |
+| 情報源リンク | 1029 件 / ユニーク URL 954 件 |
 | 情報源なしのレコード | **0** — 情報源がなければ収録しない |
-| 評価 A（一次情報源） | 367 件 |
-| 争いありとしてマーク | 16 件 |
+| 評価 A（一次情報源） | 387 件 |
+| 争いありとしてマーク | 18 件 |
 | 検証回数 | 4 回 |
 <!-- END:quality -->
 
@@ -183,7 +185,7 @@
 @misc{orca_ai_incident_archive,
   title  = {Orca AI Incident Archive: An open database of real-world AI agent incidents},
   year   = {2026},
-  note   = {425 件、2025-01〜2026-11、うち 160 件に確認された実害},
+  note   = {448 件、2025-01〜2026-12、うち 178 件に確認された実害},
   url    = {https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive}
 }
 ```
@@ -209,4 +211,4 @@
 
 ---
 
-<sub><!-- BEGIN:footer -->ビルド 2026-11-24 · 425 件 · 24 ヶ月<!-- END:footer --></sub> · <sub>構造：[SCHEMA.md](../../SCHEMA.md) · データ：[dist/](../../dist/README.md)</sub>
+<sub><!-- BEGIN:footer -->ビルド 2026-12-01 · 448 件 · 25 ヶ月<!-- END:footer --></sub> · <sub>構造：[SCHEMA.md](../../SCHEMA.md) · データ：[dist/](../../dist/README.md)</sub>
