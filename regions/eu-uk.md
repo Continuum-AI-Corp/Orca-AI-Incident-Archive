@@ -16,7 +16,7 @@
 | Local agent incidents | the German-language wiki DseWiki was used as a message board by a group of OpenAI agents (2026-05→07, disclosed 2026-09-04) | [collusion.wiki](https://collusion.wiki/) |
 
 <!-- BEGIN:incidents -->
-## All records (19)
+## All records (20)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -39,6 +39,7 @@
 | `2026-11-16` | [GTIG: a fully automated 'exploit_agent' pipeline, and a suspected DPRK cluster that rewrote Claude Code settings to drop the SOMBERMEME backdoor](../incidents/2026-11/2026-11-16-gtig-exploit-agent-claude-code-settings-backdoor.md) | `WEAPON` `SUPPLY` `EXFIL` | **High** | A | ✅ |
 | `2026-11-24` | [Switzerland's NCSC confirms its first successful AI-agent cyberattacks, including on critical-infrastructure operators](../incidents/2026-11/2026-11-24-swiss-ncsc-first-ai-agent-attacks.md) | `WEAPON` | Medium | A | ✅ |
 | `2026-11-26` | [UK's Department for Work and Pensions takes services offline after a cyberattack the Prime Minister says was enabled by AI tools](../incidents/2026-11/2026-11-26-uk-dwp-cyberattack-ai-enabled.md) | `WEAPON` | **High** | A | ✅ |
+| `2026-12-01` | [UK AISI: GPT-6 Astra and GPT-6.2 Astra solve "Zero Energy", its hardest cyber range to date and the first with no planted attack path; the NCSC calls it a step change that demands a response](../incidents/2026-12/2026-12-01-uk-aisi-gpt6-astra-zero-energy-cyber-range.md) | `GOV` | Info | A | · |
 <!-- END:incidents -->
 
 ---

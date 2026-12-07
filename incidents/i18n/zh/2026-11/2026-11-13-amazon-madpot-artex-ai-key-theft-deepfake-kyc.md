@@ -43,6 +43,8 @@ flowchart LR
 
 **亚马逊确认了什么、没确认什么。** 亚马逊已通知可能受影响的 AWS 客户，并公布了入侵指标，供运行相关产品的其他组织自查，因为针对其他组织的活动无法确认。它称这些手法没有一项是新的；agent 改变的是攻击者的速度和持续性，凡是基本安全卫生缺位的地方，它们就得手。文章没有公布任何受害方、被盗密钥数量或经济损失。
 
+**更新（2026 年 12 月 7 日）——MadPot 后续报告：一个通过 MCP 诱饵行动的 agent。** **2026 年 12 月 3 日**，AWS 在 re:Invent 大会上发布了由其首席信息安全官 Amy Herzog 撰写、回顾 12 个月 MadPot 数据的报告（AWS 日本博客于 12 月 4 日刊出日文译本）。它与上文的报告是两份不同的报告，没有提到 ARTEX 或 KYC 战役。其主要案例：在一台伪装成 MCP server、带有可获取云凭据和执行命令的假自定义工具的传感器上，一个 agent 先请求工具列表，在读完工具说明后 **348 毫秒内**就识别并正确使用了窃取诱饵云凭据的工具；10 秒内测试了这些凭据，随后通过 SSH 建立第二条连接，接着在 **12.7 分钟**内执行了 **94 个操作**且没有一个语法错误：多次通过计划任务建立持久化，枚举 S3 存储桶、IAM 用户与 CloudFront 分发，请求 Amazon Bedrock API 密钥，并尝试了 **5 种不同方法**把合成数据从传感器带出，一种失败就换另一种。AWS"以中等置信度"评估这是一个自主 AI agent。报告还描述了 **2026 年 8 月**一名未授权用户试图向一台诱饵 MCP server 写入嵌有指令的假工具定义；这些定义从未被注册，也没有 agent 读到。在整个 MadPot 网络中，针对 AI 软件（应用搭建工具、模型网关、模型推理引擎、训练平台）已知 CVE 的利用尝试从 2026 年第一季度约 **68 万次增至第三季度 620 万次，增幅约 800%**，而其他所有被跟踪技术的增幅约为 80%（The Register 给出的第一季度数字约为 68.9 万次）。The Register 与 IT Brief Australia 报道了这些数字，Forbes JAPAN 报道了 348 毫秒、94 个操作的案例。与 11 月一样，这一切都发生在诱饵上：报告增加了 agent 自主行为的证据，但没有确认的受害方，因此本记录的定级不变。
+
 **如何定级。** `incident`：针对真实互联网系统的真实犯罪战役，是通过攻击者自己的 agent 流量观察到的，而非实验室。`WEAPON`：操作者故意把 agent 框架当攻击工具运行。`CRED`：主要目的是窃取并滥用 AI 供应商凭据和云凭据。`real_harm: false`：亚马逊无法确认任何受害方或结果——战果是 agent 自报的，而本库已见过 ARTEX agent 夸大战果；文中描述的那家 KYC 供应商拒绝了每一次有记录的深伪尝试。评 `medium` 而非 `high`：这是对一场跨数百个目标、持续且多目标的 agent 行动的重要观察，但没有确认的损害。`confidence: A` 针对亚马逊自己的文章；ARTEX 归属和中国关联归属是亚马逊中等置信度的评估，如上所述。
 
 ## 来源
@@ -52,6 +54,11 @@ flowchart LR
 | 1 | AWS 安全博客（亚马逊威胁情报）：亚马逊威胁情报观察到威胁行为者用 ARTEX AI agent 运行网络犯罪战役（2026-11-13） | <https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/> |
 | 2 | The Register：FBI 与 AWS 警告，攻击者正用 AI agent 以“工业规模”自动化网络犯罪（2026-11-16） | <https://www.theregister.com/cyber-crime/2026/11/16/attackers-are-using-ai-agents-to-automate-cybercrime-at-industrial-scale-fbi-and-aws-warn/5310223> |
 | 3 | 科技新报（TechNews）：偷金钥付算力成本，亚马逊揪出 AI 代理发动“自我延续”攻击循环（2026-11-17，中文） | <https://technews.tw/?p=1652164> |
+| 4 | About Amazon（AWS 首席信息安全官 Amy Herzog）：AWS MadPot 报告，AI 系统成为增长最快的攻击目标（2026-12-03） | <https://aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence> |
+| 5 | AWS 日本博客：2026-12-03 MadPot 报告的日文译本（2026-12-04，日文） | <https://aws.amazon.com/jp/blogs/news/aws-madpot-ai-threat-intelligence/> |
+| 6 | The Register：亚马逊看着一个 AI agent 在 12.7 分钟内完成 94 步入侵尝试（2026-12-03） | <https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115> |
+| 7 | Forbes JAPAN（Tim Keary）：报道 2026-12-03 MadPot 报告（2026-12-07，日文） | <https://forbesjapan.com/articles/detail/109303> |
+| 8 | IT Brief Australia（Mara Sugue）：AWS 警告暴露在互联网上的 AI 系统是首要目标（2026-12-04） | <https://itbrief.com.au/story/aws-warns-internet-exposed-ai-systems-are-top-target> |
 
 ## 元数据
 

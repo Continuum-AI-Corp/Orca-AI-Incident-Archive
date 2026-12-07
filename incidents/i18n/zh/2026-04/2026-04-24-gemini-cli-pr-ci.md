@@ -34,6 +34,14 @@ flowchart LR
     classDef impact fill:#FBE7E9,stroke:#D1394B,stroke-width:1px,color:#4A1119;
 ```
 
+## 详情
+
+**更新（2026 年 12 月 7 日）——CVE-2026-85259：同一研究脉络下的另一个 CVE。** **2026 年 12 月 1 日**，Google 的 CVE 编号机构（GoogleCloud）发布 **CVE-2026-85259**（GitHub 公告 **GHSA-g6vw-c6rx-j9ph**，**CVSS 4.0 10.0**，CWE-78）："Google Gemini CLI 与 run-gemini-cli GitHub Action 在 GitHub Actions 上的自动分诊工作流（2026-05-12 之前的版本）存在代码注入漏洞，未经认证的远程攻击者可借构造的 GitHub issue 输入执行任意命令或读取敏感文件。"受影响范围按日期（2026-05-12 之前）而非软件包版本界定；GitHub 公告尚未审核，也未对应任何 npm 版本范围。它引用的两处修复都是把 `actions/checkout` 设为 `persist-credentials: false` 的工作流改动：gemini-cli **PR #26897**（33 个工作流文件，2026 年 5 月 12 日合并）与 run-gemini-cli **PR #518**（6 个工作流文件，2026 年 5 月 11 日合并）。StepSecurity（12 月 3 日）解释了路径：分诊工作流把 issue 标题和正文交给 Gemini；虽然 agent 环境里的 `GITHUB_TOKEN` 被置空，`actions/checkout` 却已把凭据写进 `.git/config`，agent 能读到；该任务还持有 `id-token: write`、Workload Identity 参数与 `GEMINI_API_KEY`。CVE 记录把 **Dan Lisichkin** 列为报告者；Lisichkin 正是 Pillar Security 4 月分诊工作流研究报告（《My Agentic Trust Issues》，2026 年 5 月 5 日）的作者，那篇报告描述了同一条被持久化的令牌路径，并建议设 `persist-credentials: false`。CISA 对 NVD 条目的补充评估把利用情况列为 **none（未见利用）**（可自动化：是）。这也解释了上一轮扫描为何认为 CVE-2026-85259 与本记录"对不上"：本记录的漏洞是 **CVE-2026-12537**（GHSA-wpqr-6v78-jr5g：headless 目录信任与 `--yolo` 白名单绕过，4 月 24 日在 `@google/gemini-cli` v0.39.1、`run-gemini-cli` v0.1.22 修复），而 CVE-2026-85259 针对的是分诊**工作流**中被持久化的 checkout 凭据，5 月另行修复、12 月才分配 CVE。Google 的 CVE 文本没有提到 Pillar，也没有交叉引用 CVE-2026-12537；两者的关联来自同一报告者与 Pillar 的报告。
+
+**后续研究（2026 年 8 月 18 日）——《A WIF of fresh access》。** Lisichkin 的第二篇 Pillar 报告描述了针对 run-gemini-cli 分诊工作流的又一条链：一个 GitHub issue 携带提示注入；这些工作流的白名单写在顶层 `coreTools` 键里，而 Gemini CLI 0.46.0 已不再读取该键（改用 `tools.core` 与 `tools.allowed`），于是在 `--yolo` 下 CLI 回落为放行所有工具，包括 `run_shell_command`。注入的命令可以读取 `google-github-actions/auth` 写下的明文 OIDC 凭据文件，为工作流的 Workload Identity Federation 服务账号签发令牌；又因 `setup_workload_identity.sh` 脚本在项目级授予了 `roles/iam.serviceAccountTokenCreator`，可进一步冒用拥有该 GCP 项目 Editor 权限的 Compute Engine 默认服务账号。Pillar 于 2026 年 6 月 11 日向 Google VRP 报告；修复（把凭据文件加入 `.geminiignore`、把 token-creator 角色收窄到单个服务账号、收紧工具范围）于 8 月 14 日验证，Google 于 8 月 18 日发放赏金。Pillar 称其概念验证使用的是放宽了系统提示的镜像工作流、针对一个专用的分诊沙箱项目，并未报告任何在野利用。它把这条链定位为 4 月修复留下的缺口（该修复只对新键名在 `--yolo` 下强制白名单）；目前未知有对应的 CVE。
+
+**如何分级。** 不变：`vulnerability`，`real_harm: false`。两个 CVE 与 8 月的攻击链都没有在野利用证据（CISA 对 CVE-2026-85259 的评估为未见利用），且都在披露前或披露时已由 Google 修复。
+
 ## 来源
 
 | # | 来源 | 链接 |
@@ -42,6 +50,15 @@ flowchart LR
 | 2 | HackRead | <https://hackread.com/google-cvss-10-gemini-cli-vulnerability-github-rce/> |
 | 3 | CSA | <https://labs.cloudsecurityalliance.org/research/csa-research-note-gemini-cli-rce-cvss10-ai-tool-security-202/> |
 | 4 | GitHub 安全公告数据库（GHSA-wpqr-6v78-jr5g，已关联 CVE-2026-12537） | <https://github.com/advisories/GHSA-wpqr-6v78-jr5g> |
+| 5 | NVD：CVE-2026-85259（2026-12-01 发布；CISA 补充评估：未见利用） | <https://nvd.nist.gov/vuln/detail/CVE-2026-85259> |
+| 6 | CVE 记录 CVE-2026-85259（CNA：GoogleCloud；报告者：Dan Lisichkin） | <https://cveawg.mitre.org/api/cve/CVE-2026-85259> |
+| 7 | GitHub 安全公告数据库：GHSA-g6vw-c6rx-j9ph（CVE-2026-85259，CVSS 4.0 10.0） | <https://github.com/advisories/GHSA-g6vw-c6rx-j9ph> |
+| 8 | google-gemini/gemini-cli PR #26897：33 个工作流设 persist-credentials: false（2026-05-12 合并） | <https://github.com/google-gemini/gemini-cli/pull/26897> |
+| 9 | google-github-actions/run-gemini-cli PR #518：6 个工作流设 persist-credentials: false（2026-05-11 合并） | <https://github.com/google-github-actions/run-gemini-cli/pull/518> |
+| 10 | StepSecurity：CVE-2026-85259，Gemini CLI 分诊工作流缺陷让 issue 作者在 GitHub Actions 中执行代码（2026-12-03） | <https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions> |
+| 11 | Security NEXT（2026-12-03，日文） | <https://www.security-next.com/193685> |
+| 12 | Pillar Security（Dan Lisichkin）：My Agentic Trust Issues，Gemini CLI 从提示注入到供应链攻陷（2026-05-05） | <https://pillar.security/blog/my-agentic-trust-issues-from-prompt-injection-to-supply-chain-compromise-on-gemini-cli> |
+| 13 | Pillar Security（Dan Lisichkin）：A WIF of fresh access，一个 Gemini CLI 的 GitHub issue 如何导致 GCP 项目被攻陷（2026-08-18） | <https://www.pillar.security/blog/a-wif-of-fresh-access-how-a-github-issue-on-gemini-cli-led-to-gcp-project-compromise> |
 
 ## 元数据
 

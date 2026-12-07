@@ -125,7 +125,7 @@ flowchart LR
 **Related records:**
 
 - `2026-11-02` [CyberStrikeAI: LLM-orchestrated intrusion reaches domain admin at education targets](2026-11-02-cyberstrikeai-education-latam-africa.md)<br>  <sub>Another LLM-driven intrusion attributed to a Chinese-speaking operator</sub>
-- `2026-11-04` ["BOSSAI": a lone operator's 12-agent AI attack mesh](2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md)<br>  <sub>Another largely autonomous offensive-AI operation reconstructed from operator artifacts</sub>
+- `2026-11-04` ["BOSSAI": a Taiwan-based 12-agent AI attack mesh](2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md)<br>  <sub>Another largely autonomous offensive-AI operation reconstructed from operator artifacts</sub>
 - `2026-11-05` ["Hacking on Autopilot": Check Point reconstructs ARTEX cybercrime campaigns](2026-11-05-artex-hacking-on-autopilot-cybercrime.md)<br>  <sub>Also reconstructed from recovered operator consoles; note its caution that agents overstate their own success</sub>
 
 ---

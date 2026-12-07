@@ -45,6 +45,18 @@ flowchart LR
 
 **一项平行的演示。** The Register 报道了丹麦咨询公司 Baldur 在同一个周末发布的另一项独立测试：Baldur 在自家网站上放置假注释和误导性的错误信息，诱使一个 ARTEX agent 运行了一段脚本，在 ARTEX 容器里弹回了反向 shell。那项工作用的是不同的手法，不属于本公告。
 
+**更新（2026 年 12 月 7 日）——BaaRai 的其他公告及其 CVE。** GHSA-9fqx-7xv3-gj58 是 BaaRai 于 2026 年 12 月 1 日在 `BaaRai/ARTEX` 仓库约一分钟内发布的 **25 份公告**之一（严重 4、高 10、中 8、低 3）。另外，CVE 编号机构 **VulnCheck** 已为 BaaRai 的若干份*更早*的公告分配 CVE，于 12 月 1 日和 6 日在 NVD 发布。下表列出其中 5 个，首次发布日期取自仓库自己的公告记录，CVSS 3.1 分数取自 VulnCheck 的 NVD 条目：
+
+| 公告（首次发布） | CVE（NVD 发布） | 问题 | CVSS 3.1 | 修复版本 |
+|---|---|---|---|---|
+| GHSA-q4j5-2wwq-gmq5（2026-11-05） | CVE-2026-140422（2026-12-01） | 未初始化实例上，可经首次运行接口 `/api/auth/init` 未认证认领管理员账号 | 8.1 | CVE 记为 0.5.0（公告记为 0.5.1） |
+| GHSA-q4j5-2wwq-gmq5（2026-11-05） | CVE-2026-140365（2026-12-01） | `POST /api/auth/login` 无限速、锁定或退避；接受 8 位管理员密码 | 8.1 | 0.5.1 |
+| GHSA-9v26-q86m-gcj3（2026-11-21） | CVE-2026-145659（2026-12-06） | 经录制代理或单工具代理转发的请求绕过目标关卡的 IP 固定，DNS 重绑定或误导性代理可触达未批准的地址 | 9.8 | 0.7.0 |
+| GHSA-m4h4-qcv8-x4c8（2026-11-21） | CVE-2026-145661（2026-12-06） | 工作区文件 API 让已认证用户可列出、下载、覆盖或删除 `data/traffic/_ca` 下抓包代理的 MITM CA 私钥 | 8.8 | 0.7.0 |
+| GHSA-fjhc-prxm-c237（2026-11-21） | CVE-2026-145658（2026-12-06） | 资产 DSL 中的 OR 表达式逃出单任务范围子句，任务 agent 或操作者可读取其他任务的资产 | 6.5 | 0.7.0 |
+
+VulnCheck 还为 12 月 1 日的两份公告（GHSA-r7q2-923j-j8wr、GHSA-q37j-63cc-cr7p）分配了 CVE-2026-138590 与 CVE-2026-138591（12 月 1 日），为 11 月 21 日的另两份公告分配了 CVE-2026-145660 与 CVE-2026-145662（12 月 6 日）；GHSA-9fqx-7xv3-gj58 本身仍无 CVE。对 CVE-2026-140422 与 CVE-2026-140365，CISA 的补充评估把利用情况列为未见利用；12 月 6 日的条目尚无补充评估。这些事实只来自维护方公告与 NVD 条目，没有独立报道，因此仅作为 ARTEX 在本公告前后收到多少安全修复的背景列出，不改变本记录的定级。
+
 **如何定级。** 按 SCAN.md §1.1.1 的门槛：**第 1 关（攻击面）**——通过：入口是 agent 的感知通道（抓取到的页面内容），失守发生在工具派发和审批关卡，影响越过了 agent 的凭据边界。**第 2 关（排除通用缺陷）**——通过：这是针对有 shell 权限的 agent 的间接提示注入（CWE-1427），不是通用 Web 缺陷。**第 3 关（严重度）**——通过：公告评分 CVSS 3.1 9.6，Endor 对隔离较好的默认部署也评为 8.2。**第 4 关（成簇只出一条）**——一份公告，一条记录。**第 5 关（单轮配额）**——本条占用本轮 sweep 的一个 CVE 类名额，尽管尚未分配 CVE。`IPI` 是因为 agent 读取的页面中的恶意内容驱动了它的工具调用，`CRED` 是因为演示出的影响是从共享会话记录中读取其他客户被声明的凭据。评 `high`：这是一个已在真实入侵中使用的框架里的严重缺陷，但未见在野利用，且披露时已修复。可信度 `A` 针对维护者自己的公告和报告者的复现。
 
 ## 来源
@@ -56,6 +68,16 @@ flowchart LR
 | 3 | Dark Reading：Artex 漏洞把网站变成攻击者的命令平台（2026-12-02） | <https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands> |
 | 4 | Threadlinqs Intelligence：TL-2026-7187，ARTEX（BaaRai）提示注入到远程代码执行，检测说明 | <https://intel.threadlinqs.com/threat/TL-2026-7187> |
 | 5 | The Register：Baldur 另行演示经目标网站在 ARTEX 中植入反向 shell（2026-11-30） | <https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498> |
+| 6 | BaaRai/ARTEX：仓库安全公告列表（2026-12-01 发布 25 份） | <https://github.com/BaaRai/ARTEX/security/advisories> |
+| 7 | BaaRai/ARTEX：GHSA-q4j5-2wwq-gmq5，未初始化实例可被未认证接管管理员、登录无限速（2026-11-05） | <https://github.com/BaaRai/ARTEX/security/advisories/GHSA-q4j5-2wwq-gmq5> |
+| 8 | BaaRai/ARTEX：GHSA-9v26-q86m-gcj3，经代理的请求绕过目标关卡的 IP 固定（2026-11-21） | <https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9v26-q86m-gcj3> |
+| 9 | BaaRai/ARTEX：GHSA-m4h4-qcv8-x4c8，工作区文件 API 暴露抓包代理的 MITM CA 私钥（2026-11-21） | <https://github.com/BaaRai/ARTEX/security/advisories/GHSA-m4h4-qcv8-x4c8> |
+| 10 | BaaRai/ARTEX：GHSA-fjhc-prxm-c237，资产 DSL 中的 OR 表达式逃出单任务范围（2026-11-21） | <https://github.com/BaaRai/ARTEX/security/advisories/GHSA-fjhc-prxm-c237> |
+| 11 | NVD：CVE-2026-140422（CNA：VulnCheck，2026-12-01 发布） | <https://nvd.nist.gov/vuln/detail/CVE-2026-140422> |
+| 12 | NVD：CVE-2026-140365（CNA：VulnCheck，2026-12-01 发布） | <https://nvd.nist.gov/vuln/detail/CVE-2026-140365> |
+| 13 | NVD：CVE-2026-145659（CNA：VulnCheck，2026-12-06 发布） | <https://nvd.nist.gov/vuln/detail/CVE-2026-145659> |
+| 14 | NVD：CVE-2026-145661（CNA：VulnCheck，2026-12-06 发布） | <https://nvd.nist.gov/vuln/detail/CVE-2026-145661> |
+| 15 | NVD：CVE-2026-145658（CNA：VulnCheck，2026-12-06 发布） | <https://nvd.nist.gov/vuln/detail/CVE-2026-145658> |
 
 ## 元数据
 

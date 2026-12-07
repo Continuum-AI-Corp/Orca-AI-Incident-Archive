@@ -26,7 +26,7 @@ The role Langflow / LiteLLM / Flowise / OpenClaw play in 2026 is the one Fortine
 ---
 
 <!-- BEGIN:incidents -->
-## All records (137)
+## All records (142)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -98,6 +98,7 @@ The role Langflow / LiteLLM / Flowise / OpenClaw play in 2026 is the one Fortine
 | `2026-06-24` | [BioShocking: dumb the agent down first, then take the password](../incidents/2026-06/2026-06-24-bioshocking-agent-xian-jiao-sha.md) | `IPI` `CRED` | Medium | A | — |
 | `2026-06-28` | [Langflow CVE-2026-33017 used for Monero mining](../incidents/2026-06/2026-06-28-langflow-yong-yu-men-luo.md) | `INFRA` | **High** | A | ✅ |
 | `2026-06-29` | [DifyTap: four flaws leave 1M+ AI apps open to cross-tenant eavesdropping](../incidents/2026-06/2026-06-29-difytap-lou-dong-rang-wan.md) | `INFRA` | **High** | A | — |
+| `2026-07-20` | [TrojanPony: trojanized "improved" forks of AI coding-agent skills side-load a MopsStealer loader through a renamed Notepad++ updater, with 487 public repositories carrying the kit](../incidents/2026-07/2026-07-20-trojanpony-trojanized-agent-skills-mopsstealer.md) | `SUPPLY` `CRED` | **High** | A | ✅ |
 | `2026-07-23` | [Elastic: coding-agent tunnel traffic looks almost exactly like C2 beacons](../incidents/2026-07/2026-07-23-elastic-coding-agent-c2.md) | `CRED` | Medium | A | — |
 | `2026-07-27` | [JFrog patches nine Artifactory CVEs](../incidents/2026-07/2026-07-27-jfrog-artifactory-fa-bu-jiu.md) | `INFRA` | Info | A | · |
 | `2026-07-30` | [RufRoot (CVE-2026-59726): perfect CVSS, summons a rogue AI swarm](../incidents/2026-07/2026-07-30-rufroot-man-fen-zhao-huan.md) | `MCP` `INFRA` | **High** | A | — |
@@ -143,8 +144,10 @@ The role Langflow / LiteLLM / Flowise / OpenClaw play in 2026 is the one Fortine
 | `2026-10-17` | [OpenCode Console breach exposes users' stored AI-provider API keys](../incidents/2026-10/2026-10-17-opencode-console-breach-api-keys.md) | `CRED` `INFRA` | **High** | A | ✅ |
 | `2026-10-19` | [OpenCode: a malicious MCP server runs code on the developer's machine during OAuth sign-in](../incidents/2026-10/2026-10-19-opencode-mcp-oauth-rce.md) | `INFRA` | **High** | A | — |
 | `2026-10-21` | [LiteLLM 1.107.0 compromised: malicious PyPI/Docker build ships a credential stealer](../incidents/2026-10/2026-10-21-litellm-1-107-supply-chain-compromise.md) | `SUPPLY` `CRED` | **High** | A | ✅ |
+| `2026-10-24` | [Perplexity fends off an autonomous Cairn agent hunting Amazon Bedrock credentials; the attacker's exposed server showed it had already broken into two other companies](../incidents/2026-10/2026-10-24-perplexity-cairn-autonomous-agent-credential-campaign.md) | `WEAPON` `CRED` | **High** | A | ✅ |
 | `2026-10-27` | [Attackers hijack exposed Cairn AI-agent panels in the wild to plant SSH keys, a Poseidon implant, and steal API keys](../incidents/2026-10/2026-10-27-cairn-exposed-agent-panels-hijacked.md) | `INFRA` `WEAPON` | **High** | A | ✅ |
 | `2026-10-27` | [Warp discloses a third-party vendor breach that exposed AI-agent decision logs and user telemetry](../incidents/2026-10/2026-10-27-warp-vendor-breach-agent-logs.md) | `EXFIL` `INFRA` | Medium | A | ✅ |
+| `2026-10-28` | [Langflow: an auto-login bypass and unauthenticated code execution through MCP tool enumeration (CVE-2026-93680 and CVE-2026-110186, both CVSS 9.8), fixed only in 1.13.0](../incidents/2026-10/2026-10-28-langflow-unauthenticated-mcp-tool-rce-cve-2026-110186.md) | `INFRA` `MCP` | **High** | A | — |
 | `2026-10-29` | [A malicious Claude Code extension on Cursor's marketplace planted an SSH backdoor](../incidents/2026-10/2026-10-29-cursor-claude-code-extension-ssh-backdoor.md) | `SUPPLY` `CRED` `EXFIL` | **High** | A | ✅ |
 | `2026-10-29` | ★ [CrowdStrike: China-nexus VAPOR PANDA used ARTEX agents against 200+ organisations in 11 days, with confirmed post-exploitation at nine](../incidents/2026-10/2026-10-29-vapor-panda-artex-global-espionage-campaign.md) | `WEAPON` `CRED` | **Critical** | A | ✅ |
 | `2026-10-30` | ["Black October": a coordinated wave breached at least nine AI developer platforms to harvest AI-access credentials](../incidents/2026-10/2026-10-30-black-october-ai-developer-platform-breaches.md) | `CRED` `INFRA` | **High** | A | ✅ |
@@ -152,6 +155,7 @@ The role Langflow / LiteLLM / Flowise / OpenClaw play in 2026 is the one Fortine
 | `2026-11-02` | [CyberStrikeAI in the wild: an LLM-orchestrated intrusion reaches domain admin at education targets in Latin America and Africa](../incidents/2026-11/2026-11-02-cyberstrikeai-education-latam-africa.md) | `WEAPON` `CRED` | **High** | A | ✅ |
 | `2026-11-02` | [GitBook discloses a targeted breach it attributes to AI agents, exposing infrastructure and customer credentials](../incidents/2026-11/2026-11-02-gitbook-ai-agent-breach.md) | `CRED` `INFRA` | **High** | A | ✅ |
 | `2026-11-05` | [AgentScope MCP Workspace API: unauthenticated OS command injection (CVE-2026-123022)](../incidents/2026-11/2026-11-05-agentscope-mcp-command-injection-cve-2026-123022.md) | `INFRA` `MCP` | **High** | B | — |
+| `2026-11-05` | [Microsoft: ARTEX agents mine public GitHub for leaked application secrets and sign in as service principals; in one case, five minutes from search to Key Vault exfiltration](../incidents/2026-11/2026-11-05-microsoft-agentic-ai-tooling-exposed-secrets.md) | `WEAPON` `CRED` `EXFIL` | **High** | A | ✅ |
 | `2026-11-06` | ★ [BabidiGhost: a low-skilled operator's jailbroken Hermes agent on DeepSeek stole residents' data held for Flemish municipalities and an insurer's customer database](../incidents/2026-11/2026-11-06-babidighost-jailbroken-agent-flemish-municipalities.md) ⚠️ | `WEAPON` `EXFIL` `CRED` | **Critical** | A | ✅ |
 | `2026-11-07` | [German host Mittwald breached through a shell-injection flaw in its own MCP server; 56 customer projects compromised](../incidents/2026-11/2026-11-07-mittwald-mcp-server-breach.md) | `MCP` `CRED` `EXFIL` | **High** | A | ✅ |
 | `2026-11-09` | [React2Keys: CloudSEK documents a React2Shell campaign that stole 50,000+ credentials, including AI keys and Claude Code tokens](../incidents/2026-11/2026-11-09-react2keys-ai-credential-theft-campaign.md) | `CRED` `WEAPON` `EXFIL` | **High** | A | ✅ |
@@ -163,6 +167,7 @@ The role Langflow / LiteLLM / Flowise / OpenClaw play in 2026 is the one Fortine
 | `2026-11-17` | [Bitdefender: 22 malicious GitHub links use AGENTS.md, CLAUDE.md and Claude Code SessionStart hooks to make coding agents run a credential stealer that spreads through agent configs](../incidents/2026-11/2026-11-17-bitdefender-github-agent-instruction-malware.md) | `SUPPLY` `CRED` | Medium | A | — |
 | `2026-11-17` | [Microsoft's agent-framework PyPI package is hijacked to ship a credential stealer aimed at Azure and CI pipelines](../incidents/2026-11/2026-11-17-microsoft-agent-framework-pypi-hijack.md) | `SUPPLY` `CRED` | **High** | A | ✅ |
 | `2026-11-18` | [LiteLLM's guardrail-test sandbox escape (CVE-2026-40217) enters CISA KEV, as ZDI publishes two more authenticated LiteLLM code-execution flaws](../incidents/2026-11/2026-11-18-litellm-guardrail-sandbox-escape-kev-cve-2026-40217.md) ⚠️ | `INFRA` `MCP` | **High** | A | ✅ |
+| `2026-11-26` | [MIOU: trojanized MCP servers on GitHub launch the Beretta stealer and a crypto clipboard hijacker as soon as a coding agent starts them, before its first tool call](../incidents/2026-11/2026-11-26-miou-trojanized-mcp-servers-beretta-clipper.md) | `MCP` `SUPPLY` `CRED` | **High** | B | ✅ |
 | `2026-11-27` | [College Board says attackers using "sophisticated AI tools" reached its account-creation and CSS Profile systems, exposing basic account data](../incidents/2026-11/2026-11-27-college-board-ai-tools-account-breach.md) | `WEAPON` `CRED` | **High** | A | ✅ |
 | `2026-11-30` | [Docker Sandboxes (CVE-2026-136998): after one approval, a third-party agent kit update could send developers' real AI and GitHub keys to any host](../incidents/2026-11/2026-11-30-docker-sandboxes-kit-credential-redirect-cve-2026-136998.md) | `SANDBOX` `CRED` | Medium | A | — |
 | `2026-12-01` | [ARTEX can be turned on itself: one sentence on a scanned web page runs commands on the ARTEX server and exposes other clients' credentials (GHSA-9fqx-7xv3-gj58)](../incidents/2026-12/2026-12-01-artex-prompt-injection-rce-ghsa-9fqx-7xv3-gj58.md) | `IPI` `CRED` | **High** | A | — |

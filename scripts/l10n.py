@@ -197,6 +197,8 @@ REGION_NAME = {
            "ko": "\ub124\ub35c\ub780\ub4dc", "de": "Niederlande", "fr": "Pays-Bas", "es": "Pa\u00edses Bajos"},
     "CA": {"en": "Canada", "zh": "\u52a0\u62ff\u5927", "ja": "\u30ab\u30ca\u30c0",
            "ko": "\uce90\ub098\ub2e4", "de": "Kanada", "fr": "Canada", "es": "Canad\u00e1"},
+    "GH": {"en": "Ghana", "zh": "\u52a0\u7eb3", "ja": "\u30ac\u30fc\u30ca",
+           "ko": "\uac00\ub098", "de": "Ghana", "fr": "Ghana", "es": "Ghana"},
     "RU": {"en": "Russia", "zh": "\u4fc4\u7f57\u65af", "ja": "\u30ed\u30b7\u30a2",
            "ko": "\ub7ec\uc2dc\uc544", "de": "Russland", "fr": "Russie", "es": "Rusia"},
     "KP": {"en": "North Korea", "zh": "\u671d\u9c9c", "ja": "\u5317\u671d\u9bae",

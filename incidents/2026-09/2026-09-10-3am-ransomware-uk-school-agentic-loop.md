@@ -126,7 +126,7 @@ flowchart LR
 **Related records:**
 
 - `2026-11-02` [CyberStrikeAI in the wild: an LLM-orchestrated intrusion reaches domain admin at education targets in Latin America and Africa](../2026-11/2026-11-02-cyberstrikeai-education-latam-africa.md)<br>  <sub>Another education-sector intrusion reaching domain admin with LLM help</sub>
-- `2026-11-04` ["BOSSAI": Acronis documents a lone operator's 12-agent AI attack mesh that breached emergency services across three countries](../2026-11/2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md)<br>  <sub>Another vendor reconstruction of a human operator working with AI agents</sub>
+- `2026-11-04` ["BOSSAI": Acronis documents a Taiwan-based 12-agent AI attack mesh that breached emergency services across three countries](../2026-11/2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md)<br>  <sub>Another vendor reconstruction of a human operator working with AI agents</sub>
 - `2026-11-05` ["Hacking on Autopilot": Check Point reconstructs ARTEX cybercrime campaigns from recovered operator consoles](../2026-11/2026-11-05-artex-hacking-on-autopilot-cybercrime.md)<br>  <sub>Cybercriminals using agentic frameworks, documented from recovered consoles</sub>
 
 ---

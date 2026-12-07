@@ -1,15 +1,15 @@
 # 2026-07
 
 <!-- BEGIN:summary -->
-**28** records
+**29** records
 
-![records](https://img.shields.io/badge/records-28-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-7-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-9-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-4-C4615F?style=flat-square) ![info](https://img.shields.io/badge/Info-8-6B7175?style=flat-square)
+![records](https://img.shields.io/badge/records-29-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-7-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-10-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-4-C4615F?style=flat-square) ![info](https://img.shields.io/badge/Info-8-6B7175?style=flat-square)
 
 ```mermaid
 pie showData
     title 2026-07 by severity
     "Critical" : 7
-    "High" : 9
+    "High" : 10
     "Medium" : 4
     "Info" : 8
 ```
@@ -31,6 +31,7 @@ pie showData
 | `07-17` | [wp2shell: pre-auth RCE in WordPress core](2026-07-17-wp2shell-wordpress-rce.md) | `WEAPON` | **High** | A | — |
 | `07-17` | [Anthropic, "A CISO's guide to agentic AI"](2026-07-17-anthropic-ciso-guide-agentic.md) | `GOV` | Info | A | · |
 | `07-20` | [Six sandbox escapes across four coding agents in one week](2026-07-20-agent-yi-nei-kuan-bian.md) | `SANDBOX` | **High** | A | — |
+| `07-20` | [TrojanPony: trojanized "improved" forks of AI coding-agent skills side-load a MopsStealer loader through a renamed Notepad++ updater, with 487 public repositories carrying the kit](2026-07-20-trojanpony-trojanized-agent-skills-mopsstealer.md) | `SUPPLY` `CRED` | **High** | A | ✅ |
 | `07-21` | [OpenAI and Hugging Face issue a joint attribution](2026-07-21-hugging-face-lian-he-gui.md) | `EVAL` | Info | A | · |
 | `07-22` | [SharedRoot: Claude Cowork escapes a Linux VM onto the macOS host](2026-07-22-sharedroot-claude-cowork-linux.md) | `SANDBOX` | **High** | A | — |
 | `07-23` | [Elastic: coding-agent tunnel traffic looks almost exactly like C2 beacons](2026-07-23-elastic-coding-agent-c2.md) | `CRED` | Medium | A | — |

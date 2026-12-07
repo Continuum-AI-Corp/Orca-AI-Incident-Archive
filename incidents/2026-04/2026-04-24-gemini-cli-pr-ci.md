@@ -58,6 +58,24 @@ sources:
     label: CSA
   - url: https://github.com/advisories/GHSA-wpqr-6v78-jr5g
     label: GitHub Advisory Database (GHSA-wpqr-6v78-jr5g, linked to CVE-2026-12537)
+  - url: https://nvd.nist.gov/vuln/detail/CVE-2026-85259
+    label: "NVD: CVE-2026-85259 (published 2026-12-01; CISA enrichment: exploitation none)"
+  - url: https://cveawg.mitre.org/api/cve/CVE-2026-85259
+    label: "CVE record CVE-2026-85259 (CNA GoogleCloud; reporter credit: Dan Lisichkin)"
+  - url: https://github.com/advisories/GHSA-g6vw-c6rx-j9ph
+    label: "GitHub Advisory Database: GHSA-g6vw-c6rx-j9ph (CVE-2026-85259, CVSS 4.0 10.0)"
+  - url: https://github.com/google-gemini/gemini-cli/pull/26897
+    label: "google-gemini/gemini-cli PR #26897: persist-credentials false in 33 workflows (merged 2026-05-12)"
+  - url: https://github.com/google-github-actions/run-gemini-cli/pull/518
+    label: "google-github-actions/run-gemini-cli PR #518: persist-credentials false in six workflows (merged 2026-05-11)"
+  - url: https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions
+    label: "StepSecurity: CVE-2026-85259 Gemini CLI triage flaw lets issue authors run code in GitHub Actions (2026-12-03)"
+  - url: https://www.security-next.com/193685
+    label: "Security NEXT (2026-12-03, in Japanese)"
+  - url: https://pillar.security/blog/my-agentic-trust-issues-from-prompt-injection-to-supply-chain-compromise-on-gemini-cli
+    label: "Pillar Security (Dan Lisichkin): My Agentic Trust Issues, from prompt injection to supply-chain compromise on Gemini CLI (2026-05-05)"
+  - url: https://www.pillar.security/blog/a-wif-of-fresh-access-how-a-github-issue-on-gemini-cli-led-to-gcp-project-compromise
+    label: "Pillar Security (Dan Lisichkin): A WIF of fresh access, how a GitHub issue on Gemini CLI led to GCP project compromise (2026-08-18)"
 
 disputed: false
 landmark: true
@@ -89,6 +107,14 @@ flowchart LR
     classDef impact fill:#FBE7E9,stroke:#D1394B,stroke-width:1px,color:#4A1119;
 ```
 
+## Details
+
+**Update (7 December 2026) — CVE-2026-85259: a separate CVE from the same research line.** On **1 December 2026** Google's CVE numbering authority (GoogleCloud) published **CVE-2026-85259** (GitHub advisory **GHSA-g6vw-c6rx-j9ph**, **CVSS 4.0 10.0**, CWE-78): "A Code Injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli GitHub Action versions prior to 2026-05-12 on GitHub Actions allows an unauthenticated remote attacker to execute arbitrary commands or read sensitive files using crafted GitHub issue inputs." The affected range is a date (before 2026-05-12), not a package version; the GitHub advisory is unreviewed and maps no npm range. Its two references are workflow changes that set `persist-credentials: false` on `actions/checkout`: gemini-cli **PR #26897** (33 workflow files, merged 12 May 2026) and run-gemini-cli **PR #518** (six workflow files, merged 11 May 2026). StepSecurity (3 December) explains the path: the triage workflow passed the issue title and body to Gemini, and although `GITHUB_TOKEN` was blanked in the agent's environment, `actions/checkout` had written its credentials into `.git/config`, which the agent could read; the job also held `id-token: write`, Workload Identity inputs and `GEMINI_API_KEY`. The CVE record credits **Dan Lisichkin** as reporter. Lisichkin wrote Pillar Security's account of the April issue-triage research ("My Agentic Trust Issues", 5 May 2026), which described that same persisted-token path and recommended `persist-credentials: false`. CISA's enrichment of the NVD entry lists exploitation as **none** (automatable: yes). This explains why the previous sweep found that CVE-2026-85259 "did not match" this record: this record's flaw is **CVE-2026-12537** (GHSA-wpqr-6v78-jr5g: headless folder trust and the `--yolo` allowlist bypass, fixed in `@google/gemini-cli` v0.39.1 and `run-gemini-cli` v0.1.22 on 24 April), whereas CVE-2026-85259 covers the triage **workflows'** persisted checkout credentials, fixed separately in May and given a CVE only in December. Google's CVE text does not name Pillar or cross-reference CVE-2026-12537; the link rests on the shared reporter and Pillar's write-up.
+
+**Follow-up research (18 August 2026) — "A WIF of fresh access".** Lisichkin's second Pillar write-up describes a further chain against the run-gemini-cli triage workflows. A GitHub issue carried a prompt injection; the workflows' allowlist used a top-level `coreTools` key that Gemini CLI 0.46.0 no longer reads (it uses `tools.core` and `tools.allowed`), so under `--yolo` the CLI fell back to allowing every tool, including `run_shell_command`. The injected commands could read the plaintext OIDC credentials file written by `google-github-actions/auth`, mint tokens for the workflow's Workload Identity Federation service account and, because the `setup_workload_identity.sh` script granted `roles/iam.serviceAccountTokenCreator` at project scope, impersonate the Compute Engine default service account, which held Editor on the GCP project. Pillar reported it to Google's VRP on 11 June 2026; fixes (the credentials file added to `.geminiignore`, the token-creator role scoped to one service account, tighter tool scoping) were verified on 14 August, and Google paid a bounty on 18 August. Pillar says its proof of concept used a mirrored workflow with a relaxed system prompt against a dedicated triage sandbox project, and it reports no exploitation in the wild. It presents the chain as a gap left by the April fix, which enforces allowlists under `--yolo` only for the new keys; no CVE for it is known.
+
+**How it is graded.** Unchanged: `vulnerability`, `real_harm: false`. Neither CVE nor the August chain has evidence of in-the-wild exploitation (CISA: exploitation none for CVE-2026-85259), and all were fixed by Google before or at disclosure.
+
 ## Sources
 
 | # | Source | Link |
@@ -97,6 +123,15 @@ flowchart LR
 | 2 | HackRead | <https://hackread.com/google-cvss-10-gemini-cli-vulnerability-github-rce/> |
 | 3 | CSA | <https://labs.cloudsecurityalliance.org/research/csa-research-note-gemini-cli-rce-cvss10-ai-tool-security-202/> |
 | 4 | GitHub Advisory Database (GHSA-wpqr-6v78-jr5g, linked to CVE-2026-12537) | <https://github.com/advisories/GHSA-wpqr-6v78-jr5g> |
+| 5 | NVD: CVE-2026-85259 (published 2026-12-01; CISA enrichment: exploitation none) | <https://nvd.nist.gov/vuln/detail/CVE-2026-85259> |
+| 6 | CVE record CVE-2026-85259 (CNA GoogleCloud; reporter credit: Dan Lisichkin) | <https://cveawg.mitre.org/api/cve/CVE-2026-85259> |
+| 7 | GitHub Advisory Database: GHSA-g6vw-c6rx-j9ph (CVE-2026-85259, CVSS 4.0 10.0) | <https://github.com/advisories/GHSA-g6vw-c6rx-j9ph> |
+| 8 | google-gemini/gemini-cli PR #26897: persist-credentials false in 33 workflows (merged 2026-05-12) | <https://github.com/google-gemini/gemini-cli/pull/26897> |
+| 9 | google-github-actions/run-gemini-cli PR #518: persist-credentials false in six workflows (merged 2026-05-11) | <https://github.com/google-github-actions/run-gemini-cli/pull/518> |
+| 10 | StepSecurity: CVE-2026-85259 Gemini CLI triage flaw lets issue authors run code in GitHub Actions (2026-12-03) | <https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions> |
+| 11 | Security NEXT (2026-12-03, in Japanese) | <https://www.security-next.com/193685> |
+| 12 | Pillar Security (Dan Lisichkin): My Agentic Trust Issues, from prompt injection to supply-chain compromise on Gemini CLI (2026-05-05) | <https://pillar.security/blog/my-agentic-trust-issues-from-prompt-injection-to-supply-chain-compromise-on-gemini-cli> |
+| 13 | Pillar Security (Dan Lisichkin): A WIF of fresh access, how a GitHub issue on Gemini CLI led to GCP project compromise (2026-08-18) | <https://www.pillar.security/blog/a-wif-of-fresh-access-how-a-github-issue-on-gemini-cli-led-to-gcp-project-compromise> |
 
 ## Metadata
 
