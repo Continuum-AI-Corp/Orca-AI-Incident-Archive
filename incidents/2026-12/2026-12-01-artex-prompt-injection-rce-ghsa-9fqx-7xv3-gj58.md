@@ -52,6 +52,26 @@ sources:
     label: "Threadlinqs Intelligence: TL-2026-7187, ARTEX (BaaRai) prompt injection to RCE, detection notes"
   - url: https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498
     label: "The Register: Baldur's separate demonstration of an ARTEX reverse shell planted through a target site (2026-11-30)"
+  - url: https://github.com/BaaRai/ARTEX/security/advisories
+    label: "BaaRai/ARTEX: repository security advisories (25 published on 2026-12-01)"
+  - url: https://github.com/BaaRai/ARTEX/security/advisories/GHSA-q4j5-2wwq-gmq5
+    label: "BaaRai/ARTEX: GHSA-q4j5-2wwq-gmq5, unauthenticated admin takeover on uninitialized instances and missing login rate limit (2026-11-05)"
+  - url: https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9v26-q86m-gcj3
+    label: "BaaRai/ARTEX: GHSA-9v26-q86m-gcj3, proxy-routed requests bypass target-gate IP pinning (2026-11-21)"
+  - url: https://github.com/BaaRai/ARTEX/security/advisories/GHSA-m4h4-qcv8-x4c8
+    label: "BaaRai/ARTEX: GHSA-m4h4-qcv8-x4c8, workspace file API exposes the capture-proxy MITM CA private key (2026-11-21)"
+  - url: https://github.com/BaaRai/ARTEX/security/advisories/GHSA-fjhc-prxm-c237
+    label: "BaaRai/ARTEX: GHSA-fjhc-prxm-c237, OR expression in the asset DSL escapes the per-task scope (2026-11-21)"
+  - url: https://nvd.nist.gov/vuln/detail/CVE-2026-140422
+    label: "NVD: CVE-2026-140422 (CNA VulnCheck, published 2026-12-01)"
+  - url: https://nvd.nist.gov/vuln/detail/CVE-2026-140365
+    label: "NVD: CVE-2026-140365 (CNA VulnCheck, published 2026-12-01)"
+  - url: https://nvd.nist.gov/vuln/detail/CVE-2026-145659
+    label: "NVD: CVE-2026-145659 (CNA VulnCheck, published 2026-12-06)"
+  - url: https://nvd.nist.gov/vuln/detail/CVE-2026-145661
+    label: "NVD: CVE-2026-145661 (CNA VulnCheck, published 2026-12-06)"
+  - url: https://nvd.nist.gov/vuln/detail/CVE-2026-145658
+    label: "NVD: CVE-2026-145658 (CNA VulnCheck, published 2026-12-06)"
 disputed: false
 landmark: false
 scan_month: 2026-12
@@ -94,6 +114,18 @@ flowchart LR
 
 **A parallel demonstration.** The Register reports a separate test by the Danish consultancy Baldur, published the same weekend, in which fake comments on Baldur's own site and misleading error messages led an ARTEX agent to run a script that returned a reverse shell in the ARTEX container. That work used different techniques and is not part of this advisory.
 
+**Update (7 December 2026) — the other BaaRai advisories and their CVEs.** GHSA-9fqx-7xv3-gj58 was one of **25 advisories** BaaRai published on the `BaaRai/ARTEX` repository within about a minute on 1 December 2026 (4 critical, 10 high, 8 medium, 3 low). Separately, the CVE numbering authority **VulnCheck** has assigned CVEs to several *earlier* BaaRai advisories, published on NVD on 1 and 6 December. Five of them are listed below, with first-publication dates from the repository's own advisory records and CVSS 3.1 scores from VulnCheck's NVD entries:
+
+| Advisory (first published) | CVE (on NVD) | Issue | CVSS 3.1 | Fixed in |
+|---|---|---|---|---|
+| GHSA-q4j5-2wwq-gmq5 (2026-11-05) | CVE-2026-140422 (2026-12-01) | Unauthenticated claim of the admin account through the first-run `/api/auth/init` endpoint on uninitialised instances | 8.1 | 0.5.0 per the CVE (the advisory lists 0.5.1) |
+| GHSA-q4j5-2wwq-gmq5 (2026-11-05) | CVE-2026-140365 (2026-12-01) | No rate limit, lockout or backoff on `POST /api/auth/login`; 8-character admin passwords accepted | 8.1 | 0.5.1 |
+| GHSA-9v26-q86m-gcj3 (2026-11-21) | CVE-2026-145659 (2026-12-06) | Requests routed through the recording proxy or a per-tool proxy bypass the target gate's IP pinning, so DNS rebinding or a misdirecting proxy can reach unapproved addresses | 9.8 | 0.7.0 |
+| GHSA-m4h4-qcv8-x4c8 (2026-11-21) | CVE-2026-145661 (2026-12-06) | The workspace file API lets authenticated users list, download, overwrite or delete the capture proxy's MITM CA private key under `data/traffic/_ca` | 8.8 | 0.7.0 |
+| GHSA-fjhc-prxm-c237 (2026-11-21) | CVE-2026-145658 (2026-12-06) | An OR expression in the asset DSL escapes the per-task scope clause, so task agents or operators can read other tasks' assets | 6.5 | 0.7.0 |
+
+VulnCheck also assigned CVE-2026-138590 and CVE-2026-138591 (1 December) to two of the 1 December advisories (GHSA-r7q2-923j-j8wr, GHSA-q37j-63cc-cr7p), and CVE-2026-145660 and CVE-2026-145662 (6 December) to two more advisories from 21 November; GHSA-9fqx-7xv3-gj58 itself still has no CVE. For CVE-2026-140422 and CVE-2026-140365 CISA's enrichment lists exploitation as none; the 6 December entries carry no enrichment yet. These facts rest only on the maintainer's advisories and the NVD entries, with no independent write-up, so they are given as context on how many security fixes ARTEX received around this advisory and do not change this record's grading.
+
 **How it is graded.** SCAN.md §1.1.1 gates: **gate 1 (attack surface)** — passed: the entry point is the agent's perception channel (fetched page content), the failure is in tool dispatch and the approval gate, and the impact crosses the agent's credential boundary. **Gate 2 (generic defect class)** — passed: this is indirect prompt injection into an agent with shell access (CWE-1427), not a generic web bug. **Gate 3 (severity)** — passed: the advisory scores CVSS 3.1 9.6, and Endor rates even the better-isolated default deployment 8.2. **Gate 4 (one record per cluster)** — one advisory, one record. **Gate 5 (per-sweep quota)** — this record uses one of the sweep's CVE-class slots, although no CVE has been assigned. `IPI` because hostile content in a page the agent reads drives its tool use, `CRED` because the demonstrated impact is reading other clients' declared credentials from shared transcripts. `high`: a severe flaw in a framework used in real intrusions, but there is no known exploitation and it was fixed at disclosure. Confidence `A` for the maintainer's own advisory together with the reporter's reproduction.
 
 ## Sources
@@ -105,6 +137,16 @@ flowchart LR
 | 3 | Dark Reading: Artex Flaw Turns Websites into Platforms for Attacker Commands (2026-12-02) | <https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands> |
 | 4 | Threadlinqs Intelligence: TL-2026-7187, ARTEX (BaaRai) prompt injection to RCE, detection notes | <https://intel.threadlinqs.com/threat/TL-2026-7187> |
 | 5 | The Register: Baldur's separate demonstration of an ARTEX reverse shell planted through a target site (2026-11-30) | <https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498> |
+| 6 | BaaRai/ARTEX: repository security advisories (25 published on 2026-12-01) | <https://github.com/BaaRai/ARTEX/security/advisories> |
+| 7 | BaaRai/ARTEX: GHSA-q4j5-2wwq-gmq5, unauthenticated admin takeover on uninitialized instances and missing login rate limit (2026-11-05) | <https://github.com/BaaRai/ARTEX/security/advisories/GHSA-q4j5-2wwq-gmq5> |
+| 8 | BaaRai/ARTEX: GHSA-9v26-q86m-gcj3, proxy-routed requests bypass target-gate IP pinning (2026-11-21) | <https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9v26-q86m-gcj3> |
+| 9 | BaaRai/ARTEX: GHSA-m4h4-qcv8-x4c8, workspace file API exposes the capture-proxy MITM CA private key (2026-11-21) | <https://github.com/BaaRai/ARTEX/security/advisories/GHSA-m4h4-qcv8-x4c8> |
+| 10 | BaaRai/ARTEX: GHSA-fjhc-prxm-c237, OR expression in the asset DSL escapes the per-task scope (2026-11-21) | <https://github.com/BaaRai/ARTEX/security/advisories/GHSA-fjhc-prxm-c237> |
+| 11 | NVD: CVE-2026-140422 (CNA VulnCheck, published 2026-12-01) | <https://nvd.nist.gov/vuln/detail/CVE-2026-140422> |
+| 12 | NVD: CVE-2026-140365 (CNA VulnCheck, published 2026-12-01) | <https://nvd.nist.gov/vuln/detail/CVE-2026-140365> |
+| 13 | NVD: CVE-2026-145659 (CNA VulnCheck, published 2026-12-06) | <https://nvd.nist.gov/vuln/detail/CVE-2026-145659> |
+| 14 | NVD: CVE-2026-145661 (CNA VulnCheck, published 2026-12-06) | <https://nvd.nist.gov/vuln/detail/CVE-2026-145661> |
+| 15 | NVD: CVE-2026-145658 (CNA VulnCheck, published 2026-12-06) | <https://nvd.nist.gov/vuln/detail/CVE-2026-145658> |
 
 ## Metadata
 

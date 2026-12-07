@@ -41,6 +41,8 @@ flowchart LR
 
 **背景。** 这份通报紧随瑞士、意大利、德国、加拿大和英国在同两周内发出的国家级警告，CyberScoop 和 BleepingComputer 将其一并报道。各媒体对发布当天是星期几说法不一（BleepingComputer 和 The Register 说星期一，The Record 和 CyberScoop 说星期二）；CISA 自己标注的发布日期是 2026 年 11 月 30 日。
 
+**更新（2026 年 12 月 7 日）——FBI 的 FLASH 与 PSA。** FBI 发布了两份相关文件。**FLASH-20261113-001**（2026 年 11 月 13 日，TLP:CLEAR）《ARTEX 自主渗透测试框架威胁概述》，就是 CISA 通报所指的 FBI ARTEX Flash。它称，至少自 2026 年 8 月起，多类恶意行为者已用 ARTEX 攻击全球各地的组织，行业包括金融服务、政府、科技、国防、半导体、能源、医疗、制造、电信和法律，部分入侵从最初锁定目标到拿到特权访问不到三小时。它所举的例子都来自已公开的厂商报告：约 6.7 万人的个人信息从韩国金融机构外泄；ConnectWise Cloud Backup 供应链攻陷中，对超过 2,250 个下游租户的登录尝试；它还引用截至 11 月初超过 1,600 个公开暴露的 ARTEX 控制台（BleepingComputer 于 11 月 15 日报道了这份 Flash）。**2026 年 12 月 5 日**，FBI 又发布公共服务公告 **I-120526-PSA**《网络行为者利用"超级智能"自动化攻击美国政府与私营部门》，要求与 Flash 一并阅读。它把警告从 ARTEX 扩大到一般的"SI 赋能"框架（"SI"即 super intelligence，"超级智能"，是 FBI 的用语）：它称，至少自 2026 年 10 月起，恶意行为者开展的此类战役"针对全球多个关键基础设施行业的组织，包括政府和执法部门"。PSA 列出了行为特征（突发的侦察流量、快速连续查询 API、几秒内创建账号、User-Agent 或文件名中出现"artex"字样，例如"artex-auth-pentest"）、102 个需先核实再封堵的 IP 地址，以及与 CISA 建议重叠的加固措施。The Hacker News 指出，PSA 没有点名受害方，也没有给出事件数量；Cyber Security News 同样未点名任何受害组织。FBI 的文件把执法部门加入了被点名的行业，并佐证了 CISA 所述的态势，但没有为本记录增加美国受害方或影响数字，因此本记录的定级不变。
+
 **如何定级。** `incident`：一个国家级网络安全机构称已应对针对美国真实组织（包括联邦机构和关键基础设施）的、由 AOF 支撑的真实事件。`WEAPON`：攻击者有意把 agent 框架当作工具。`real_harm: true`：CISA 描述的是它已应对的事件，而不是尝试或测试。评 `medium` 而非 `high`：公开信息只是一份汇总性陈述，没有数量、没有点名受害方、没有说明影响，也没有指标。`confidence: A` 针对的是 CISA 通报本身作为该说法的一手来源；“AI 归因”缺乏公开依据这一点照实写明，没有强行消解。
 
 ## 来源
@@ -51,6 +53,11 @@ flowchart LR
 | 2 | The Record（Recorded Future News） | <https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs> |
 | 3 | BleepingComputer | <https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/> |
 | 4 | CyberScoop | <https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/> |
+| 5 | FBI FLASH-20261113-001：ARTEX 自主渗透测试框架威胁概述（2026-11-13） | <https://www.ic3.gov/CSA/2026/261113.pdf> |
+| 6 | FBI / IC3 公共服务公告 I-120526-PSA：网络行为者利用"超级智能"自动化攻击美国政府与私营部门（2026-12-05） | <https://www.ic3.gov/PSA/2026/PSA261205> |
+| 7 | BleepingComputer：FBI 警告 ARTEX AI 黑客工具正驱动全球网络攻击（2026-11-15） | <https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/> |
+| 8 | The Hacker News：FBI 警告黑客正用自主 AI 攻击政府与关键基础设施（2026-12-05） | <https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html> |
+| 9 | Cyber Security News（Guru Baran）：FBI 警告黑客用 ARTEX AI 自动化攻击美国政府与企业（2026-12-06） | <https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/> |
 
 ## 元数据
 

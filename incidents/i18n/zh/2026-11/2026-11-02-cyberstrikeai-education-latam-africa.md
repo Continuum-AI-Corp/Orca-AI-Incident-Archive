@@ -4,7 +4,7 @@ lang: zh
 source: incidents/2026-11/2026-11-02-cyberstrikeai-education-latam-africa.md
 title: "CyberStrikeAI 实战：LLM 编排的入侵在拉美与非洲教育目标处拿下域管理员"
 summary: |
-  **2026 年 11 月 2 日，Kaspersky（新闻稿 + Securelist 报告《CyberStrikeAI in the wild》）记录了拉美与非洲数国教育行业机构遭遇的真实入侵——其后利用阶段由一个 LLM 编排器驱动。** CyberStrikeAI 是一款基于 Go 的开源 AI 渗透测试框架；在这些攻击中，**LLM 跑在攻击者的 C2 服务器上**（选择工具、编写命令、解析结果），而落地主机上的**植入体不含 AI、只负责执行任务**。Kaspersky 还原了其中一例：人工操作者先在约 24 小时内攻破一台很可能暴露在外的 **Microsoft SQL Server**（`sqlservr.exe` 16.0.1000），**停歇约 2 周**，随后投放 CyberStrikeAI beacon——该 beacon 在 **约 2 分钟** 内建立**持久化**（一个名为 `SystemUpdate` 的计划任务）、做 LDAP **域侦察**（约 5 小时）、经 SMB/WMI 横向移动、转储注册表 hive 并**用 comsvcs.dll 掏 lsass**、再以改名的 Mimikatz 执行 **DCSync + Golden Ticket**。**在植入体部署后 3–4 天内域控被攻陷**；最后阶段是数据采集（从 SQL server 取库记录、从网络资源取文件）。Kaspersky **未**将该活动归于任何已知团伙，也无法确认各基础设施背后是同一操作者；脚本中的中文注释、对中文服务（DNSLog.cn）的使用、以及 UTC+8 的重启时间**暗示**是一名中文使用者。记为 `incident` / `WEAPON` + `CRED` / `high` / `real_harm: true`。
+  **2026 年 11 月 2 日，Kaspersky（新闻稿 + Securelist 报告《CyberStrikeAI in the wild》）记录了拉美与非洲数国教育行业机构遭遇的真实入侵——其后利用阶段由一个 LLM 编排器驱动。** CyberStrikeAI 是一款基于 Go 的开源 AI 渗透测试框架；在这些攻击中，**LLM 跑在攻击者的 C2 服务器上**（选择工具、编写命令、解析结果），而落地主机上的**植入体不含 AI、只负责执行任务**。Kaspersky 还原了其中一例：人工操作者先在约 24 小时内攻破一台很可能暴露在外的 **Microsoft SQL Server**（`sqlservr.exe` 16.0.1000），**停歇约 2 周**，随后投放 CyberStrikeAI beacon——该 beacon 在 **约 2 分钟** 内建立**持久化**（一个名为 `SystemUpdate` 的计划任务）、做 LDAP **域侦察**（约 5 小时）、经 SMB/WMI 横向移动、转储注册表 hive 并**用 comsvcs.dll 掏 lsass**、再以改名的 Mimikatz 执行 **DCSync + Golden Ticket**。**在植入体部署后 3–4 天内域控被攻陷**；最后阶段是数据采集（从 SQL server 取库记录、从网络资源取文件）。Kaspersky **未**将该活动归于任何已知团伙，也无法确认各基础设施背后是同一操作者；脚本中的中文注释、对中文服务（DNSLog.cn）的使用、以及 UTC+8 的重启时间**暗示**是一名中文使用者。2026 年 11 月 26 日，9 月收购了 CyberStrikeAI 的 ThreatBook 以攻击者滥用此类工具为由停止开源版并将其从 GitHub 下架；闭源企业版继续向经验证的企业客户提供，独立 fork 仍可获取。记为 `incident` / `WEAPON` + `CRED` / `high` / `real_harm: true`。
 ---
 
 # CyberStrikeAI 实战：LLM 编排的入侵在拉美与非洲教育目标处拿下域管理员
@@ -15,7 +15,7 @@ summary: |
 
 ## 概要
 
-**2026 年 11 月 2 日，Kaspersky（新闻稿 + Securelist 报告《CyberStrikeAI in the wild》）记录了拉美与非洲数国教育行业机构遭遇的真实入侵——其后利用阶段由一个 LLM 编排器驱动。** CyberStrikeAI 是一款基于 Go 的开源 AI 渗透测试框架；在这些攻击中，**LLM 跑在攻击者的 C2 服务器上**（选择工具、编写命令、解析结果），而落地主机上的**植入体不含 AI、只负责执行任务**。Kaspersky 还原了其中一例：人工操作者先在约 24 小时内攻破一台很可能暴露在外的 **Microsoft SQL Server**（`sqlservr.exe` 16.0.1000），**停歇约 2 周**，随后投放 CyberStrikeAI beacon——该 beacon 在 **约 2 分钟** 内建立**持久化**（一个名为 `SystemUpdate` 的计划任务）、做 LDAP **域侦察**（约 5 小时）、经 SMB/WMI 横向移动、转储注册表 hive 并**用 comsvcs.dll 掏 lsass**、再以改名的 Mimikatz 执行 **DCSync + Golden Ticket**。**在植入体部署后 3–4 天内域控被攻陷**；最后阶段是数据采集（从 SQL server 取库记录、从网络资源取文件）。Kaspersky **未**将该活动归于任何已知团伙，也无法确认各基础设施背后是同一操作者；脚本中的中文注释、对中文服务（DNSLog.cn）的使用、以及 UTC+8 的重启时间**暗示**是一名中文使用者。记为 `incident` / `WEAPON` + `CRED` / `high` / `real_harm: true`。
+**2026 年 11 月 2 日，Kaspersky（新闻稿 + Securelist 报告《CyberStrikeAI in the wild》）记录了拉美与非洲数国教育行业机构遭遇的真实入侵——其后利用阶段由一个 LLM 编排器驱动。** CyberStrikeAI 是一款基于 Go 的开源 AI 渗透测试框架；在这些攻击中，**LLM 跑在攻击者的 C2 服务器上**（选择工具、编写命令、解析结果），而落地主机上的**植入体不含 AI、只负责执行任务**。Kaspersky 还原了其中一例：人工操作者先在约 24 小时内攻破一台很可能暴露在外的 **Microsoft SQL Server**（`sqlservr.exe` 16.0.1000），**停歇约 2 周**，随后投放 CyberStrikeAI beacon——该 beacon 在 **约 2 分钟** 内建立**持久化**（一个名为 `SystemUpdate` 的计划任务）、做 LDAP **域侦察**（约 5 小时）、经 SMB/WMI 横向移动、转储注册表 hive 并**用 comsvcs.dll 掏 lsass**、再以改名的 Mimikatz 执行 **DCSync + Golden Ticket**。**在植入体部署后 3–4 天内域控被攻陷**；最后阶段是数据采集（从 SQL server 取库记录、从网络资源取文件）。Kaspersky **未**将该活动归于任何已知团伙，也无法确认各基础设施背后是同一操作者；脚本中的中文注释、对中文服务（DNSLog.cn）的使用、以及 UTC+8 的重启时间**暗示**是一名中文使用者。2026 年 11 月 26 日，9 月收购了 CyberStrikeAI 的 ThreatBook 以攻击者滥用此类工具为由停止开源版并将其从 GitHub 下架；闭源企业版继续向经验证的企业客户提供，独立 fork 仍可获取。记为 `incident` / `WEAPON` + `CRED` / `high` / `real_harm: true`。
 
 ## 攻击链
 
@@ -48,6 +48,8 @@ flowchart LR
 
 **归因——措辞谨慎。** Kaspersky 称证据**并未**把该活动与任何已知团伙关联，也不能确定相关各战役背后是同一操作者。PowerShell 脚本中的中文注释、对中文服务（如 DNSLog.cn）的使用、以及 UTC+8 工作时段的重启时间**"暗示存在联系"**,指向一名中文使用者——这是暗示，而非坐实的归因。CyberStrikeAI 此前已有被滥用记录（更早针对 FortiGate、针对日本的报道）；此次针对拉美与非洲教育行业的战役，是 Kaspersky 记录的一个不同案例。
 
+**更新（2026 年 12 月 7 日）——ThreatBook 撤下开源版。** **2026 年 11 月 26 日**，于 9 月下旬收购 CyberStrikeAI（据 Infosecurity Magazine、The Hacker News）、自称"CyberStrikeAI 与 Artex 的所有者"的 ThreatBook 宣布立即停止"CyberStrikeAI（开源版）"："该平台及相关项目已从 GitHub 等开源社区永久移除"，用户"应警惕出现在其他地方的 fork"。它以攻击者越来越多地使用包括 CyberStrikeAI 在内的 AI 渗透测试工具为由，并称此举延续 2026 年 10 月 8 日 Artex 的停止发布。闭源的 **CyberStrikeAI Pro** 继续在其 RedAgents 产品中提供，只面向经验证的企业。下架前的热度各家说法不一：The Hacker News 称 **超过 1,300 个 fork、7,400 颗星**，Infosecurity Magazine 称 **超过 7,000 颗星**，ThreatBook 自己只说"数千颗星"。The Hacker News 还指出独立 fork 仍可获取，因此下架并不能让攻击者拿不到这一工具。本记录所载入侵的事实不因此改变。
+
 **如何分级。** `incident`——真实、经取证还原的入侵，而非演示。`WEAPON`（一个 AI 框架端到端编排攻击行动）+ `CRED`（确认的是**凭据窃取与完全的域控接管**——lsass 转储、DCSync、Golden Ticket；报告描述了数据"采集"但未确认对具名记录的外部外传，故为 `CRED` 而非 `EXFIL`）。`real_harm: true`：真实教育机构的**域控沦陷与凭据窃取已确认**。评 `high` 而非 critical：攻陷真实，但 Kaspersky 未点名受害方、未量化数据损失、未报告关键基础设施影响。可信度 `A`：Kaspersky 自家的 Securelist 取证报告与新闻稿，辅以独立报道。`ai_involvement: confirmed`：LLM-on-C2 编排正是该技术的核心所在。
 
 ## 来源
@@ -57,6 +59,9 @@ flowchart LR
 | 1 | Securelist / Kaspersky（《CyberStrikeAI in the wild》） | <https://securelist.com/cyberstrikeai-attacks/121715/> |
 | 2 | Kaspersky 新闻稿 | <https://www.kaspersky.com/about/press-releases/kaspersky-uncovers-ai-driven-attacks-on-educational-organizations-in-latin-america-and-africa> |
 | 3 | Security Online | <https://securityonline.info/cyberstrikeai-framework-attacks> |
+| 4 | ThreatBook 新闻稿：ThreatBook Discontinues CyberStrikeAI (Open Source Version)（2026-11-26） | <https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version> |
+| 5 | Infosecurity Magazine（Kevin Poireault）：CyberStrikeAI Creator Shuts Down Open-Source AI Offensive Framework（2026-11-27） | <https://www.infosecurity-magazine.com/news/cyberstrikeai-shut-down-threatbook/> |
+| 6 | The Hacker News（Ravie Lakshmanan）：ThreatBook 停止 CyberStrikeAI 开源版（2026-11-30） | <https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html> |
 
 ## 元数据
 
@@ -81,8 +86,9 @@ flowchart LR
 **相关记录：**
 
 - `2026-11-05` ["自动驾驶式黑客"：Check Point 的 ARTEX 犯罪取证](2026-11-05-artex-hacking-on-autopilot-cybercrime.md)<br>  <sub>另一款被用于偏自主犯罪的开源 AI 渗透框架</sub>
-- `2026-11-04` ["BOSSAI"：单人操作者的 12-agent AI 攻击网](2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md)<br>  <sub>另一场 LLM 编排的真实入侵战役</sub>
+- `2026-11-04` ["BOSSAI"：台湾境内的 12-agent AI 攻击网](2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md)<br>  <sub>另一场 LLM 编排的真实入侵战役</sub>
 - `2026-09-22` [Carbonato：一个基于 Docker 的 Hermes Agent 僵尸网络](../2026-09/2026-09-22-carbonato-docker-hermes-agent-botnet.md)<br>  <sub>另一款被规模化运营的攻击型 AI 框架</sub>
+- `2026-12-01` [Microsoft 将一起 ISP Linux 入侵关联到 CyberStrikeAI 控制台](../2026-12/2026-12-01-microsoft-cyberstrikeai-isp-linux-intrusion.md)<br>  <sub>此后另一起与 CyberStrikeAI 控制台相关的真实入侵</sub>
 
 ---
 

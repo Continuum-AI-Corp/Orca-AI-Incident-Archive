@@ -50,6 +50,16 @@ sources:
     label: BleepingComputer
   - url: https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/
     label: CyberScoop
+  - url: https://www.ic3.gov/CSA/2026/261113.pdf
+    label: "FBI FLASH-20261113-001: Threat Overview of ARTEX Autonomous Penetration Testing Framework (2026-11-13)"
+  - url: https://www.ic3.gov/PSA/2026/PSA261205
+    label: "FBI / IC3 PSA I-120526-PSA: Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector (2026-12-05)"
+  - url: https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/
+    label: "BleepingComputer: FBI warns ARTEX AI hacking tool is powering global cyberattacks (2026-11-15)"
+  - url: https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
+    label: "The Hacker News: FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure (2026-12-05)"
+  - url: https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/
+    label: "Cyber Security News (Guru Baran): FBI Warns Hackers Are Using ARTEX AI to Automate Cyberattacks on US Government and Businesses (2026-12-06)"
 disputed: false
 landmark: false
 scan_month: 2026-12
@@ -88,6 +98,8 @@ flowchart LR
 
 **Context.** The alert followed national warnings in the same fortnight from Switzerland, Italy, Germany, Canada and the UK, which CyberScoop and BleepingComputer cover alongside it. Outlets differ on the weekday of publication (BleepingComputer and The Register say Monday, The Record and CyberScoop say Tuesday); CISA's own release date is 30 November 2026.
 
+**Update (7 December 2026) — the FBI's FLASH and PSA.** The FBI has published two related products. **FLASH-20261113-001** (13 November 2026, TLP:CLEAR), "Threat Overview of ARTEX Autonomous Penetration Testing Framework", is the FBI ARTEX Flash that CISA's alert points to. It says a variety of malicious actors have used ARTEX since at least August 2026 against organisations worldwide in sectors including financial services, government, technology, defence, semiconductors, energy, healthcare, manufacturing, telecommunications and legal services, with some intrusions going from initial targeting to privileged access in under three hours. Its examples come from vendor reporting already in the public record: personal information of about 67,000 individuals exfiltrated from South Korean financial institutions, and attempted sign-ins to more than 2,250 downstream tenants in the ConnectWise Cloud Backup supply-chain compromise; it also cites more than 1,600 publicly exposed ARTEX consoles as of early November (BleepingComputer reported the Flash on 15 November). On **5 December 2026** the FBI followed with public service announcement **I-120526-PSA**, "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector", to be read together with the Flash. It widens the warning from ARTEX to "SI-enabled" frameworks in general ("SI", super intelligence, is the FBI's term): since at least October 2026, it says, malicious actors have run such campaigns "targeting organizations globally across multiple critical infrastructure sectors, including government and law enforcement". The PSA lists behavioural fingerprints (bursts of reconnaissance traffic, rapid API querying, accounts created within seconds, the string "artex" in user agents such as "artex-auth-pentest" or in file names), 102 IP addresses to be vetted before any blocking, and hardening advice that overlaps with CISA's. The Hacker News notes that the PSA names no victims and gives no incident count, and Cyber Security News likewise names no victim organisation. The FBI products add law enforcement to the sectors named and corroborate the pattern CISA describes, but they add no US victim or impact figure to this record, so its grading is unchanged.
+
 **How it is graded.** `incident`: a national cyber agency states it has responded to real AOF-enabled incidents against real US organisations, including federal agencies and critical infrastructure. `WEAPON`: attackers deliberately used agent frameworks as tools. `real_harm: true`: CISA describes incidents it responded to, not attempts or tests. `medium`, not `high`: the public information is an aggregate statement without a count, named victims, stated impact or indicators. Confidence `A` is for CISA's own alert as the primary source of the claim; the unexplained basis for the AI attribution is noted rather than resolved.
 
 ## Sources
@@ -98,6 +110,11 @@ flowchart LR
 | 2 | The Record (Recorded Future News) | <https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs> |
 | 3 | BleepingComputer | <https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/> |
 | 4 | CyberScoop | <https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/> |
+| 5 | FBI FLASH-20261113-001: Threat Overview of ARTEX Autonomous Penetration Testing Framework (2026-11-13) | <https://www.ic3.gov/CSA/2026/261113.pdf> |
+| 6 | FBI / IC3 PSA I-120526-PSA: Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector (2026-12-05) | <https://www.ic3.gov/PSA/2026/PSA261205> |
+| 7 | BleepingComputer: FBI warns ARTEX AI hacking tool is powering global cyberattacks (2026-11-15) | <https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/> |
+| 8 | The Hacker News: FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure (2026-12-05) | <https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html> |
+| 9 | Cyber Security News (Guru Baran): FBI Warns Hackers Are Using ARTEX AI to Automate Cyberattacks on US Government and Businesses (2026-12-06) | <https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/> |
 
 ## Metadata
 

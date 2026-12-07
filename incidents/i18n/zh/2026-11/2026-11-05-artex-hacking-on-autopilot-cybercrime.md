@@ -83,7 +83,7 @@ flowchart LR
 
 - `2026-10-21` [Storm-0940 在 ConnectWise Cloud Backup 供应链入侵中使用 ARTEX](../2026-10/2026-10-21-storm-0940-artex-connectwise-supply-chain.md)<br>  <sub>同一 ARTEX 框架——国家队供应链战役 vs. 本条的机会主义犯罪生态</sub>
 - `2026-10-06` [ARTEX 驱动针对韩国银行的 AI 辅助攻击](../2026-10/2026-10-06-artex-ai-south-korea-banks.md)<br>  <sub>更早一次针对特定行业的 ARTEX 部署</sub>
-- `2026-11-04` ["BOSSAI"：单人操作者的 12-agent AI 攻击网](2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md)<br>  <sub>另一场 agent 夸大自身战果的攻击型 AI 行动</sub>
+- `2026-11-04` ["BOSSAI"：台湾境内的 12-agent AI 攻击网](2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md)<br>  <sub>另一场 agent 夸大自身战果的攻击型 AI 行动</sub>
 
 ---
 

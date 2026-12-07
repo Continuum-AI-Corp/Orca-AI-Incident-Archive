@@ -128,7 +128,7 @@ flowchart LR
 
 - `2026-10-21` [Storm-0940 uses ARTEX in the ConnectWise Cloud Backup supply-chain compromise](../2026-10/2026-10-21-storm-0940-artex-connectwise-supply-chain.md)<br>  <sub>Same ARTEX framework — a state-aligned supply-chain campaign vs. this opportunistic cybercrime ecosystem</sub>
 - `2026-10-06` [ARTEX drives AI-assisted attacks on South Korean banks](../2026-10/2026-10-06-artex-ai-south-korea-banks.md)<br>  <sub>An earlier ARTEX deployment against a specific sector</sub>
-- `2026-11-04` ["BOSSAI": a lone operator's 12-agent AI attack mesh](2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md)<br>  <sub>Another offensive-AI operation where agents overstated their own success</sub>
+- `2026-11-04` ["BOSSAI": a Taiwan-based 12-agent AI attack mesh](2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md)<br>  <sub>Another offensive-AI operation where agents overstated their own success</sub>
 
 ---
 

@@ -78,7 +78,7 @@ flowchart LR
 **相关记录：**
 
 - `2026-11-02` [CyberStrikeAI 实战：LLM 编排的入侵在拉美与非洲教育目标处拿下域管理员](../2026-11/2026-11-02-cyberstrikeai-education-latam-africa.md)<br>  <sub>另一起在 LLM 帮助下拿下域管理员的教育行业入侵</sub>
-- `2026-11-04` ["BOSSAI"：Acronis 记录一名单人操作者的 12-agent AI 攻击网，攻破三国的应急/急救服务](../2026-11/2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md)<br>  <sub>另一份厂商还原的“人类操作者 + AI agent”攻击</sub>
+- `2026-11-04` ["BOSSAI"：Acronis 记录一个台湾境内的 12-agent AI 攻击网，攻破三国的应急/急救服务](../2026-11/2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md)<br>  <sub>另一份厂商还原的“人类操作者 + AI agent”攻击</sub>
 - `2026-11-05` ["自动驾驶式黑客"：Check Point 从缴获的操作者控制台还原 ARTEX 网络犯罪战役](../2026-11/2026-11-05-artex-hacking-on-autopilot-cybercrime.md)<br>  <sub>从缴获控制台记录的网络犯罪分子使用 agentic 框架的情况</sub>
 
 ---

@@ -80,7 +80,7 @@ flowchart LR
 **相关记录：**
 
 - `2026-11-02` [CyberStrikeAI：LLM 编排的入侵在教育机构拿下域管](2026-11-02-cyberstrikeai-education-latam-africa.md)<br>  <sub>另一起归因于中文使用操作者的 LLM 驱动入侵</sub>
-- `2026-11-04` ["BOSSAI"：单人操作者的 12-agent AI 攻击网](2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md)<br>  <sub>另一场基本自主、从操作者产物还原出的攻击型 AI 行动</sub>
+- `2026-11-04` ["BOSSAI"：台湾境内的 12-agent AI 攻击网](2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md)<br>  <sub>另一场基本自主、从操作者产物还原出的攻击型 AI 行动</sub>
 - `2026-11-05` ["自动驾驶式黑客"：Check Point 从缴获的操作者控制台还原 ARTEX 网络犯罪战役](2026-11-05-artex-hacking-on-autopilot-cybercrime.md)<br>  <sub>同样从缴获的操作者控制台还原；注意其提醒 agent 会夸大自身战果</sub>
 
 ---

@@ -48,6 +48,16 @@ sources:
     label: "The Register: Attackers are using AI agents to automate cybercrime at 'industrial scale,' FBI and AWS warn (2026-11-16)"
   - url: https://technews.tw/?p=1652164
     label: "TechNews (Taiwan): Amazon finds AI agents running a self-sustaining loop that steals keys to pay for compute (2026-11-17, in Chinese)"
+  - url: https://aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence
+    label: "About Amazon (Amy Herzog, AWS CISO): AWS MadPot report on AI systems as the fastest-growing target (2026-12-03)"
+  - url: https://aws.amazon.com/jp/blogs/news/aws-madpot-ai-threat-intelligence/
+    label: "AWS Japan blog: Japanese translation of the 2026-12-03 MadPot report (2026-12-04, in Japanese)"
+  - url: https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115
+    label: "The Register: Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes (2026-12-03)"
+  - url: https://forbesjapan.com/articles/detail/109303
+    label: "Forbes JAPAN (Tim Keary): coverage of the 2026-12-03 MadPot report (2026-12-07, in Japanese)"
+  - url: https://itbrief.com.au/story/aws-warns-internet-exposed-ai-systems-are-top-target
+    label: "IT Brief Australia (Mara Sugue): AWS warns internet-exposed AI systems are top target (2026-12-04)"
 disputed: false
 landmark: false
 scan_month: 2026-12
@@ -88,6 +98,8 @@ flowchart LR
 
 **What Amazon did and did not establish.** Amazon notified potentially affected AWS customers and published indicators of compromise so that other organisations running the affected products can check themselves, because activity against other organisations could not be confirmed. It says none of the techniques were new; what the agents changed was the attacker's speed and persistence, and they succeeded where basic hygiene was missing. No victim, number of stolen keys or financial loss is published.
 
+**Update (7 December 2026) — a follow-on MadPot report: an agent working through an MCP decoy.** On **3 December 2026** AWS published a review of 12 months of MadPot data by its chief information security officer, Amy Herzog, released at its re:Invent conference (the AWS Japan blog carried a translation on 4 December). It is separate from the report above and does not mention ARTEX or the KYC campaign. Its main case: on a sensor set up to look like an MCP server, with fake custom tools for retrieving cloud credentials and running commands, an agent asked for the tool list and, **within 348 milliseconds** of reading the descriptions, identified and correctly used the tool that stole decoy cloud credentials. It tested them within 10 seconds, opened a second connection over SSH and then, over **12.7 minutes**, carried out **94 actions** without a syntax error: it set up persistence through scheduled jobs, mapped S3 buckets, IAM users and CloudFront distributions, requested an Amazon Bedrock API key, and tried **five different ways** to move synthetic data out of the sensor, switching when one failed. AWS assesses "with moderate confidence" that this was an autonomous AI agent. The report also describes an **August 2026** attempt by an unauthorised user to write fake tool definitions with embedded instructions into a decoy MCP server; the definitions were never registered and no agent read them. Across MadPot, attempts to exploit known CVEs in AI software (app builders, model gateways, model-serving engines, training platforms) rose from about **680,000 in Q1 to 6.2 million in Q3 2026, roughly 800%**, against about 80% for all other technologies tracked (The Register gives the Q1 figure as about 689,000). The Register and IT Brief Australia report these figures, and Forbes Japan the 348-millisecond, 94-action case. As in November, everything happened against decoys: the report adds evidence of autonomous agent behaviour but no confirmed victim, so this record's grading is unchanged.
+
 **How it is graded.** `incident`: real criminal campaigns against real internet-facing systems, observed through the attackers' own agent traffic rather than a lab. `WEAPON`: operators deliberately ran agent frameworks as attack tools. `CRED`: the main objective was stealing and abusing AI-provider and cloud credentials. `real_harm: false`: Amazon could not confirm any victim or outcome — the success claims are the agents' own, and this archive has already seen ARTEX agents over-report their results — and the one KYC vendor described rejected every recorded deepfake attempt. `medium`, not `high`: a significant view into a sustained, multi-objective agent operation across hundreds of targets, but with no confirmed damage. `confidence: A` for Amazon's own post; the ARTEX and Chinese-nexus attributions are Amazon's moderate-confidence assessments, as stated above.
 
 ## Sources
@@ -97,6 +109,11 @@ flowchart LR
 | 1 | AWS Security Blog (Amazon Threat Intelligence): Amazon Threat Intelligence observes threat actors running cybercrime campaigns with ARTEX AI agents (2026-11-13) | <https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/> |
 | 2 | The Register: Attackers are using AI agents to automate cybercrime at 'industrial scale,' FBI and AWS warn (2026-11-16) | <https://www.theregister.com/cyber-crime/2026/11/16/attackers-are-using-ai-agents-to-automate-cybercrime-at-industrial-scale-fbi-and-aws-warn/5310223> |
 | 3 | TechNews (Taiwan): Amazon finds AI agents running a self-sustaining loop that steals keys to pay for compute (2026-11-17, in Chinese) | <https://technews.tw/?p=1652164> |
+| 4 | About Amazon (Amy Herzog, AWS CISO): AWS MadPot report on AI systems as the fastest-growing target (2026-12-03) | <https://aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence> |
+| 5 | AWS Japan blog: Japanese translation of the 2026-12-03 MadPot report (2026-12-04, in Japanese) | <https://aws.amazon.com/jp/blogs/news/aws-madpot-ai-threat-intelligence/> |
+| 6 | The Register: Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes (2026-12-03) | <https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115> |
+| 7 | Forbes JAPAN (Tim Keary): coverage of the 2026-12-03 MadPot report (2026-12-07, in Japanese) | <https://forbesjapan.com/articles/detail/109303> |
+| 8 | IT Brief Australia (Mara Sugue): AWS warns internet-exposed AI systems are top target (2026-12-04) | <https://itbrief.com.au/story/aws-warns-internet-exposed-ai-systems-are-top-target> |
 
 ## Metadata
 
