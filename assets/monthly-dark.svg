@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 312" width="900" height="312" role="img" font-family="ui-sans-serif,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
 <rect width="900" height="312" fill="#171E21"/>
 <text x="40" y="18" font-size="13" font-weight="700" fill="#E4E9E9">Records per month · 2024-12 → 2026-12</text>
-<text x="884" y="18" font-size="11" text-anchor="end" fill="#6B787E" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">n = 460</text>
+<text x="884" y="18" font-size="11" text-anchor="end" fill="#6B787E" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">n = 469</text>
 <line x1="40" y1="250.0" x2="884" y2="250.0" stroke="#2B383D" stroke-width="1"/>
 <text x="33" y="253.5" font-size="10" text-anchor="end" fill="#6B787E" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">0</text>
 <line x1="40" y1="223.2" x2="884" y2="223.2" stroke="#2B383D" stroke-width="1"/>
@@ -63,8 +63,8 @@
 <rect x="617.3" y="180.2" width="29.0" height="69.8" rx="3" fill="#5C4A24"/>
 <text x="631.8" y="175.2" font-size="10" text-anchor="middle" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="500">26</text>
 <text x="631.8" y="264.0" font-size="9" text-anchor="middle" fill="#6B787E" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">05</text>
-<rect x="651.3" y="166.8" width="29.0" height="83.2" rx="3" fill="#5C4A24"/>
-<text x="665.8" y="161.8" font-size="10" text-anchor="middle" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="500">31</text>
+<rect x="651.3" y="164.1" width="29.0" height="85.9" rx="3" fill="#5C4A24"/>
+<text x="665.8" y="159.1" font-size="10" text-anchor="middle" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="500">32</text>
 <text x="665.8" y="264.0" font-size="9" text-anchor="middle" fill="#6B787E" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">06</text>
 <rect x="685.2" y="172.2" width="29.0" height="77.8" rx="3" fill="#5C4A24"/>
 <text x="699.7" y="167.2" font-size="10" text-anchor="middle" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="500">29</text>
@@ -75,16 +75,16 @@
 <rect x="753.2" y="30.0" width="29.0" height="220.0" rx="3" fill="#D6A94A"/>
 <text x="767.6" y="25.0" font-size="10" text-anchor="middle" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="700">82</text>
 <text x="767.6" y="264.0" font-size="9" text-anchor="middle" fill="#6B787E" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">09</text>
-<rect x="787.1" y="161.5" width="29.0" height="88.5" rx="3" fill="#5C4A24"/>
-<text x="801.6" y="156.5" font-size="10" text-anchor="middle" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="500">33</text>
+<rect x="787.1" y="158.8" width="29.0" height="91.2" rx="3" fill="#5C4A24"/>
+<text x="801.6" y="153.8" font-size="10" text-anchor="middle" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="500">34</text>
 <text x="801.6" y="264.0" font-size="9" text-anchor="middle" fill="#6B787E" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">10</text>
-<rect x="821.1" y="153.4" width="29.0" height="96.6" rx="3" fill="#5C4A24"/>
-<text x="835.6" y="148.4" font-size="10" text-anchor="middle" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="500">36</text>
+<rect x="821.1" y="150.7" width="29.0" height="99.3" rx="3" fill="#5C4A24"/>
+<text x="835.6" y="145.7" font-size="10" text-anchor="middle" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="500">37</text>
 <text x="835.6" y="264.0" font-size="9" text-anchor="middle" fill="#6B787E" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">11</text>
-<rect x="855.0" y="239.3" width="29.0" height="10.7" rx="3" fill="#5C4A24"/>
-<text x="869.5" y="234.3" font-size="10" text-anchor="middle" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="500">4</text>
+<rect x="855.0" y="223.2" width="29.0" height="26.8" rx="3" fill="#5C4A24"/>
+<text x="869.5" y="218.2" font-size="10" text-anchor="middle" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="500">10</text>
 <text x="869.5" y="264.0" font-size="9" text-anchor="middle" fill="#6B787E" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">12</text>
 <line x1="40" y1="250" x2="884" y2="250" stroke="#6B787E" stroke-width="1"/>
 <text x="40" y="279.0" font-size="10.5" font-weight="700" fill="#6B787E" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">2024</text>
-<text x="40" y="302" font-size="10" fill="#6B787E">2024 full year 1 · 2025 full year 121 · 2026 (338). Peak 82 in 2026-09</text>
+<text x="40" y="302" font-size="10" fill="#6B787E">2024 full year 1 · 2025 full year 121 · 2026 (347). Peak 82 in 2026-09</text>
 </svg>

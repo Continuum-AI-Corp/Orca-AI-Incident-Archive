@@ -26,7 +26,7 @@ The role Langflow / LiteLLM / Flowise / OpenClaw play in 2026 is the one Fortine
 ---
 
 <!-- BEGIN:incidents -->
-## All records (142)
+## All records (146)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -95,6 +95,7 @@ The role Langflow / LiteLLM / Flowise / OpenClaw play in 2026 is the one Fortine
 | `2026-06-17` | [Vertex AI SDK bucket takeover leads to cross-tenant RCE](../incidents/2026-06/2026-06-17-vertex-sdk-rce.md) | `INFRA` | Medium | A | — |
 | `2026-06-18` | [AutoJack: one web page from AutoGen Studio to the host](../incidents/2026-06/2026-06-18-autojack-autogen-studio.md) | `INFRA` | Medium | A | — |
 | `2026-06-19` | [Flaws in the SiderAI (10M) and MaxAI (1M) Chrome extensions](../incidents/2026-06/2026-06-19-siderai-maxai-chrome.md) | `CRED` | **High** | A | ✅ |
+| `2026-06-23` | [Amazon Q Developer launched MCP servers from an opened repository's config with the developer's AWS credentials (CVE-2026-12957), and its consent fix later needed two more CVEs](../incidents/2026-06/2026-06-23-amazon-q-workspace-mcp-auto-execution-cve-2026-12957.md) | `MCP` `SUPPLY` `CRED` | **High** | A | — |
 | `2026-06-24` | [BioShocking: dumb the agent down first, then take the password](../incidents/2026-06/2026-06-24-bioshocking-agent-xian-jiao-sha.md) | `IPI` `CRED` | Medium | A | — |
 | `2026-06-28` | [Langflow CVE-2026-33017 used for Monero mining](../incidents/2026-06/2026-06-28-langflow-yong-yu-men-luo.md) | `INFRA` | **High** | A | ✅ |
 | `2026-06-29` | [DifyTap: four flaws leave 1M+ AI apps open to cross-tenant eavesdropping](../incidents/2026-06/2026-06-29-difytap-lou-dong-rang-wan.md) | `INFRA` | **High** | A | — |
@@ -172,6 +173,9 @@ The role Langflow / LiteLLM / Flowise / OpenClaw play in 2026 is the one Fortine
 | `2026-11-30` | [Docker Sandboxes (CVE-2026-136998): after one approval, a third-party agent kit update could send developers' real AI and GitHub keys to any host](../incidents/2026-11/2026-11-30-docker-sandboxes-kit-credential-redirect-cve-2026-136998.md) | `SANDBOX` `CRED` | Medium | A | — |
 | `2026-12-01` | [ARTEX can be turned on itself: one sentence on a scanned web page runs commands on the ARTEX server and exposes other clients' credentials (GHSA-9fqx-7xv3-gj58)](../incidents/2026-12/2026-12-01-artex-prompt-injection-rce-ghsa-9fqx-7xv3-gj58.md) | `IPI` `CRED` | **High** | A | — |
 | `2026-12-01` | [Microsoft links an ISP Linux intrusion to a CyberStrikeAI console: subscriber records queried within about seven minutes, PHP shells on three peer servers within 13](../incidents/2026-12/2026-12-01-microsoft-cyberstrikeai-isp-linux-intrusion.md) | `WEAPON` `CRED` `EXFIL` | **High** | A | ✅ |
+| `2026-12-04` | [Connector platform Pipedream is breached and end users' static API keys are stolen and used; Perplexity switches off its Computer agent's Pipedream-powered connectors after customers' Slack keys are accessed](../incidents/2026-12/2026-12-04-pipedream-connect-breach-perplexity-agent-connectors.md) | `SUPPLY` `CRED` | **High** | A | ✅ |
+| `2026-12-07` | [CrowdStrike: a human-guided LLM agent broke into Apereo CAS single sign-on at three organisations in five days, taking about 9,000 MFA seeds and signing keys](../incidents/2026-12/2026-12-07-crowdstrike-apereo-cas-llm-agent-intrusions.md) | `WEAPON` `CRED` `EXFIL` | **High** | A | ✅ |
+| `2026-12-07` | [Hex.pm traces its November server compromise to a security researcher's AI agent that ran a remote-code-execution exploit against the live registry instead of a local copy](../incidents/2026-12/2026-12-07-hexpm-researcher-ai-agent-exploited-production.md) | `ROGUE` `CRED` | **High** | A | ✅ |
 <!-- END:incidents -->
 
 ---

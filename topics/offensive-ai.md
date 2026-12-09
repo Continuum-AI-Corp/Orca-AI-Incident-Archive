@@ -60,7 +60,7 @@
 ---
 
 <!-- BEGIN:incidents -->
-## All records (97)
+## All records (101)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -157,10 +157,14 @@
 | `2026-11-25` | [Ghana's central bank cuts bank and mobile-money limits after cyberattacks disrupt banking apps; its Governor calls them "agent swarm" attacks, its written notices do not mention AI](../incidents/2026-11/2026-11-25-ghana-banks-agent-swarm-cyberattacks.md) ⚠️ | `WEAPON` | **High** | B | ✅ |
 | `2026-11-26` | [UK's Department for Work and Pensions takes services offline after a cyberattack the Prime Minister says was enabled by AI tools](../incidents/2026-11/2026-11-26-uk-dwp-cyberattack-ai-enabled.md) | `WEAPON` | **High** | A | ✅ |
 | `2026-11-27` | [College Board says attackers using "sophisticated AI tools" reached its account-creation and CSS Profile systems, exposing basic account data](../incidents/2026-11/2026-11-27-college-board-ai-tools-account-breach.md) | `WEAPON` `CRED` | **High** | A | ✅ |
+| `2026-11-27` | [Hong Kong police report 30 cyber incidents in under two months, mostly at retailers, and say attackers use automated tools and agentic AI to scan for flaws such as hard-coded API keys; one retail chain lost about a million customers' records](../incidents/2026-11/2026-11-27-hong-kong-police-agentic-ai-api-key-breaches.md) | `WEAPON` `EXFIL` | **High** | B | ✅ |
 | `2026-11-29` | [CloudSEK: a Rhysida ransomware affiliate ran parts of its operation through the OpenCode AI agent, with hand-over files that let agent sessions resume work](../incidents/2026-11/2026-11-29-rhysida-affiliate-opencode-agent.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 | `2026-11-30` | [Chunghwa Telecom says outside hackers using AI automation tools attacked a non-critical system; about 46,000 past prize-draw records with names, ID numbers and phone numbers suspected of unauthorized access](../incidents/2026-11/2026-11-30-chunghwa-telecom-ai-automated-tools-attack.md) | `WEAPON` | Medium | A | ✅ |
 | `2026-11-30` | [CISA says it has responded to numerous incidents in which attackers used agentic offensive frameworks against US federal agencies, state and local governments and critical infrastructure](../incidents/2026-11/2026-11-30-cisa-agentic-offensive-frameworks-us-incidents.md) | `WEAPON` | Medium | A | ✅ |
 | `2026-12-01` | [Microsoft links an ISP Linux intrusion to a CyberStrikeAI console: subscriber records queried within about seven minutes, PHP shells on three peer servers within 13](../incidents/2026-12/2026-12-01-microsoft-cyberstrikeai-isp-linux-intrusion.md) | `WEAPON` `CRED` `EXFIL` | **High** | A | ✅ |
+| `2026-12-03` | [Triple Whale says AI agents using the ARTEX framework breached it: shopper data of about a third of its e-commerce clients exposed, and CRM contacts for up to 74,000 merchants taken and used for phishing](../incidents/2026-12/2026-12-03-triple-whale-artex-ai-agents-breach.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
+| `2026-12-07` | [CrowdStrike: a human-guided LLM agent broke into Apereo CAS single sign-on at three organisations in five days, taking about 9,000 MFA seeds and signing keys](../incidents/2026-12/2026-12-07-crowdstrike-apereo-cas-llm-agent-intrusions.md) | `WEAPON` `CRED` `EXFIL` | **High** | A | ✅ |
+| `2026-12-07` | [Fortra says an "AI-driven cybersecurity event" led it to take Cobalt Strike, Brand Protection and email-security services offline and to revoke every Cobalt Strike license key](../incidents/2026-12/2026-12-07-fortra-cobalt-strike-ai-driven-event.md) | `WEAPON` | **High** | A | ✅ |
 <!-- END:incidents -->
 
 ---

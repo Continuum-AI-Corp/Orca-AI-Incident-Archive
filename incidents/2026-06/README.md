@@ -1,15 +1,15 @@
 # 2026-06
 
 <!-- BEGIN:summary -->
-**31** records
+**32** records
 
-![records](https://img.shields.io/badge/records-31-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-3-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-10-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-8-C4615F?style=flat-square) ![info](https://img.shields.io/badge/Info-10-6B7175?style=flat-square)
+![records](https://img.shields.io/badge/records-32-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-3-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-11-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-8-C4615F?style=flat-square) ![info](https://img.shields.io/badge/Info-10-6B7175?style=flat-square)
 
 ```mermaid
 pie showData
     title 2026-06 by severity
     "Critical" : 3
-    "High" : 10
+    "High" : 11
     "Medium" : 8
     "Info" : 10
 ```
@@ -41,6 +41,7 @@ pie showData
 | `06-18` | [ClickFix malvertising abuses claude.ai shared conversations](2026-06-18-clickfix-claude-ai-e-yi-guang.md) | `SUPPLY` | **High** | A | ✅ |
 | `06-18` | [AutoJack: one web page from AutoGen Studio to the host](2026-06-18-autojack-autogen-studio.md) | `INFRA` | Medium | A | — |
 | `06-19` | [Flaws in the SiderAI (10M) and MaxAI (1M) Chrome extensions](2026-06-19-siderai-maxai-chrome.md) | `CRED` | **High** | A | ✅ |
+| `06-23` | [Amazon Q Developer launched MCP servers from an opened repository's config with the developer's AWS credentials (CVE-2026-12957), and its consent fix later needed two more CVEs](2026-06-23-amazon-q-workspace-mcp-auto-execution-cve-2026-12957.md) | `MCP` `SUPPLY` `CRED` | **High** | A | — |
 | `06-23` | [Five Eyes joint statement to boards and executives](2026-06-23-five-eyes-zhi-qi-ye.md) | `GOV` | Info | A | · |
 | `06-24` | [BioShocking: dumb the agent down first, then take the password](2026-06-24-bioshocking-agent-xian-jiao-sha.md) | `IPI` `CRED` | Medium | A | — |
 | `06-24` | [macOS.Gaslight: malware prompt-injects the AI analyst](2026-06-24-macos-gaslight-e-yi-ruan-jian.md) | `WEAPON` | Medium | A | — |

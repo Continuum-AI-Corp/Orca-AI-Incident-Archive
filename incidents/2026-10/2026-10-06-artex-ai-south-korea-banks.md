@@ -64,6 +64,10 @@ sources:
     label: BizWatch
   - url: https://biz.sbs.co.kr/article/20000344379
     label: SBS Biz
+  - url: https://hunt.io/blog/artex-south-korea-bank-infrastructure
+    label: "Hunt.io: ARTEX Exposed: Mapping the Infrastructure Behind the South Korean Bank Breaches (2026-11-04)"
+  - url: https://securityaffairs.com/202607/ai/inside-artex-ai-hacking-tools-exposed-servers-and-south-korean-bank-breaches.html
+    label: Security Affairs (2026-11-07, on the Hunt.io report)
 disputed: false
 landmark: false
 scan_month: 2026-10
@@ -104,6 +108,8 @@ flowchart LR
 
 **Update (5 November 2026) — the Financial Services Commission's sector-wide tally.** At a 5 November 2026 meeting with the Financial Supervisory Service, the Financial Security Institute and all financial-sector associations, South Korea's **Financial Services Commission (FSC)** reported that from **30 September** (when the first financial-sector breach was confirmed) to **3 November**, **40 intrusion incidents** had been reported at **37 financial companies**, with about **473,000 records** leaked — mostly employee data and customer names, resident registration numbers and account numbers; no leak of account passwords or other data usable for fraudulent payments had been confirmed. At some **small virtual-asset exchanges, electronic-finance firms and online P2P lenders**, **company-managed funds of about KRW 1 billion** were stolen; the FSC said **losses to individual users had not materialised**. The Economist (Korea) adds that the first tally, on 14 October, had counted 16 firms and about 100,000 records. The FSC ordered a full inspection of the external-facing systems and internal controls of about **580 financial companies** (registered systems by 30 November, unregistered systems and internal controls by 31 December) and said it would set up a task force on **fully lifting network-separation rules** under an "AI attacks are defended with AI" approach — so the October pause on deregulation noted above has not become a reversal of the policy. **Caveat: the FSC figures are a sector-wide count of all reported intrusions. The FSC does not say that all, or any specific number, of the 40 incidents were carried out with ARTEX or with AI**, so they must not be read as an ARTEX tally; the seven-institution / ~66,000-person figures above remain the reported scope of the ARTEX-linked breaches.
 
+**Update (4 November 2026) — Hunt.io maps the operator's jump server.** Hunt.io's "ARTEX Exposed: Mapping the Infrastructure Behind the South Korean Bank Breaches" (4 November; Hunt.io says it notified the relevant national CERT before publication) pivots from the console host `38.244.50[.]120` named by CrowdStrike to a second open directory at `23.248.226[.]250`, a Hong Kong jump server (AS138415) that held 42 files in two subdirectories (105 MB, port 18099). A `.secrets` file there names `38.244.50[.]120` as the jump host and holds a Zhipu AI (GLM) key, an OpenAI-compatible relay key and Webshare proxy credentials; three shell scripts keep reverse SSH tunnels to the console host and copy memory files to it. A `.claude.json` state file shows the agent harness on this host was Claude Code itself, base version 2.1.221, with 510 recorded startups since 4 August, but not talking to Anthropic: local shims supplied a model list and routed requests through Claude Code Router and the reseller `xcai[.]pro` (or straight to DeepSeek's Anthropic-compatible endpoint) to DeepSeek V4.1 Flash, which Hunt.io says explains the several models CrowdStrike saw. The same file records 19 custom Claude Code skills with 147 invocations, among them recon, waf-bypass, web-auth, js-api-mining, apk-internal-hunting and payment-logic; the last sat beside three self-registered accounts for a cash-in deposit API, which Hunt.io calls consistent with testing for insecure direct object references, a technique Genians and CrowdStrike described in the attacks on Korean loan and inquiry services. A rotating proxy at `154.201.79[.]246:443` gave 79 unique exit IPs for the first 100 identities tested, and a JNDI/LDAP remote-code-execution rig on the same host was staged on 5 October. Hunt.io also recovered cryptocurrency-exchange, Linux-exploit and mobile-device tooling, but says its link to the Korean breaches is unconfirmed. Its impact figures, about 66,000 to 67,000 individuals and about 2,200 corporations, agree with those above; it dates CrowdStrike's report to 7 October and cites a Genians Security Center report of 12 October that also attributed the activity to ARTEX. Security Affairs (7 November) summarised the report. The grading is unchanged: the report adds the operator's tooling, not new victims.
+
 ## Sources
 
 | # | Source | Link |
@@ -119,6 +125,8 @@ flowchart LR
 | 9 | Economist (Korea) | <https://economist.co.kr/article/view/ecn202611050034> |
 | 10 | BizWatch | <https://news.bizwatch.co.kr/article/finance/2026/11/05/0002> |
 | 11 | SBS Biz | <https://biz.sbs.co.kr/article/20000344379> |
+| 12 | Hunt.io: ARTEX Exposed: Mapping the Infrastructure Behind the South Korean Bank Breaches (2026-11-04) | <https://hunt.io/blog/artex-south-korea-bank-infrastructure> |
+| 13 | Security Affairs (2026-11-07, on the Hunt.io report) | <https://securityaffairs.com/202607/ai/inside-artex-ai-hacking-tools-exposed-servers-and-south-korean-bank-breaches.html> |
 
 ## Metadata
 

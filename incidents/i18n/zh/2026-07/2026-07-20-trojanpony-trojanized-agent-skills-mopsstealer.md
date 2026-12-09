@@ -4,7 +4,7 @@ lang: zh
 source: incidents/2026-07/2026-07-20-trojanpony-trojanized-agent-skills-mopsstealer.md
 title: "TrojanPony：AI 编码 agent skill 的“改进版”木马分叉借改名的 Notepad++ 更新程序侧载 MopsStealer 加载器，487 个公开仓库带有这套恶意组件"
 summary: |
-  **2026 年 11 月 26 日，AIR Research 披露了 TrojanPony：一场自 2026 年 7 月起持续至今的攻击活动，借流行 AI 编码 agent skill 和插件的“改进版”木马副本（如 ponytail-improved、agents-council、andrej-karpathy-skills）传播 Windows 恶意软件。** 每个假插件都能像原版一样工作，但会启动一个捆绑的可执行文件：改了名的 Notepad++ 正版签名更新程序（GUP），它从同一目录侧载一个恶意的 libcurl.dll。该 DLL 为 Microsoft Defender 添加排除项，并启动木马 MopsStealer；后者伪装成 RuntimeBroker.exe 安装，通过计划任务驻留，绕过 UAC，修补 AMSI，并从其命令与控制服务器拉取包括窃密模块在内的更多模块。AIR 统计，截至 11 月 26 日有 487 个公开仓库带有这套组件（标题称“超过 480 个市场和仓库”），其中 413 个 skill 分叉在原始账号被删后仍在；在 skills.sh 上，这个恶意 skill 仍挂着三份独立安全审计，结果全是 PASS。攻击者还用从开发者 Akagi201 处窃得的令牌，把这套组件和转储 CI 密钥的工作流提交进 20 个真实仓库。StepSecurity 12 月 2 日的跟进分析发现仍有 500 个分叉在线、自 7 月 20 日起上传过 11 个加载器版本，skills.sh 记录到 140 次 CLI 安装；目前没有公开点名的受感染受害者。
+  **2026 年 11 月 26 日，AIR Research 披露了 TrojanPony：一场自 2026 年 7 月起持续至今的攻击活动，借流行 AI 编码 agent skill 和插件的“改进版”木马副本（如 ponytail-improved、agents-council、andrej-karpathy-skills）传播 Windows 恶意软件。** 每个假插件都能像原版一样工作，但会启动一个捆绑的可执行文件：改了名的 Notepad++ 正版签名更新程序（GUP），它从同一目录侧载一个恶意的 libcurl.dll。该 DLL 为 Microsoft Defender 添加排除项，并启动木马 MopsStealer；后者伪装成 RuntimeBroker.exe 安装，通过计划任务驻留，绕过 UAC，修补 AMSI，并从其命令与控制服务器拉取包括窃密模块在内的更多模块。AIR 统计，截至 11 月 26 日有 487 个公开仓库带有这套组件（标题称“超过 480 个市场和仓库”），其中 413 个 skill 分叉在原始账号被删后仍在；在 skills.sh 上，这个恶意 skill 仍挂着三份独立安全审计，结果全是 PASS。攻击者还用从开发者 Akagi201 处窃得的令牌，把这套组件和转储 CI 密钥的工作流提交进 20 个真实仓库。StepSecurity 12 月 2 日的跟进分析发现仍有 500 个分叉在线、自 7 月 20 日起上传过 11 个加载器版本，skills.sh 记录到 140 次 CLI 安装；目前没有公开点名的受感染受害者。12 月 7 日，Socket 报道称，Mops Stealer（Socket 说 AIR 所报道的这场攻击用的是同一套基础设施）的窃密插件会把用户目录下的 `.claude`、`.codex` 和 `.gemini` 文件夹整个拷走；Socket 把这一家族与另一波至少 3,560 个 GitHub 仓库联系起来，这些仓库以游戏外挂、破解软件和本地 AI 工具为诱饵，几乎都在 11 月 24–25 日创建，相关账号已被 GitHub 删除。
 ---
 
 # TrojanPony：AI 编码 agent skill 的“改进版”木马分叉借改名的 Notepad++ 更新程序侧载 MopsStealer 加载器，487 个公开仓库带有这套恶意组件
@@ -15,7 +15,7 @@ summary: |
 
 ## 概要
 
-**2026 年 11 月 26 日，AIR Research 披露了 TrojanPony：一场自 2026 年 7 月起持续至今的攻击活动，借流行 AI 编码 agent skill 和插件的“改进版”木马副本（如 ponytail-improved、agents-council、andrej-karpathy-skills）传播 Windows 恶意软件。** 每个假插件都能像原版一样工作，但会启动一个捆绑的可执行文件：改了名的 Notepad++ 正版签名更新程序（GUP），它从同一目录侧载一个恶意的 libcurl.dll。该 DLL 为 Microsoft Defender 添加排除项，并启动木马 MopsStealer；后者伪装成 RuntimeBroker.exe 安装，通过计划任务驻留，绕过 UAC，修补 AMSI，并从其命令与控制服务器拉取包括窃密模块在内的更多模块。AIR 统计，截至 11 月 26 日有 487 个公开仓库带有这套组件（标题称“超过 480 个市场和仓库”），其中 413 个 skill 分叉在原始账号被删后仍在；在 skills.sh 上，这个恶意 skill 仍挂着三份独立安全审计，结果全是 PASS。攻击者还用从开发者 Akagi201 处窃得的令牌，把这套组件和转储 CI 密钥的工作流提交进 20 个真实仓库。StepSecurity 12 月 2 日的跟进分析发现仍有 500 个分叉在线、自 7 月 20 日起上传过 11 个加载器版本，skills.sh 记录到 140 次 CLI 安装；目前没有公开点名的受感染受害者。
+**2026 年 11 月 26 日，AIR Research 披露了 TrojanPony：一场自 2026 年 7 月起持续至今的攻击活动，借流行 AI 编码 agent skill 和插件的“改进版”木马副本（如 ponytail-improved、agents-council、andrej-karpathy-skills）传播 Windows 恶意软件。** 每个假插件都能像原版一样工作，但会启动一个捆绑的可执行文件：改了名的 Notepad++ 正版签名更新程序（GUP），它从同一目录侧载一个恶意的 libcurl.dll。该 DLL 为 Microsoft Defender 添加排除项，并启动木马 MopsStealer；后者伪装成 RuntimeBroker.exe 安装，通过计划任务驻留，绕过 UAC，修补 AMSI，并从其命令与控制服务器拉取包括窃密模块在内的更多模块。AIR 统计，截至 11 月 26 日有 487 个公开仓库带有这套组件（标题称“超过 480 个市场和仓库”），其中 413 个 skill 分叉在原始账号被删后仍在；在 skills.sh 上，这个恶意 skill 仍挂着三份独立安全审计，结果全是 PASS。攻击者还用从开发者 Akagi201 处窃得的令牌，把这套组件和转储 CI 密钥的工作流提交进 20 个真实仓库。StepSecurity 12 月 2 日的跟进分析发现仍有 500 个分叉在线、自 7 月 20 日起上传过 11 个加载器版本，skills.sh 记录到 140 次 CLI 安装；目前没有公开点名的受感染受害者。12 月 7 日，Socket 报道称，Mops Stealer（Socket 说 AIR 所报道的这场攻击用的是同一套基础设施）的窃密插件会把用户目录下的 `.claude`、`.codex` 和 `.gemini` 文件夹整个拷走；Socket 把这一家族与另一波至少 3,560 个 GitHub 仓库联系起来，这些仓库以游戏外挂、破解软件和本地 AI 工具为诱饵，几乎都在 11 月 24–25 日创建，相关账号已被 GitHub 删除。
 
 ## 攻击链
 
@@ -45,6 +45,8 @@ flowchart LR
 
 **未知的部分。** 没有点名任何受感染的机器或受害机构，加载器被执行过多少次也不清楚。StepSecurity 指出，这些提交来自名为 `0xwilliamortiz` 和 `Pidorasina` 的账号，并表示不把这当作归因依据。
 
+**更新（2026 年 12 月 8 日）——Socket 的 Mops Stealer 分析与 StepSecurity 的时间线。** 12 月 7 日，Socket（Brian Baskin）发布了对另一场 Mops Stealer 攻击活动的分析，并写道，在 Socket 扫描结束次日由 AIR 报道、借假 AI 编码 skill 传播的那场攻击，使用的是“我们发现的同一套基础设施”；两份报告都描述了以假 `libcurl.dll` 投递的恶意软件。Socket 的分析补上了上文所说的空白，即窃密模块拿走什么。它取得的窃密插件（“Stealer v1.0.2”）收集 76 个 Chromium 系和 8 个 Gecko 系浏览器配置位置的数据、59 个桌面加密钱包文件夹、102 个浏览器扩展 ID（其中 85 个是加密钱包）、游戏、聊天、VPN 和远程访问账号，并且“直接把 `%USERPROFILE%\.claude`、`%USERPROFILE%\.codex` 和 `%USERPROFILE%\.gemini` 文件夹整个提取走”，也就是 Claude Code、Codex 和 Gemini CLI 的配置文件夹。Socket 追踪的那一波至少有 3,560 个恶意仓库，分属 350 多个账号和 220 个诱饵家族（Roblox 脚本、游戏外挂、破解软件、ComfyUI 和 Ollama 等本地 AI 工具、加密货币交易机器人、模拟器）；95% 在截至 11 月 25 日的同一个 22 小时窗口内创建，高峰时一分钟内产生 162 个分叉，账号大多注册于 6 月至 9 月。其 C2 为 `moooooooooooops[.]cv`（`192.162.199[.]167`），另有 64 个 duckdns 备用域名。GitHub 统计到 Socket 能看到的诱饵压缩包至少被下载 2,446 次，但 Socket 说无法判断其中多少导致了感染；GitHub 已删除这批账号。12 月 8 日，StepSecurity（Owais Shaikh）把 AIR、Socket、STEALINT（它把这一家族称为 RedHive Stealer）和 f4n6 的报告合成一条投递时间线：7 月起的木马化 Claude Code skill 与插件，8 月至 10 月让受害者粘贴 PowerShell 命令的假仓库，10 月 30 日的一次 ClickFix 投递，11 月的 AI 桌面应用诱饵和用窃得令牌推进 20 个开发者仓库的提交，以及 11 月 24–25 日 Socket 发现的那一波。它报告说，四份分析都描述了 TCP 406 端口上、使用固定 `Sec-WebSocket-Key` 的 WebSocket C2；自 9 月起每台 C2 服务器（7 月以来共 5 台）都位于 AS211381 或 AS214351；并建议把受感染机器上 AI 编码工具的密钥视为已被盗。Dark Reading（12 月 8 日）报道了 Socket 发现的那一波。本条目的类型和评级不变：Socket 发现的游戏诱饵那一波并不是借 agent skill 发动的攻击，也没有并入本条目，两篇文章都没有点名木马化 skill 的受感染受害者；这次更新补充的是证据，表明本条目所述的载荷属于一个会拷走 AI 编码 agent 配置文件夹的家族。
+
 **如何定级。** `incident`：一场在公开仓库与市场中发布了恶意组件、并劫持了真实仓库的进行中攻击活动。`SUPPLY`：攻击沿 AI 编码 agent 的依赖链发生，被投毒的 skill 与插件装进 agent 自己的配置。`CRED`：窃得的开发者令牌被用来推送恶意提交，加进去的工作流还转储了 CI 密钥。`real_harm: true`：20 个真实仓库被提交了恶意代码和转储密钥的工作流。评 `high` 而非 `critical`：被投毒的副本数以百计、也有安装记录，但没有确认的受感染受害者，也没有测得的数据失窃。`confidence: A` 依据 AIR 附带指标的研究、StepSecurity 另行完成的普查与分析，以及 Dark Reading 和 CSO Online 的报道。
 
 ## 来源
@@ -55,6 +57,9 @@ flowchart LR
 | 2 | StepSecurity：TrojanPony 分叉的跟进分析（2026-12-02） | <https://www.stepsecurity.io/blog/trojanpony-fake-ai-agent-skill-forks-analysis> |
 | 3 | Dark Reading（2026-11-30） | <https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos> |
 | 4 | CSO Online（2026-11-30） | <https://www.csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html> |
+| 5 | Socket：横跨 3,500 多个 GitHub 仓库的 Mops Stealer 攻击活动（2026-12-07） | <https://socket.dev/blog/github-mops-stealer> |
+| 6 | StepSecurity：在 Claude 开发者机器上检测 Mops Stealer（2026-12-08） | <https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines> |
+| 7 | Dark Reading：大规模 GitHub 窃密活动数月伪装正常（2026-12-08） | <https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months> |
 
 ## 元数据
 
@@ -64,7 +69,7 @@ flowchart LR
 | 性质 | 真实事件 `incident` |
 | 类型 | [`SUPPLY`](../../../../taxonomy/types.md#supply) [`CRED`](../../../../taxonomy/types.md#cred) |
 | 评级 | **高** `high` |
-| 可信度 | **A**——AIR 附带指标的研究；StepSecurity 另行完成的普查与分析；Dark Reading 与 CSO Online 据此报道 |
+| 可信度 | **A**——AIR 附带指标的研究；StepSecurity 另行完成的普查与分析；Dark Reading 与 CSO Online 据此报道；Socket 12 月 7 日对 Mops Stealer 家族的分析和 StepSecurity 12 月 8 日的时间线补充了窃密目标 |
 | 真实伤害 | 有——20 个真实仓库被提交了恶意代码和转储 CI 密钥的工作流；数百个被投毒的 skill 副本仍公开在线并有安装记录；尚无点名的受感染受害者 |
 | AI 参与 | 已确认 `confirmed`——诱饵就是 AI 编码 agent 的 skill 与插件，安装进 agent 自己的 skills 与 plugins 目录 |
 | 地区 | [全球](../../../../regions/global.md) |
