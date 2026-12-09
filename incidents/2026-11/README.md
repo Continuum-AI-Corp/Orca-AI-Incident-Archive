@@ -1,15 +1,15 @@
 # 2026-11
 
 <!-- BEGIN:summary -->
-**36** records
+**37** records
 
-![records](https://img.shields.io/badge/records-36-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-1-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-25-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-9-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-1-8C6A6A?style=flat-square)
+![records](https://img.shields.io/badge/records-37-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-1-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-26-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-9-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-1-8C6A6A?style=flat-square)
 
 ```mermaid
 pie showData
     title 2026-11 by severity
     "Critical" : 1
-    "High" : 25
+    "High" : 26
     "Medium" : 9
     "Low" : 1
 ```
@@ -50,6 +50,7 @@ pie showData
 | `11-26` | [MIOU: trojanized MCP servers on GitHub launch the Beretta stealer and a crypto clipboard hijacker as soon as a coding agent starts them, before its first tool call](2026-11-26-miou-trojanized-mcp-servers-beretta-clipper.md) | `MCP` `SUPPLY` `CRED` | **High** | B | ✅ |
 | `11-26` | [UK's Department for Work and Pensions takes services offline after a cyberattack the Prime Minister says was enabled by AI tools](2026-11-26-uk-dwp-cyberattack-ai-enabled.md) | `WEAPON` | **High** | A | ✅ |
 | `11-27` | [College Board says attackers using "sophisticated AI tools" reached its account-creation and CSS Profile systems, exposing basic account data](2026-11-27-college-board-ai-tools-account-breach.md) | `WEAPON` `CRED` | **High** | A | ✅ |
+| `11-27` | [Hong Kong police report 30 cyber incidents in under two months, mostly at retailers, and say attackers use automated tools and agentic AI to scan for flaws such as hard-coded API keys; one retail chain lost about a million customers' records](2026-11-27-hong-kong-police-agentic-ai-api-key-breaches.md) | `WEAPON` `EXFIL` | **High** | B | ✅ |
 | `11-29` | [CloudSEK: a Rhysida ransomware affiliate ran parts of its operation through the OpenCode AI agent, with hand-over files that let agent sessions resume work](2026-11-29-rhysida-affiliate-opencode-agent.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 | `11-30` | [Chunghwa Telecom says outside hackers using AI automation tools attacked a non-critical system; about 46,000 past prize-draw records with names, ID numbers and phone numbers suspected of unauthorized access](2026-11-30-chunghwa-telecom-ai-automated-tools-attack.md) | `WEAPON` | Medium | A | ✅ |
 | `11-30` | [CISA says it has responded to numerous incidents in which attackers used agentic offensive frameworks against US federal agencies, state and local governments and critical infrastructure](2026-11-30-cisa-agentic-offensive-frameworks-us-incidents.md) | `WEAPON` | Medium | A | ✅ |

@@ -43,6 +43,8 @@ flowchart LR
 
 **更新（2026 年 11 月 5 日）——金融委员会的全行业统计。** 2026 年 11 月 5 日，韩国**金融委员会（FSC）**与金融监督院、金融安全院及全金融业协会会长开会时通报：自 **9 月 30 日**（首起金融业入侵事故确认）至 **11 月 3 日**，共有 **37 家金融公司**申报 **40 起入侵事故**，外泄信息约 **47.3 万条**——以员工信息及客户姓名、居民登记号、账号为主；尚未确认账户密码等可用于盗刷的信息外泄。部分**小型虚拟资产交易所、电子金融业者与网上 P2P 借贷业者**有**约 10 亿韩元的公司自管资金**被盗；金融委称**个人用户的资金损失尚未发生**。《Economist》（韩国）补充：10 月 14 日首次统计时为 16 家公司、约 10 万条。金融委下令对约 **580 家金融公司**的外部接点与内部控制进行全面检查（已登记系统 11 月 30 日前、未登记系统与内控 12 月 31 日前完成），并称将成立**全面解除网络隔离规制**工作组，走"以 AI 防御 AI 攻击"路线——即上文所述 10 月暂停放松一事并未变成政策逆转。**注意：金融委的数字是全行业所有申报入侵的总数。金融委并未说这 40 起中全部或某个具体数量是用 ARTEX 或 AI 实施的**，因此不能把它当作 ARTEX 的统计；上文七家机构／约 6.6 万人的数字仍是与 ARTEX 相关入侵的已报道范围。
 
+**更新（2026 年 11 月 4 日）——Hunt.io 摸清操作者的跳板服务器。** Hunt.io 的《ARTEX Exposed: Mapping the Infrastructure Behind the South Korean Bank Breaches》（11 月 4 日；Hunt.io 称发表前已通知相关国家 CERT）从 CrowdStrike 点名的控制台主机 `38.244.50[.]120` 出发，找到第二个开放目录 `23.248.226[.]250`：一台位于香港的跳板服务器（AS138415），存有分属 2 个子目录的 42 个文件（105 MB，端口 18099）。其中的 `.secrets` 文件把 `38.244.50[.]120` 写作跳板主机，并保存着一个智谱 AI（GLM）密钥、一个 OpenAI 兼容中转密钥和 Webshare 代理凭据；三个 shell 脚本负责维持到控制台主机的反向 SSH 隧道，并把记忆文件同步过去。一个 `.claude.json` 状态文件显示，这台主机上的 agent 框架就是 Claude Code 本身，基础版本 2.1.221，自 8 月 4 日起记录启动 510 次，但并不连 Anthropic：本地垫片程序为它提供模型列表，并把请求经 Claude Code Router 和中转商 `xcai[.]pro`（或直接经 DeepSeek 的 Anthropic 兼容端点）转给 DeepSeek V4.1 Flash；Hunt.io 认为这解释了 CrowdStrike 看到的多个模型。同一文件记录了 19 个自定义 Claude Code skill、共调用 147 次，包括 recon、waf-bypass、web-auth、js-api-mining、apk-internal-hunting 和 payment-logic；最后一个旁边放着为某个入金充值 API 自行注册的三个账号，Hunt.io 称这符合测试不安全直接对象引用（IDOR）的做法，Genians 和 CrowdStrike 在描述针对韩国贷款与查询服务的攻击时也提到了这种手法。位于 `154.201.79[.]246:443` 的轮换代理在测试的前 100 个身份中给出了 79 个不同出口 IP；同一主机上还有一套 JNDI/LDAP 远程代码执行装置，于 10 月 5 日部署。Hunt.io 还取得了加密货币交易所、Linux 漏洞利用和移动设备相关工具，但称这些与韩国入侵的直接关联尚未确认。它给出的影响数字——约 6.6 万至 6.7 万名个人、约 2,200 家企业——与上文一致；它把 CrowdStrike 的报告日期写作 10 月 7 日，并引用了同样把这些活动归于 ARTEX 的 Genians 安全中心 10 月 12 日报告。Security Affairs（11 月 7 日）对该报告做了综述。分级不变：报告补充的是操作者的工具，而非新的受害方。
+
 ## 来源
 
 | # | 来源 | 链接 |
@@ -58,6 +60,8 @@ flowchart LR
 | 9 | Economist（韩国） | <https://economist.co.kr/article/view/ecn202611050034> |
 | 10 | BizWatch | <https://news.bizwatch.co.kr/article/finance/2026/11/05/0002> |
 | 11 | SBS Biz | <https://biz.sbs.co.kr/article/20000344379> |
+| 12 | Hunt.io：《ARTEX Exposed: Mapping the Infrastructure Behind the South Korean Bank Breaches》（2026-11-04） | <https://hunt.io/blog/artex-south-korea-bank-infrastructure> |
+| 13 | Security Affairs（2026-11-07，综述 Hunt.io 报告） | <https://securityaffairs.com/202607/ai/inside-artex-ai-hacking-tools-exposed-servers-and-south-korean-bank-breaches.html> |
 
 ## 元数据
 

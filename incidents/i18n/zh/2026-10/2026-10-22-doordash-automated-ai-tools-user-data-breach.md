@@ -4,7 +4,7 @@ lang: zh
 source: incidents/2026-10/2026-10-22-doordash-automated-ai-tools-user-data-breach.md
 title: "DoorDash 称入侵者借助“自动化 AI 工具”获取用户联系信息及部分骑手配送记录"
 summary: |
-  **2026 年 12 月 3 日，美国外卖平台 DoorDash 披露，“我们在 11 月发现，未经授权的行为者使用 AI 工具获取了我们用户的信息”，并称“我们的调查表明，未经授权的行为者使用自动化 AI 工具获得了访问权限”。** 受影响的数据绝大多数是联系信息：姓名、电子邮件地址、电话号码以及配送地址或送达地点。对相对少量的 Dasher（其配送员），已完成或被指派的配送次数、首次配送日期以及某些推荐奖励金额也可能被访问。DoorDash 表示，完整的银行账户信息、支付卡信息和密码均未被访问，Dasher 的政府身份证件号码和驾照号码也未被访问。它切断了访问，修补了受影响的系统，联系了执法部门，并聘请了一家独立网络安全公司；它没有说明受影响人数，没有证据显示行为者的身份或动机，也没有证据显示这些数据已被用来造成伤害。BleepingComputer 援引 DoorDash 的数据泄露通知称，行为者在 10 月 22 日至 11 月 25 日之间探测 DoorDash 系统的漏洞；SecurityWeek 则把同一时段描述为攻击者拥有访问权限的时期。DoorDash 没有点名任何工具，也没有公布技术细节，因此 AI 参与记为 `unverified`。
+  **2026 年 12 月 3 日，美国外卖平台 DoorDash 披露，“我们在 11 月发现，未经授权的行为者使用 AI 工具获取了我们用户的信息”，并称“我们的调查表明，未经授权的行为者使用自动化 AI 工具获得了访问权限”。** 受影响的数据绝大多数是联系信息：姓名、电子邮件地址、电话号码以及配送地址或送达地点。对相对少量的 Dasher（其配送员），已完成或被指派的配送次数、首次配送日期以及某些推荐奖励金额也可能被访问。DoorDash 表示，完整的银行账户信息、支付卡信息和密码均未被访问，Dasher 的政府身份证件号码和驾照号码也未被访问。它切断了访问，修补了受影响的系统，联系了执法部门，并聘请了一家独立网络安全公司；它没有说明受影响人数，没有证据显示行为者的身份或动机，也没有证据显示这些数据已被用来造成伤害。BleepingComputer 援引 DoorDash 的数据泄露通知称，行为者在 10 月 22 日至 11 月 25 日之间探测 DoorDash 系统的漏洞；SecurityWeek 则把同一时段描述为攻击者拥有访问权限的时期。12 月 7 日，Have I Been Pwned（HIBP）收录了据称来自此次泄露的 2.739 亿个唯一电子邮件地址，据 BleepingComputer，其中约 56% 已在其数据库中；一个自称“The Cabal”的新勒索团伙已于 12 月 4 日认领此次攻击，公布了 690 万行样本，并声称掌握逾 3 亿行数据；HIBP 运营者 Troy Hunt 说，他两位地址在数据中的家人并未收到 DoorDash 的通知。DoorDash 没有点名任何工具，也没有公布技术细节，因此 AI 参与记为 `unverified`。
 ---
 
 # DoorDash 称入侵者借助“自动化 AI 工具”获取用户联系信息及部分骑手配送记录
@@ -14,11 +14,11 @@ summary: |
 ![severity: high](https://img.shields.io/badge/severity-high-B23B40?style=flat-square) ![confidence: A](https://img.shields.io/badge/confidence-A-157A41?style=flat-square) ![real harm: yes](https://img.shields.io/badge/real_harm-yes-1F9D55?style=flat-square) ![AI involvement: unverified](https://img.shields.io/badge/AI_involvement-unverified-7A868C?style=flat-square) ![kind: incident](https://img.shields.io/badge/kind-incident-48545A?style=flat-square) ![type: WEAPON](https://img.shields.io/badge/type-WEAPON-8F6A3C?style=flat-square) ![type: EXFIL](https://img.shields.io/badge/type-EXFIL-3C6E8F?style=flat-square)
 
 > [!WARNING]
-> **AI 参与未经证实。** DoorDash 称其“调查表明，未经授权的行为者使用自动化 AI 工具获得了访问权限”，但没有点名工具，没有说明攻击中有多少是自动化完成的，也没有公布漏洞的技术细节。因此记为 `ai_involvement: unverified`。10 月 22 日至 11 月 25 日这一时段来自 BleepingComputer（探测漏洞）和 SecurityWeek（拥有访问权限）对 DoorDash 通知的转述；DoorDash 的公开问答页除“11 月”外没有给出日期。
+> **AI 参与未经证实。** DoorDash 称其“调查表明，未经授权的行为者使用自动化 AI 工具获得了访问权限”，但没有点名工具，没有说明攻击中有多少是自动化完成的，也没有公布漏洞的技术细节。因此记为 `ai_involvement: unverified`。10 月 22 日至 11 月 25 日这一时段来自 BleepingComputer（探测漏洞）和 SecurityWeek（拥有访问权限）对 DoorDash 通知的转述；DoorDash 的公开问答页除“11 月”外没有给出日期。The Cabal 的认领和 12 月 7 日载入 Have I Been Pwned 的数据，都没有透露 AI 工具的任何信息。
 
 ## 概要
 
-**2026 年 12 月 3 日，美国外卖平台 DoorDash 披露，“我们在 11 月发现，未经授权的行为者使用 AI 工具获取了我们用户的信息”，并称“我们的调查表明，未经授权的行为者使用自动化 AI 工具获得了访问权限”。** 受影响的数据绝大多数是联系信息：姓名、电子邮件地址、电话号码以及配送地址或送达地点。对相对少量的 Dasher（其配送员），已完成或被指派的配送次数、首次配送日期以及某些推荐奖励金额也可能被访问。DoorDash 表示，完整的银行账户信息、支付卡信息和密码均未被访问，Dasher 的政府身份证件号码和驾照号码也未被访问。它切断了访问，修补了受影响的系统，联系了执法部门，并聘请了一家独立网络安全公司；它没有说明受影响人数，没有证据显示行为者的身份或动机，也没有证据显示这些数据已被用来造成伤害。BleepingComputer 援引 DoorDash 的数据泄露通知称，行为者在 10 月 22 日至 11 月 25 日之间探测 DoorDash 系统的漏洞；SecurityWeek 则把同一时段描述为攻击者拥有访问权限的时期。DoorDash 没有点名任何工具，也没有公布技术细节，因此 AI 参与记为 `unverified`。
+**2026 年 12 月 3 日，美国外卖平台 DoorDash 披露，“我们在 11 月发现，未经授权的行为者使用 AI 工具获取了我们用户的信息”，并称“我们的调查表明，未经授权的行为者使用自动化 AI 工具获得了访问权限”。** 受影响的数据绝大多数是联系信息：姓名、电子邮件地址、电话号码以及配送地址或送达地点。对相对少量的 Dasher（其配送员），已完成或被指派的配送次数、首次配送日期以及某些推荐奖励金额也可能被访问。DoorDash 表示，完整的银行账户信息、支付卡信息和密码均未被访问，Dasher 的政府身份证件号码和驾照号码也未被访问。它切断了访问，修补了受影响的系统，联系了执法部门，并聘请了一家独立网络安全公司；它没有说明受影响人数，没有证据显示行为者的身份或动机，也没有证据显示这些数据已被用来造成伤害。BleepingComputer 援引 DoorDash 的数据泄露通知称，行为者在 10 月 22 日至 11 月 25 日之间探测 DoorDash 系统的漏洞；SecurityWeek 则把同一时段描述为攻击者拥有访问权限的时期。12 月 7 日，Have I Been Pwned（HIBP）收录了据称来自此次泄露的 2.739 亿个唯一电子邮件地址，据 BleepingComputer，其中约 56% 已在其数据库中；一个自称“The Cabal”的新勒索团伙已于 12 月 4 日认领此次攻击，公布了 690 万行样本，并声称掌握逾 3 亿行数据；HIBP 运营者 Troy Hunt 说，他两位地址在数据中的家人并未收到 DoorDash 的通知。DoorDash 没有点名任何工具，也没有公布技术细节，因此 AI 参与记为 `unverified`。
 
 ## 攻击链
 
@@ -42,7 +42,9 @@ flowchart LR
 
 **时间线与范围。** BleepingComputer 称看到了 DoorDash 的数据泄露通知，并为澄清时间线更新了文章；它报道行为者在 2026 年 10 月 22 日至 11 月 25 日之间探测 DoorDash 系统的漏洞，DoorDash 没有说明行为者何时首次获得访问、保持了多久。SecurityWeek 把同一时段描述为攻击者拥有访问权限的时期，并报道受影响用户分布在美国、澳大利亚、加拿大和新西兰，Deliveroo 和 Wolt 未受影响；其他来源没有说明涉及哪些国家。没有任何来源给出受影响人数。
 
-**尚不清楚的。** DoorDash 没有说明是哪些 AI 工具、攻击中有多少是自动化的，也没有描述漏洞；The Register 指出，它没有说 AI 是被用来发现一个此前未知的缺陷，还是用来自动化一种已知攻击。The Record 报道，截至 12 月 4 日没有任何团伙认领。没有来源把此事与某个具名框架或行为者联系起来。
+**尚不清楚的。** DoorDash 没有说明是哪些 AI 工具、攻击中有多少是自动化的，也没有描述漏洞；The Register 指出，它没有说 AI 是被用来发现一个此前未知的缺陷，还是用来自动化一种已知攻击。The Record 报道，截至 12 月 4 日没有任何团伙认领（The Cabal 的认领同在 12 月 4 日，见下方更新）。没有来源把此事与某个具名框架或行为者联系起来。
+
+**更新（2026 年 12 月 7 日）——Have I Been Pwned 的统计与 The Cabal 的认领。** 12 月 4 日，一个自称“The Cabal”的新勒索团伙把 DoorDash 列上其 Tor 泄露网站，公布了约 690 万行样本（据 SecurityWeek，含姓名、电子邮件地址、邮件地址的 MD5 哈希和电话号码），并声称掌握逾 3 亿条记录（BleepingComputer、SecurityWeek；BleepingComputer 称其为新的勒索软件团伙）。12 月 7 日，Have I Been Pwned（HIBP）收录了这起泄露：其条目称有人向它提供了据称来自此次泄露的 2.74 亿个唯一电子邮件地址，统计受影响地址 2.739 亿个，列出的数据类别为电子邮件地址、姓名、电话号码和实际地址，并把泄露时间定为 2026 年 10 月。SecurityWeek 报道，HIBP 收到的是一份 2.81 亿行的文件，其中还有 DoorDash 内部客户 ID。BleepingComputer 报道，HIBP 分析确认这些数据并非旧泄露的翻炒，约 56% 的地址此前已在 HIBP 中，新暴露的约 1.205 亿个；The Register 指出，这个数字统计的是唯一电子邮件地址，“不一定是单个受害者”。BleepingComputer 称 DoorDash 的客户规模为 5,600 万（SecurityWeek：5,600 万月活用户）。DoorDash 仍未说明受影响人数：SecurityWeek 询问时它“没有证实黑客的说法”，也没有回复 BleepingComputer、The Register 和 TechCrunch（后者问它是否对 HIBP 的数字有异议）。关于通知，HIBP 运营者 Troy Hunt 说他的妻子和儿子都在数据中，但都没有收到通知（The Register、SecurityWeek）；另有客户说是通过 HIBP 才得知自己受影响（The Register）；BleepingComputer 没有找到用户收到通知的报告，并写道 DoorDash 已通知受影响用户的说法“似乎只对合作伙伴成立”。这些新报道都没有提到 AI 工具是如何被使用的，因此 `ai_involvement` 仍为 `unverified`；这个数字扩大了规模，但没有改变数据的性质（一家公司用户的联系信息，不含密码或支付数据），因此评级仍为 `high`。
 
 **如何定级。** `incident`：DoorDash 自己确认其生产系统中的用户数据遭未经授权访问。`WEAPON`：DoorDash 将访问归因于使用自动化 AI 工具的行为者。`EXFIL`：用户和 Dasher 的个人数据被外部行为者访问。`real_harm: true`：个人联系信息和部分 Dasher 记录外泄，用户已收到通知。评 `high` 而非 `critical`：只是联系信息，不含支付数据、密码或身份证件号码，也没有被滥用的证据；但发生在大型消费平台上，受影响人数未公布。`confidence: A` 针对 DoorDash 自己的声明，并有 BleepingComputer、SecurityWeek、The Record、The Register 和 Infosecurity Magazine 佐证。`ai_involvement: unverified`，见上方警告。
 
@@ -56,6 +58,12 @@ flowchart LR
 | 4 | The Record（2026-12-04） | <https://therecord.media/doordash-data-breach-used-ai-tools> |
 | 5 | The Register（2026-12-04） | <https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694> |
 | 6 | Infosecurity Magazine（2026-12-04） | <https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/> |
+| 7 | Have I Been Pwned：DoorDash（2026）泄露条目（2026-12-07 收录） | <https://haveibeenpwned.com/Breach/DoorDash2026> |
+| 8 | BleepingComputer：DoorDash 遭入侵据称暴露 2.74 亿个电子邮件地址（2026-12-07） | <https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/> |
+| 9 | The Register（2026-12-07） | <https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992> |
+| 10 | TechCrunch（2026-12-07） | <https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/> |
+| 11 | SecurityWeek：DoorDash 数据泄露或波及 2.74 亿个电子邮件地址（2026-12-08） | <https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/> |
+| 12 | Security Affairs（2026-12-08） | <https://securityaffairs.com/204968/data-breach/doordash-data-breach-exposes-information-on-over-273-million-customers.html> |
 
 ## 元数据
 
@@ -65,8 +73,8 @@ flowchart LR
 | 性质 | 真实事件 `incident` |
 | 类型 | [`WEAPON`](../../../../taxonomy/types.md#weapon) [`EXFIL`](../../../../taxonomy/types.md#exfil) |
 | 评级 | **高** `high` |
-| 可信度 | **A**——DoorDash 自己的事件问答页；BleepingComputer、SecurityWeek、The Record、The Register 与 Infosecurity Magazine 据此及 DoorDash 的声明报道 |
-| 真实伤害 | 有——用户的姓名、电子邮件地址、电话号码和配送地址，以及部分 Dasher 的配送和推荐记录被访问；人数未公布 |
+| 可信度 | **A**——DoorDash 自己的事件问答页；BleepingComputer、SecurityWeek、The Record、The Register 与 Infosecurity Magazine 据此及 DoorDash 的声明报道；Have I Been Pwned 的条目以及 BleepingComputer、The Register、TechCrunch、SecurityWeek 和 Security Affairs 报道了数据集与 The Cabal 的认领 |
+| 真实伤害 | 有——用户的姓名、电子邮件地址、电话号码和配送地址，以及部分 Dasher 的配送和推荐记录被访问；DoorDash 未公布人数，Have I Been Pwned 在据称来自此次泄露的数据中统计到 2.739 亿个唯一电子邮件地址 |
 | AI 参与 | 未经证实 `unverified`——DoorDash 的调查“表明”使用了自动化 AI 工具，未公布工具或技术证据 |
 | 地区 | [美国](../../../../regions/us.md) |
 | 档案 ID | `2026-10-22-doordash-automated-ai-tools-user-data-breach` |

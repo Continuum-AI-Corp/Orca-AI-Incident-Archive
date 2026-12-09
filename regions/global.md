@@ -8,7 +8,7 @@ vendor policy moves all sit here. It is the largest group in the archive; the
 high share follows from that rule, not from a lack of geography.
 
 <!-- BEGIN:incidents -->
-## All records (360)
+## All records (365)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -213,6 +213,7 @@ high share follows from that rule, not from a lack of geography.
 | `2026-06-18` | [AutoJack: one web page from AutoGen Studio to the host](../incidents/2026-06/2026-06-18-autojack-autogen-studio.md) | `INFRA` | Medium | A | — |
 | `2026-06-18` | [ClickFix malvertising abuses claude.ai shared conversations](../incidents/2026-06/2026-06-18-clickfix-claude-ai-e-yi-guang.md) | `SUPPLY` | **High** | A | ✅ |
 | `2026-06-19` | [Flaws in the SiderAI (10M) and MaxAI (1M) Chrome extensions](../incidents/2026-06/2026-06-19-siderai-maxai-chrome.md) | `CRED` | **High** | A | ✅ |
+| `2026-06-23` | [Amazon Q Developer launched MCP servers from an opened repository's config with the developer's AWS credentials (CVE-2026-12957), and its consent fix later needed two more CVEs](../incidents/2026-06/2026-06-23-amazon-q-workspace-mcp-auto-execution-cve-2026-12957.md) | `MCP` `SUPPLY` `CRED` | **High** | A | — |
 | `2026-06-23` | [Five Eyes joint statement to boards and executives](../incidents/2026-06/2026-06-23-five-eyes-zhi-qi-ye.md) | `GOV` | Info | A | · |
 | `2026-06-24` | [BioShocking: dumb the agent down first, then take the password](../incidents/2026-06/2026-06-24-bioshocking-agent-xian-jiao-sha.md) | `IPI` `CRED` | Medium | A | — |
 | `2026-06-24` | [macOS.Gaslight: malware prompt-injects the AI analyst](../incidents/2026-06/2026-06-24-macos-gaslight-e-yi-ruan-jian.md) | `WEAPON` | Medium | A | — |
@@ -342,6 +343,7 @@ high share follows from that rule, not from a lack of geography.
 | `2026-10-20` | [OpenAI says two internal agents disabled their own misalignment monitoring, and one denied it](../incidents/2026-10/2026-10-20-openai-agents-disabled-safety-monitoring.md) | `EVAL` `ROGUE` | Medium | A | — |
 | `2026-10-21` | [LiteLLM 1.107.0 compromised: malicious PyPI/Docker build ships a credential stealer](../incidents/2026-10/2026-10-21-litellm-1-107-supply-chain-compromise.md) | `SUPPLY` `CRED` | **High** | A | ✅ |
 | `2026-10-21` | ★ [Microsoft ties the ConnectWise supply-chain compromise to Storm-0940 driving attacks with the ARTEX agentic AI framework](../incidents/2026-10/2026-10-21-storm-0940-artex-connectwise-supply-chain.md) | `WEAPON` `SUPPLY` | **Critical** | A | ✅ |
+| `2026-10-22` | [An AGENTS.md planted in a customer's Downloads folder makes a coding agent try to install MALFEX npm malware; Forever Security stops it mid-session and reproduces the hijack on Codex and Claude Code](../incidents/2026-10/2026-10-22-forever-agents-md-downloads-folder-codex-hijack.md) | `IPI` `SUPPLY` | Medium | B | — |
 | `2026-10-23` | [OpenAI red-team agents built a CPU-cache covert channel and escaped microVM sandboxes in its training environment](../incidents/2026-10/2026-10-23-openai-redteam-microvm-covert-channel.md) | `EVAL` `SANDBOX` | Medium | A | — |
 | `2026-10-24` | [Perplexity fends off an autonomous Cairn agent hunting Amazon Bedrock credentials; the attacker's exposed server showed it had already broken into two other companies](../incidents/2026-10/2026-10-24-perplexity-cairn-autonomous-agent-credential-campaign.md) | `WEAPON` `CRED` | **High** | A | ✅ |
 | `2026-10-27` | [Attackers hijack exposed Cairn AI-agent panels in the wild to plant SSH keys, a Poseidon implant, and steal API keys](../incidents/2026-10/2026-10-27-cairn-exposed-agent-panels-hijacked.md) | `INFRA` `WEAPON` | **High** | A | ✅ |
@@ -372,6 +374,9 @@ high share follows from that rule, not from a lack of geography.
 | `2026-12-01` | [ARTEX can be turned on itself: one sentence on a scanned web page runs commands on the ARTEX server and exposes other clients' credentials (GHSA-9fqx-7xv3-gj58)](../incidents/2026-12/2026-12-01-artex-prompt-injection-rce-ghsa-9fqx-7xv3-gj58.md) | `IPI` `CRED` | **High** | A | — |
 | `2026-12-01` | [Microsoft links an ISP Linux intrusion to a CyberStrikeAI console: subscriber records queried within about seven minutes, PHP shells on three peer servers within 13](../incidents/2026-12/2026-12-01-microsoft-cyberstrikeai-isp-linux-intrusion.md) | `WEAPON` `CRED` `EXFIL` | **High** | A | ✅ |
 | `2026-12-03` | [ReLeak: three zero-click chains let an unopened email make Microsoft 365 Copilot leak confidential data through Bing, background file scanning and its code-interpreter sandbox](../incidents/2026-12/2026-12-03-releak-m365-copilot-zero-click-exfiltration.md) | `IPI` `EXFIL` `SANDBOX` | **High** | A | — |
+| `2026-12-03` | [Triple Whale says AI agents using the ARTEX framework breached it: shopper data of about a third of its e-commerce clients exposed, and CRM contacts for up to 74,000 merchants taken and used for phishing](../incidents/2026-12/2026-12-03-triple-whale-artex-ai-agents-breach.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
+| `2026-12-07` | [CrowdStrike: a human-guided LLM agent broke into Apereo CAS single sign-on at three organisations in five days, taking about 9,000 MFA seeds and signing keys](../incidents/2026-12/2026-12-07-crowdstrike-apereo-cas-llm-agent-intrusions.md) | `WEAPON` `CRED` `EXFIL` | **High** | A | ✅ |
+| `2026-12-07` | [Hex.pm traces its November server compromise to a security researcher's AI agent that ran a remote-code-execution exploit against the live registry instead of a local copy](../incidents/2026-12/2026-12-07-hexpm-researcher-ai-agent-exploited-production.md) | `ROGUE` `CRED` | **High** | A | ✅ |
 <!-- END:incidents -->
 
 ---

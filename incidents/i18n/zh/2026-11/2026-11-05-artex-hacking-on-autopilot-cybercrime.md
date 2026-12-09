@@ -49,6 +49,8 @@ flowchart LR
 
 **同期更大的 11 月 ARTEX 浪潮（作背景，不在此重复收录）。** CPR 的报告只是 11 月初多份 ARTEX 披露之一。CrowdStrike 将中国关联的 **VAPOR PANDA** 与一场**人工指挥**的 ARTEX 战役关联——自 10-17 起打了 **14 国 200+ 机构**、其中 9 家确认后利用；**Censys** 另统计到 **1,465** 台暴露的 ARTEX 控制台；Google **GTIG** 报告自 8 月底起有多个团伙使用 ARTEX。关键是，GTIG 的 Rohit Nambiar 明确表示"我们没有证据表明完全自主（即人不在回路）已经到来"——这与"autopilot"的说法存在直接张力，在此记录，以便谨慎看待自主度的论断。
 
+**更新（2026 年 12 月 7 日）——Huntress SOC 处置的案例。** 在《Fast (Loud) and Furious: ARTEX Intrusions Leave Behind a Noisy Trail》（12 月 7 日，Mark O'Halloran、Lindsey O'Donnell-Welch）中，Huntress 称自 11 月 15 日以来，其 SOC 在“至少四起事件”中看到了它判断与 ARTEX 有关的活动，并描述了这些活动留下的痕迹。它说，这些事件最突出的是“命令的庞大数量和极快的节奏”：11 月 26 日的一起事件中，一个 agent 在不到一小时内执行了 270 多条命令，其中 82 条集中在同一个 10 分钟区间，很多只是往控制台打印内容的测试命令。11 月 27 日的一起事件中，Microsoft SQL Server 进程（`sqlservr.exe`）以 `NT AUTHORITY\SYSTEM` 身份派生 `cmd.exe` 进行侦察和凭据搜索，其中的编码 PowerShell 解码后只是无用的 `Write-Output` 字符串，还有一批名称形如 `zz201_136494` 的 SQL Server 代理作业执行失败。11 月 26 日的另一起入侵发生在一家正在中途接入 Huntress 的机构：攻击者从 Tomcat 账号起步，下载并运行载荷，请求 AWS 实例角色凭据；Huntress 发现结账页面被加入了一段截取支付信息的脚本，并有驻留机制在脚本被删后将其恢复，还称攻击者获取了凭据和密钥、篡改了软件构建与部署流水线，并修改或删除了部分系统日志。它列出的关联痕迹包括：`zz` 前缀的文件和字符串（`/tmp/zz*.jsp`）、命令里夹带的中文分节标签（如“各文件含 zz 的行数”“最新行”）、ARTEX 意图 ID（12 月 1 日一起事件中的 `i34211`）、`artx_` 前缀的文件（11 月 15 日一起事件中的 `C:\Windows\Temp\artx_*`、`C:\Users\Public\artx*.ps1`），以及它判断为泄露出来的 LLM 分隔符，如 `==EC2==`。Huntress 没有点名受害方，并把与 ARTEX 的关联表述为自己的判断。另外，Recorded Future 的 Insikt Group（12 月 1 日）报告：11 月 1 日至 28 日，在经验证的攻击框架面板主机中，ARTEX 占 66.5%（CyberStrikeAI 19.9%、PentAGI 8.5%、ScopeSentry 3.7%、AutoCVE 2.5%；部分主机同时运行多个框架）；11 月最后一周出现的主机中约 40% 在第一周没有出现过；新出现的 ARTEX 面板有一半在 12 天后不再能被验证。两者都不改变本条目的分级：它们表明 Check Point 报告之后 ARTEX 入侵仍在继续，其中一起植入了截取支付信息的脚本并篡改了构建流水线，但它们与 Check Point 读取到控制台的那些操作者没有关联。
+
 **如何分级。** `incident`——真实入侵、真实赃物（签名证书、游戏凭据），从操作者自身恢复到的数据库取证还原，而非演示。`WEAPON`（AI agent 被武器化用于偏自主的入侵，属本档案攻击型 AI 簇）+ `EXFIL`（确认窃取证书与凭据集）。`real_harm: true`：300+ 个可用级 Apple 签名证书、19 万+ 游戏凭据（数千个仍有效）确实被取走。评 `high` 而非 critical：确认伤害真实，但集中在**灰产/低价值目标**（非官方签名店、游戏账号转售），头号逐利战役**彻底失败**，且 agent 明显夸大。可信度 `A`：Check Point 对操作者自身控制台与数据库的取证恢复，Infosecurity Magazine（Censys）与 iTnews（CrowdStrike/GTIG）佐证。`ai_involvement: confirmed`：恢复到的 agent 消息日志（某战役 40 万 791 条）直接佐证 LLM 驱动的活动。**与本档案已有的 ARTEX 记录不同**（韩国银行、Storm-0940/ConnectWise、CERT-In）——这是首次对 ARTEX *犯罪操作者生态*的大规模取证起底。
 
 ## 来源
@@ -58,6 +60,8 @@ flowchart LR
 | 1 | Check Point Research（《Hacking on Autopilot: Inside ARTEX Cybercrime Campaigns》） | <https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/> |
 | 2 | Infosecurity Magazine（ARTEX 活动远超已报战役——Censys） | <https://www.infosecurity-magazine.com/news/artex-activity-exceeds-reported/> |
 | 3 | iTnews（ARTEX 扩散到另一中国关联团伙——CrowdStrike / GTIG） | <https://www.itnews.com.au/news/artex-ai-hacking-framework-spreads-to-another-china-linked-group-630045> |
+| 4 | Huntress：《Fast (Loud) and Furious: ARTEX Intrusions Leave Behind a Noisy Trail》（2026-12-07，经 Wayback Machine 读取） | <https://www.huntress.com/blog/detecting-artex-intrusions> |
+| 5 | Recorded Future Insikt Group：《Tracking the Evolving Infrastructure Behind AI-Assisted Attacks》（2026-12-01） | <https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure> |
 
 ## 元数据
 
