@@ -54,6 +54,14 @@ sources:
     label: The Hacker News (2026-12-07)
   - url: https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/
     label: BleepingComputer
+  - url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52910
+    label: "CISA Known Exploited Vulnerabilities catalog: CVE-2026-52910 (added 2026-12-09)"
+  - url: https://nvd.nist.gov/vuln/detail/CVE-2026-52910
+    label: "NVD: CVE-2026-52910 (last modified 2026-12-10)"
+  - url: https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/
+    label: SecurityWeek (2026-12-10)
+  - url: https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+    label: Security Affairs (2026-12-10)
 disputed: false
 landmark: false
 scan_month: 2026-12
@@ -98,6 +106,8 @@ flowchart LR
 
 **What is not known.** The victims, the multinational insurer's home country, the agent framework and the model are not identified. CrowdStrike does not attribute the activity to a named adversary: language artifacts suggest a Turkish speaker, but working hours fit UTC+7 to UTC+10 (or UTC-8 to UTC-6). It describes the follow-on activity as consistent with an initial access broker, and BleepingComputer reports that CrowdStrike did not establish whether the stolen secrets were used.
 
+**Update (9 December 2026) — CISA separately lists the kernel flaw as exploited.** On 9 December CISA added CVE-2026-52910, the Linux kernel BPF reuseport race condition (use-after-free) that the actor tried and failed to use for a container escape in case 1, to its Known Exploited Vulnerabilities catalog, with a federal due date of 12 December, forensic triage required and ransomware use marked "Unknown". CISA gave no details of the exploitation it relied on. The NVD entry for the CVE, last modified on 10 December, lists CrowdStrike's Apereo report among its references, and SecurityWeek (10 December) notes that reference while reporting that CISA did not share details; Security Affairs (10 December) writes that there were no publicly confirmed exploitation cases or attributions in the available reporting. Nothing in the catalog entry ties the listing to this campaign, and this record does not treat it as confirmation that the escape attempt succeeded; CrowdStrike's finding that it failed stands. The flaw was publicly disclosed in June 2026 and fixed in the stable kernel trees.
+
 **How it is graded.** `incident`: three real intrusions investigated by CrowdStrike. `WEAPON`: a human operator deliberately ran the intrusions through an LLM agent. `CRED`: LDAP and AD credentials, passwords decrypted from CAS configuration, Kerberos tickets and a LAPS password were taken and used to move further. `EXFIL`: the TOTP seeds, signing keys and TLS private key left the victims' networks. `real_harm: true`: authentication secrets of three real organisations were stolen. `high`, not `critical`: three organisations, MFA and signing material for every federated application at one of them, but no disclosed downstream use. `confidence: A`: CrowdStrike's own forensic report with timelines and indicators, reported independently by four outlets and answered by Apereo. `ai_involvement: confirmed`: CrowdStrike's "almost certainly" judgement on the agentic framework; only the model identification is held at moderate confidence.
 
 ## Sources
@@ -110,6 +120,10 @@ flowchart LR
 | 4 | The Register (2026-12-07, with Apereo's statement) | <https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159> |
 | 5 | The Hacker News (2026-12-07) | <https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html> |
 | 6 | BleepingComputer | <https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/> |
+| 7 | CISA Known Exploited Vulnerabilities catalog: CVE-2026-52910 (added 2026-12-09) | <https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52910> |
+| 8 | NVD: CVE-2026-52910 (last modified 2026-12-10) | <https://nvd.nist.gov/vuln/detail/CVE-2026-52910> |
+| 9 | SecurityWeek (2026-12-10) | <https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/> |
+| 10 | Security Affairs (2026-12-10) | <https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html> |
 
 ## Metadata
 

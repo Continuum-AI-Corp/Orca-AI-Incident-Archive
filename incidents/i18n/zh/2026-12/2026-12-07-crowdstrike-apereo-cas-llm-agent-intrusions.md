@@ -47,6 +47,8 @@ flowchart LR
 
 **未知的部分。** 受害方、跨国保险公司的所在国、所用 agent 框架和模型都没有确认。CrowdStrike 没有把活动归于任何已命名的对手：语言痕迹指向讲土耳其语的人，但工作时段对应 UTC+7 至 UTC+10（或 UTC-8 至 UTC-6）。它称后续活动符合初始访问经纪人（IAB）的特征；BleepingComputer 报道，CrowdStrike 没有确定被盗的密钥是否已被使用。
 
+**更新（2026 年 12 月 9 日）——CISA 另行把该内核漏洞列为已被利用。** 12 月 9 日，CISA 把 CVE-2026-52910——Linux 内核 BPF reuseport 的竞态条件（释放后使用）漏洞，也就是案例 1 中攻击者尝试用来逃逸容器但未成功的那个漏洞——加入已知被利用漏洞（KEV）目录，联邦机构的修复期限为 12 月 12 日，要求做取证排查，勒索软件利用一栏标为“Unknown”。CISA 没有披露其所依据的利用细节。该 CVE 的 NVD 条目（最后修改于 12 月 10 日）在参考链接中列出了 CrowdStrike 的 Apereo 报告；SecurityWeek（12 月 10 日）提到了这条参考链接，同时指出 CISA 没有分享细节；Security Affairs（12 月 10 日）写道，现有报道中没有公开确认的利用案例或归属。目录条目中没有任何内容把这次收录与本次行动联系起来，本条记录也不把它当作逃逸尝试成功的证据；CrowdStrike 关于尝试失败的结论不变。该漏洞已于 2026 年 6 月公开披露，并已在稳定版内核分支中修复。
+
 **如何定级。** `incident`：CrowdStrike 调查的三起真实入侵。`WEAPON`：人类操作者有意通过 LLM agent 实施入侵。`CRED`：LDAP 与 AD 凭据、从 CAS 配置中解密出的密码、Kerberos 票据和 LAPS 密码被窃取并用于进一步移动。`EXFIL`：TOTP 种子、签名密钥和 TLS 私钥离开了受害方网络。`real_harm: true`：三家真实机构的认证密钥被盗。评 `high` 而非 `critical`：涉及三家机构，其中一家所有联合应用的 MFA 和签名材料被盗，但没有披露后续被使用的情况。`confidence: A`：CrowdStrike 自己的取证报告，附时间线和指标，有四家媒体独立报道，Apereo 也作了回应。`ai_involvement: confirmed`：依据 CrowdStrike 对 agentic 框架“几乎可以肯定”的判断；只有模型识别停留在中等置信度。
 
 ## 来源
@@ -59,6 +61,10 @@ flowchart LR
 | 4 | The Register（2026-12-07，附 Apereo 声明） | <https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159> |
 | 5 | The Hacker News（2026-12-07） | <https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html> |
 | 6 | BleepingComputer | <https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/> |
+| 7 | CISA 已知被利用漏洞目录：CVE-2026-52910（2026-12-09 加入） | <https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52910> |
+| 8 | NVD：CVE-2026-52910（最后修改于 2026-12-10） | <https://nvd.nist.gov/vuln/detail/CVE-2026-52910> |
+| 9 | SecurityWeek（2026-12-10） | <https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/> |
+| 10 | Security Affairs（2026-12-10） | <https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html> |
 
 ## 元数据
 

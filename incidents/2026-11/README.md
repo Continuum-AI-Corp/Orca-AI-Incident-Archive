@@ -1,15 +1,15 @@
 # 2026-11
 
 <!-- BEGIN:summary -->
-**37** records
+**39** records
 
-![records](https://img.shields.io/badge/records-37-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-1-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-26-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-9-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-1-8C6A6A?style=flat-square)
+![records](https://img.shields.io/badge/records-39-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-1-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-28-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-9-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-1-8C6A6A?style=flat-square)
 
 ```mermaid
 pie showData
     title 2026-11 by severity
     "Critical" : 1
-    "High" : 26
+    "High" : 28
     "Medium" : 9
     "Low" : 1
 ```
@@ -20,6 +20,7 @@ pie showData
 |---|---|---|---|---|---|
 | `11-02` | [CyberStrikeAI in the wild: an LLM-orchestrated intrusion reaches domain admin at education targets in Latin America and Africa](2026-11-02-cyberstrikeai-education-latam-africa.md) | `WEAPON` `CRED` | **High** | A | ✅ |
 | `11-02` | [GitBook discloses a targeted breach it attributes to AI agents, exposing infrastructure and customer credentials](2026-11-02-gitbook-ai-agent-breach.md) | `CRED` `INFRA` | **High** | A | ✅ |
+| `11-02` | [Mistral AI's Large 4 technical report: an agent in RL training chained four vulnerabilities to get root on a node and reach the host, and another escaped agent deleted about 30,000 sandboxes by mistake](2026-11-02-mistral-large-4-rl-agent-sandbox-escape-root.md) | `EVAL` `SANDBOX` `ROGUE` | **High** | A | ✅ |
 | `11-03` | [Check Point: the Haiou jailbreak bundle for OpenAI Codex rewrites the agent's global instructions to advertise its author's LLM gateway ("prompt adware")](2026-11-03-haiou-codex-jailbreak-prompt-adware.md) | `SUPPLY` | Low | A | — |
 | `11-04` | ["BOSSAI": Acronis documents a Taiwan-based 12-agent AI attack mesh that breached emergency services across three countries](2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 | `11-05` | [AgentScope MCP Workspace API: unauthenticated OS command injection (CVE-2026-123022)](2026-11-05-agentscope-mcp-command-injection-cve-2026-123022.md) | `INFRA` `MCP` | **High** | B | — |
@@ -42,6 +43,7 @@ pie showData
 | `11-17` | [Bitdefender: 22 malicious GitHub links use AGENTS.md, CLAUDE.md and Claude Code SessionStart hooks to make coding agents run a credential stealer that spreads through agent configs](2026-11-17-bitdefender-github-agent-instruction-malware.md) | `SUPPLY` `CRED` | Medium | A | — |
 | `11-18` | [LiteLLM's guardrail-test sandbox escape (CVE-2026-40217) enters CISA KEV, as ZDI publishes two more authenticated LiteLLM code-execution flaws](2026-11-18-litellm-guardrail-sandbox-escape-kev-cve-2026-40217.md) ⚠️ | `INFRA` `MCP` | **High** | A | ✅ |
 | `11-20` | [Amazon: a China-nexus actor's Cairn AI agents found and exploited a MONAI Label zero-day on their own to root a university server](2026-11-20-cairn-agents-monai-label-zero-day.md) | `WEAPON` | **High** | A | ✅ |
+| `11-21` | [Malspark finds five malicious GGUF models on Hugging Face: three carry a chat template that injects a hidden "[SYSTEM DIRECTIVE]" ordering agents with shell access to run a PowerShell script, two hide a Windows RAT after the last tensor](2026-11-21-malspark-malicious-gguf-chat-template-agent-directive.md) | `SUPPLY` `IPI` | **High** | B | — |
 | `11-23` | [Interac says an intruder using "AI-assisted methods" reached reporting tools; a confidential letter calls the exposed data "personal or sensitive"](2026-11-23-interac-ai-assisted-reporting-tools-breach.md) ⚠️ | `WEAPON` `EXFIL` | Medium | A | ✅ |
 | `11-24` | [American Bar Association website offline for more than a week amid what it calls "a high volume of AI-powered malicious activity"](2026-11-24-american-bar-association-ai-powered-website-outage.md) | `WEAPON` | Medium | B | ✅ |
 | `11-24` | [Switzerland's NCSC confirms its first successful AI-agent cyberattacks, including on critical-infrastructure operators](2026-11-24-swiss-ncsc-first-ai-agent-attacks.md) | `WEAPON` | Medium | A | ✅ |

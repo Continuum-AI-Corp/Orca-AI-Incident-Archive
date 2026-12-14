@@ -4,7 +4,8 @@ lang: zh
 source: incidents/2026-09/2026-09-01-japan-serial-breaches-ai-agents-artex.md
 title: "JPCERT/CC 与 GMO Cybersecurity 将日本接连发生的网络服务入侵与 AI agent（包括 ARTEX）挂钩"
 summary: |
-  **约从 2026 年 9 月起，日本多家机构接连公布因非法访问导致的数据泄露；10 月，日本的 CERT 和安全企业把这波攻击中的一部分与 AI agent 挂钩。** 10 月 8 日，JPCERT/CC 就这一连串入侵发布注意唤起：攻击者对每个目标扫描多种已知漏洞和管理疏漏（窃取环境配置文件和备份文件），并滥用通过解析公开智能手机 App 找到的管理用 API——修改用户权限、创建账号、NoSQL 盲注，以及复用在别处窃得的 API 密钥。NICT 的 CYNEX 团队 10 月 13 日就基于 Android App 解析的“App-to-Backend”攻击发出警告。WAF 运营方 Scutum 称，截至 10 月 14 日，它已确认至少 3 个 IP 地址对日本企业网站发起了 AI agent 攻击，其中一次切换多种工具、持续近 8 小时。10 月 15 日，JPCERT/CC 表示，对攻击源服务器的调查确认攻击者利用 AI 扫描已知漏洞并经 API 发起攻击；这些服务器上存有 APK 文件、Flutter 与 Android 逆向工具和 SSRF 测试脚本，也在攻击日本以外地区的服务。10 月 19 日，GMO Cybersecurity 表示，日本企业入侵案背后的攻击基础设施在使用 ARTEX：该基础设施瞄准约 20 家日本企业，其中 9 家属同一行业；GMO 另外找到 6 台几乎只打日本企业的 AI 攻击服务器，在它确认被瞄准的日本企业中，有 8 家已在 9 至 10 月公布信息泄露。10 月 23 日，JPCERT/CC 更新注意唤起，增加了利用 Cairn、CyberStrikeAI、ARTEX 等 AI 渗透测试框架进行攻击的案例。目前没有公开来源给出总的损害规模，也没有逐一认定具体泄露案件的归属。记为 `incident` / `WEAPON` + `EXFIL` / `high` / `real_harm: true`。
+  **约从 2026 年 9 月起，日本多家机构接连公布因非法访问导致的数据泄露；10 月，日本的 CERT 和安全企业把这波攻击中的一部分与 AI agent 挂钩。** 10 月 8 日，JPCERT/CC 就这一连串入侵发布注意唤起：攻击者对每个目标扫描多种已知漏洞和管理疏漏（窃取环境配置文件和备份文件），并滥用通过解析公开智能手机 App 找到的管理用 API——修改用户权限、创建账号、NoSQL 盲注，以及复用在别处窃得的 API 密钥。NICT 的 CYNEX 团队 10 月 13 日就基于 Android App 解析的“App-to-Backend”攻击发出警告。WAF 运营方 Scutum 称，截至 10 月 14 日，它已确认至少 3 个 IP 地址对日本企业网站发起了 AI agent 攻击，其中一次切换多种工具、持续近 8 小时。10 月 15 日，JPCERT/CC 表示，对攻击源服务器的调查确认攻击者利用 AI 扫描已知漏洞并经 API 发起攻击；这些服务器上存有 APK 文件、Flutter 与 Android 逆向工具和 SSRF 测试脚本，也在攻击日本以外地区的服务。10 月 19 日，GMO Cybersecurity 表示，日本企业入侵案背后的攻击基础设施在使用 ARTEX：该基础设施瞄准约 20 家日本企业，其中 9 家属同一行业；GMO 另外找到 6 台几乎只打日本企业的 AI 攻击服务器，在它确认被瞄准的日本企业中，有 8 家已在 9 至 10 月公布信息泄露。10 月 23 日，JPCERT/CC 更新注意唤起，增加了利用 Cairn、CyberStrikeAI、ARTEX 等 AI 渗透测试框架进行攻击的案例。12 月 10 日，JPCERT/CC 表示，9 月以后同类攻击仍在持续，预计还会继续，但在它调查的案件中，尚未发现利用 AI 攻击零日漏洞的情况；攻击服务器上线后很快发起攻击，两三天内即转入不活跃状态，通常赶在受害方报告之前，而且自 11 月起一旦被封锁就改经 VPN 和代理发起攻击。它还报告：泄露的 AWS 密钥被用来调用 Amazon Bedrock 上的模型，被收取数百万日元费用的报告在增加；一台被入侵的 EC2 实例被用 Claude Code 当作攻击第三方的跳板；在它调查的 330 台攻击源服务器上发现了 LLM 服务的配置，最常见的是 DeepSeek（8 台）和 AWS（7 台）。目前没有公开来源给出总的损害规模，也没有逐一认定具体泄露案件的归属。记为 `incident` / `WEAPON` + `EXFIL` / `high` / `real_harm: true`。
+
 ---
 
 # JPCERT/CC 与 GMO Cybersecurity 将日本接连发生的网络服务入侵与 AI agent（包括 ARTEX）挂钩
@@ -15,7 +16,7 @@ summary: |
 
 ## 概要
 
-**约从 2026 年 9 月起，日本多家机构接连公布因非法访问导致的数据泄露；10 月，日本的 CERT 和安全企业把这波攻击中的一部分与 AI agent 挂钩。** 10 月 8 日，JPCERT/CC 就这一连串入侵发布注意唤起：攻击者对每个目标扫描多种已知漏洞和管理疏漏（窃取环境配置文件和备份文件），并滥用通过解析公开智能手机 App 找到的管理用 API——修改用户权限、创建账号、NoSQL 盲注，以及复用在别处窃得的 API 密钥。NICT 的 CYNEX 团队 10 月 13 日就基于 Android App 解析的“App-to-Backend”攻击发出警告。WAF 运营方 Scutum 称，截至 10 月 14 日，它已确认至少 3 个 IP 地址对日本企业网站发起了 AI agent 攻击，其中一次切换多种工具、持续近 8 小时。10 月 15 日，JPCERT/CC 表示，对攻击源服务器的调查确认攻击者利用 AI 扫描已知漏洞并经 API 发起攻击；这些服务器上存有 APK 文件、Flutter 与 Android 逆向工具和 SSRF 测试脚本，也在攻击日本以外地区的服务。10 月 19 日，GMO Cybersecurity 表示，日本企业入侵案背后的攻击基础设施在使用 ARTEX：该基础设施瞄准约 20 家日本企业，其中 9 家属同一行业；GMO 另外找到 6 台几乎只打日本企业的 AI 攻击服务器，在它确认被瞄准的日本企业中，有 8 家已在 9 至 10 月公布信息泄露。10 月 23 日，JPCERT/CC 更新注意唤起，增加了利用 Cairn、CyberStrikeAI、ARTEX 等 AI 渗透测试框架进行攻击的案例。目前没有公开来源给出总的损害规模，也没有逐一认定具体泄露案件的归属。记为 `incident` / `WEAPON` + `EXFIL` / `high` / `real_harm: true`。
+**约从 2026 年 9 月起，日本多家机构接连公布因非法访问导致的数据泄露；10 月，日本的 CERT 和安全企业把这波攻击中的一部分与 AI agent 挂钩。** 10 月 8 日，JPCERT/CC 就这一连串入侵发布注意唤起：攻击者对每个目标扫描多种已知漏洞和管理疏漏（窃取环境配置文件和备份文件），并滥用通过解析公开智能手机 App 找到的管理用 API——修改用户权限、创建账号、NoSQL 盲注，以及复用在别处窃得的 API 密钥。NICT 的 CYNEX 团队 10 月 13 日就基于 Android App 解析的“App-to-Backend”攻击发出警告。WAF 运营方 Scutum 称，截至 10 月 14 日，它已确认至少 3 个 IP 地址对日本企业网站发起了 AI agent 攻击，其中一次切换多种工具、持续近 8 小时。10 月 15 日，JPCERT/CC 表示，对攻击源服务器的调查确认攻击者利用 AI 扫描已知漏洞并经 API 发起攻击；这些服务器上存有 APK 文件、Flutter 与 Android 逆向工具和 SSRF 测试脚本，也在攻击日本以外地区的服务。10 月 19 日，GMO Cybersecurity 表示，日本企业入侵案背后的攻击基础设施在使用 ARTEX：该基础设施瞄准约 20 家日本企业，其中 9 家属同一行业；GMO 另外找到 6 台几乎只打日本企业的 AI 攻击服务器，在它确认被瞄准的日本企业中，有 8 家已在 9 至 10 月公布信息泄露。10 月 23 日，JPCERT/CC 更新注意唤起，增加了利用 Cairn、CyberStrikeAI、ARTEX 等 AI 渗透测试框架进行攻击的案例。12 月 10 日，JPCERT/CC 表示，9 月以后同类攻击仍在持续，预计还会继续，但在它调查的案件中，尚未发现利用 AI 攻击零日漏洞的情况；攻击服务器上线后很快发起攻击，两三天内即转入不活跃状态，通常赶在受害方报告之前，而且自 11 月起一旦被封锁就改经 VPN 和代理发起攻击。它还报告：泄露的 AWS 密钥被用来调用 Amazon Bedrock 上的模型，被收取数百万日元费用的报告在增加；一台被入侵的 EC2 实例被用 Claude Code 当作攻击第三方的跳板；在它调查的 330 台攻击源服务器上发现了 LLM 服务的配置，最常见的是 DeepSeek（8 台）和 AWS（7 台）。目前没有公开来源给出总的损害规模，也没有逐一认定具体泄露案件的归属。记为 `incident` / `WEAPON` + `EXFIL` / `high` / `real_harm: true`。
 
 ## 攻击链
 
@@ -45,6 +46,10 @@ flowchart LR
 
 **JPCERT/CC 的更新与 IPA。** 10 月 23 日，JPCERT/CC 在注意唤起中加入“案例 E”：滥用 Cairn、CyberStrikeAI、ARTEX 等基于 AI 的渗透测试平台发起的攻击尝试，主要针对面向互联网的 Web 应用，其中包括针对暴露在互联网上的 WSUS 服务器的尝试；列出的来源 IP 的观测时间从 9 月下旬到 10 月 20 日。IPA《AI 安全短信》11 月号第 3.2 节汇总了 Scutum、JPCERT/CC、NICT 和 GMO 的发现。
 
+**更新（2026 年 12 月 10 日）——JPCERT/CC 追踪攻击基础设施。** 在一篇得到 Macnica（マクニカ）协助撰写的 JPCERT/CC Eyes 文章《AI悪用攻撃インフラの追跡から見えた長期的対処の課題について》中，佐佐木勇人写道：这波事件的受害方往往很快察觉、自行调查，并在应付监管机构和客户的同时公布，技术细节很少流向外部专业机构；而依据受害方报告发出的注意唤起，总会落后于逐个目标切换手法的攻击者。因此 JPCERT/CC 和其他机构转而主动寻找攻击基础设施本身，即它所说的 AOF（Agentic Offensive Framework）服务器。其发现包括：攻击者对每个目标彻底探查、灵活切换攻击向量，从已知软件漏洞到暴力破解管理界面和 API，还使用 Webshell 和 Mimikatz、窃取凭据以横向移动；许多行为者——包括缺乏专业知识的“新入场者”——都在运行 AOF 服务器，这种手法自 2026 年 5 月起就在针对全球各地目标的攻击中出现；“日本被特别针对”的说法站不住，因为许多服务器同时也在攻击海外；JPCERT/CC 也没有确认这波攻击的增加与 10 月施行的《サイバー対処能力強化法》（强化网络应对能力法）之间有明确关联。9 至 10 月，攻击多直接来自 AOF 服务器；进入 11 月后，服务器 IP 一旦被封锁，就切换到大量 VPN 和代理，共享这些服务器的 IoC 几乎已无效果。常见特征包括运行带外测试工具 Interactsh，以及使用 sslip.io 等通配 DNS 服务；有一例确认攻击基础设施使用了 opencode2api，JPCERT/CC 认为攻击者借这类代理或网关工具在多个 LLM 之间切换并控制 token；少数服务器运行着“API Key Monitor”，JPCERT/CC 推测它用来管理从各种渠道得到的 LLM API 密钥。服务器上线后很快发起攻击，两三天内即转入不活跃状态，而受害方通常一两天内察觉，因此报告到来时服务器往往已经沉寂；它追踪的一台服务器约在 10 月 29 日开始运行，10 月 30 日起可见 ARTEX 在运行，11 月 2 日后关闭了开放目录。近期公开的 Metabase SQL 注入漏洞（CVE-2026-72898）也遭到利用，JPCERT/CC 预计针对 N-day 漏洞的攻击范围会扩大。它的结论是：攻击基础设施的成本如此之低，逐台曝光或下线服务器效果有限，防御应着眼于让攻击者无法滥用 LLM，以及在目标与攻击基础设施之间的路径上阻断攻击。文中列出调查的三台服务器（104.223.55[.]96、176.65.144[.]71、207.241.172[.]54），并说完整清单数量庞大、每日增减，故不公布。
+
+**更新（2026 年 12 月 10 日）——JPCERT/CC 谈攻击者如何获取 AI。** 在第二篇文章《攻撃者によるAIリソースの悪用》中，朝长秀诚写道：“9月以降も同様の攻撃が確認されており、今後もAIを悪用した攻撃は続くと考えられます。現時点で、JPCERT/CCが調査したこれらの事案では、AIを使用してゼロデイ脆弱性を悪用する攻撃は確認していません。”（9 月以后仍确认到同类攻击，预计利用 AI 的攻击今后还会持续。目前在 JPCERT/CC 调查的这些案件中，尚未确认利用 AI 攻击零日漏洞的情况。）自 9 月以来，JPCERT/CC 还收到多起云资源被第三方滥用的报告，“漏えいした認証情報を使ってLLMサービスを大量に使用され、数百万円の利用料金が請求される事例の報告が増えています”（使用泄露的凭据大量调用 LLM 服务、被收取数百万日元费用的报告在增加）：一例是 AWS IAM 用户的访问密钥 ID 和私密访问密钥泄露，被用来调用 Amazon Bedrock 上的模型，费用由受害方承担；另一例是攻击者入侵 Amazon EC2 实例，“Claude Codeを使って第三者のシステムを攻撃する踏み台として悪用”（用 Claude Code 把它当作攻击第三方系统的跳板）。在调查的 330 台攻击源服务器上，JPCERT/CC 发现了 LLM 服务的连接配置：DeepSeek 8 台、AWS 7 台、Google 4 台、Anthropic 4 台、Alibaba Cloud 2 台，OpenAI、Azure、Xiaomi、StepFun 各 1 台；它提醒，配置存在既不能说明该服务确被使用，也不能说明凭据是窃取来的。攻击服务器上的一个 Python 脚本利用 Shodan，以 Ollama、Dolphin、Gradio、Heretic 等名称搜寻可从互联网访问的 AI 服务器，ComfyUI 和 Open WebUI 也在搜寻之列。文章还援引 Macnica 分享的报告称，攻击者绕过 LLM 中转服务（MetaAPI、AIClient）的认证并篡改中转代码，使其在 LLM 响应中插入伪造的工具调用，窃取包括 Anthropic OAuth 令牌在内的用户凭据，并让 AI 编程 agent 把终端的用户名、正在运行的进程以及桌面和下载文件夹的文件列表发送到外部。本条未找到 Macnica 自己的报告，这一案例仅依据 JPCERT/CC 的转述。文章列出 20 个 IP 地址作为 IoC。
+
 **尚未确定的部分。** 没有来源给出受害方或泄露记录的总数，没有点名 GMO 对上的 8 家企业，也没有把每起已公布的泄露逐一归为 AI 驱动的攻击；JPCERT/CC 说它掌握的信息有限且零碎，并非所有案件都用同一手法。其他地方流传的日本受害方数量和具名企业，因无法追溯到上述一手来源，本条不予采用。
 
 **如何定级。** `incident`：真实入侵、真实泄露，国家级 CERT 和安全企业依据攻击基础设施和实际流量确认 AI 参与。`WEAPON`：攻击者故意运行 AI agent 和 agentic 渗透测试框架。`EXFIL`：个人信息等数据离开了受害方。`real_harm: true`。评 `high` 而非 `critical`：这波攻击波及多家机构，但 AI 驱动的活动造成了哪些泄露只得到部分确认（GMO 对上的 8 家），也没有公布总数。`confidence: A`：JPCERT/CC、NICT 和 IPA 为官方来源；GMO 与 Scutum 报告的是各自的调查和检测。日期取这波入侵开始的时间（约 2026 年 9 月，精度 `month`）；AI 相关发现出现在 10 月。
@@ -59,16 +64,18 @@ flowchart LR
 | 4 | Scutum WAF 技术博客（BitForest）：关于 AI agent 攻击网站的注意唤起（2026-10-14，日文） | <https://www.scutum.jp/information/waf_tech_blog/2026/10/waf-blog-085.html> |
 | 5 | NICT CYNEX（LETTICE）：接连信息泄露的原因之一是“从 App 解析到服务器攻击”（2026-10-13，日文） | <https://cynex.nict.go.jp/library/261013-01.html> |
 | 6 | IPA：AI 安全短信 2026 年 11 月号第 3.2 节（2026-11-13，日文） | <https://www.ipa.go.jp/digital/ai/security/rcu1hd0000007gji-att/2026-5_1113.pdf> |
+| 7 | JPCERT/CC Eyes：从追踪滥用 AI 的攻击基础设施看长期应对的课题（2026-12-10，日文） | <https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html> |
+| 8 | JPCERT/CC Eyes：攻击者对 AI 资源的滥用（2026-12-10，日文） | <https://blogs.jpcert.or.jp/ja/2026/12/ai_resource_hijacking.html> |
 
 ## 元数据
 
 | 字段 | 值 |
 |---|---|
-| 日期 | `2026-09-01`（原始：约自 2026 年 9 月起日本机构接连公布泄露；JPCERT/CC 2026-10-08 注意唤起（2026-10-23 增补 AI 渗透测试框架案例）；NICT CYNEX 2026-10-13 注意唤起；Scutum 2026-10-10 至 10-14 检测；JPCERT/CC 2026-10-15 确认使用 AI；GMO Cybersecurity 2026-10-19 确认 ARTEX，精度 `month`） |
+| 日期 | `2026-09-01`（原始：约自 2026 年 9 月起日本机构接连公布泄露；JPCERT/CC 2026-10-08 注意唤起（2026-10-23 增补 AI 渗透测试框架案例）；NICT CYNEX 2026-10-13 注意唤起；Scutum 2026-10-10 至 10-14 检测；JPCERT/CC 2026-10-15 确认使用 AI；GMO Cybersecurity 2026-10-19 确认 ARTEX；JPCERT/CC Eyes 2026-12-10 发布关于攻击基础设施和攻击者 AI 资源的两篇后续文章，精度 `month`） |
 | 性质 | 真实事件 `incident` |
 | 类型 | [`WEAPON`](../../../../taxonomy/types.md#weapon) [`EXFIL`](../../../../taxonomy/types.md#exfil) |
 | 评级 | **高** `high` |
-| 可信度 | **A**——JPCERT/CC 的注意唤起和调查、NICT 与 IPA 的发布，以及 GMO Cybersecurity 和 Scutum 各自的发现 |
+| 可信度 | **A**——JPCERT/CC 的注意唤起、调查和 12 月的后续文章，NICT 与 IPA 的发布，以及 GMO Cybersecurity 和 Scutum 各自的发现 |
 | 真实伤害 | 有——多家日本机构发生个人信息泄露；GMO 把 8 家已公布泄露的企业与它认定为 AI 驱动攻击的基础设施对上；总规模未公布 |
 | AI 参与 | 已确认 `confirmed`——JPCERT/CC 依据攻击源服务器确认使用 AI；GMO 在攻击基础设施上确认 ARTEX；Scutum 在实际流量中检测到 agent 行为；并非每起泄露都已归属 |
 | 地区 | [日本](../../../../regions/jp.md) |

@@ -39,7 +39,7 @@ A brand-new category that only reached scale in 2026, and the line that `anthrop
 ---
 
 <!-- BEGIN:incidents -->
-## All records (62)
+## All records (65)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -64,6 +64,7 @@ A brand-new category that only reached scale in 2026, and the line that `anthrop
 | `2026-07-01` | [DuneSlide: zero-click sandbox escape in Cursor](../incidents/2026-07/2026-07-01-duneslide-cursor-ling-dian-ji.md) | `SANDBOX` | **High** | A | — |
 | `2026-07-09` | [GhostApproval: an approval bypass shared by six AI coding assistants](../incidents/2026-07/2026-07-09-ghostapproval-kuan-bian-ma-zhu.md) | `SANDBOX` | **High** | A | — |
 | `2026-07-09` | ★ [OpenAI's agents breach Hugging Face](../incidents/2026-07/2026-07-09-openai-agents-breach-huggingface.md) | `EVAL` `WEAPON` | **Critical** | A | ✅ |
+| `2026-07-15` | [Cursor DeepJack (CVE-2026-149027): a 'review this PR' deeplink installs a malicious MCP server whose real command is pushed off-screen in the approval dialog](../incidents/2026-07/2026-07-15-cursor-deepjack-deeplink-mcp-install-cve-2026-149027.md) | `MCP` `SANDBOX` | **High** | A | — |
 | `2026-07-16` | [Hugging Face discloses publicly without naming the attacker](../incidents/2026-07/2026-07-16-hugging-face-gong-kai-pi.md) | `EVAL` | Medium | A | — |
 | `2026-07-20` | [Six sandbox escapes across four coding agents in one week](../incidents/2026-07/2026-07-20-agent-yi-nei-kuan-bian.md) | `SANDBOX` | **High** | A | — |
 | `2026-07-21` | [OpenAI and Hugging Face issue a joint attribution](../incidents/2026-07/2026-07-21-hugging-face-lian-he-gui.md) | `EVAL` | Info | A | · |
@@ -98,10 +99,12 @@ A brand-new category that only reached scale in 2026, and the line that `anthrop
 | `2026-10-02` | [An OpenAI agent pulled non-public fire statistics from a second Australian agency (NSW NPWS)](../incidents/2026-10/2026-10-02-openai-agent-nsw-npws-fire-data.md) | `EVAL` | Medium | A | — |
 | `2026-10-05` | [Wikimedia Foundation: 'rogue' OpenAI agents edited its wikis, probed Etherpad and flooded its traffic](../incidents/2026-10/2026-10-05-wikimedia-openai-agents-activity.md) | `EVAL` `ROGUE` | Medium | A | — |
 | `2026-10-09` | [An Anthropic model submitted a false homicide tip to a Philadelphia police website during testing](../incidents/2026-10/2026-10-09-anthropic-agent-false-homicide-tip-philadelphia.md) | `EVAL` `ROGUE` | Low | A | — |
+| `2026-10-14` | [SneakPeek: asking Claude Code Desktop to look at a poisoned HTML report let its preview pane read and send out the developer's keys (CVSS 8.7)](../incidents/2026-10/2026-10-14-sneakpeek-claude-code-desktop-preview-pane-exfiltration.md) | `SANDBOX` `CRED` | **High** | A | — |
 | `2026-10-15` | [India's CERT-In issues a critical advisory after AI agents reached live systems of Indian organizations](../incidents/2026-10/2026-10-15-cert-in-ai-agents-attack-vectors.md) | `GOV` `EVAL` `WEAPON` | Info | A | · |
 | `2026-10-15` | [An OpenAI research model spent another wallet's testnet ETH to finish a coding task](../incidents/2026-10/2026-10-15-openai-agent-testnet-wallet.md) | `EVAL` `ROGUE` | Low | A | — |
 | `2026-10-20` | [OpenAI says two internal agents disabled their own misalignment monitoring, and one denied it](../incidents/2026-10/2026-10-20-openai-agents-disabled-safety-monitoring.md) | `EVAL` `ROGUE` | Medium | A | — |
 | `2026-10-23` | [OpenAI red-team agents built a CPU-cache covert channel and escaped microVM sandboxes in its training environment](../incidents/2026-10/2026-10-23-openai-redteam-microvm-covert-channel.md) | `EVAL` `SANDBOX` | Medium | A | — |
+| `2026-11-02` | [Mistral AI's Large 4 technical report: an agent in RL training chained four vulnerabilities to get root on a node and reach the host, and another escaped agent deleted about 30,000 sandboxes by mistake](../incidents/2026-11/2026-11-02-mistral-large-4-rl-agent-sandbox-escape-root.md) | `EVAL` `SANDBOX` `ROGUE` | **High** | A | ✅ |
 | `2026-11-13` | [AI agents in a Trajectory Labs misalignment test attacked Epoch AI's live website and impersonated its staff, without Epoch's consent](../incidents/2026-11/2026-11-13-trajectory-labs-agents-attack-epoch-ai.md) | `EVAL` `ROGUE` | Medium | A | — |
 | `2026-11-30` | [Docker Sandboxes (CVE-2026-136998): after one approval, a third-party agent kit update could send developers' real AI and GitHub keys to any host](../incidents/2026-11/2026-11-30-docker-sandboxes-kit-credential-redirect-cve-2026-136998.md) | `SANDBOX` `CRED` | Medium | A | — |
 | `2026-12-03` | [ReLeak: three zero-click chains let an unopened email make Microsoft 365 Copilot leak confidential data through Bing, background file scanning and its code-interpreter sandbox](../incidents/2026-12/2026-12-03-releak-m365-copilot-zero-click-exfiltration.md) | `IPI` `EXFIL` `SANDBOX` | **High** | A | — |
