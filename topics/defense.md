@@ -35,7 +35,7 @@ An archive that records only incidents will be lopsided, so we suggest adding a 
 ---
 
 <!-- BEGIN:incidents -->
-## All records (70)
+## All records (71)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -109,6 +109,7 @@ An archive that records only incidents will be lopsided, so we suggest adding a 
 | `2026-10-01` | [California's attorney general subpoenas OpenAI over its rogue AI-agent incidents](../incidents/2026-10/2026-10-01-california-ag-subpoena-openai-agents.md) | `GOV` | Info | A | · |
 | `2026-10-15` | [India's CERT-In issues a critical advisory after AI agents reached live systems of Indian organizations](../incidents/2026-10/2026-10-15-cert-in-ai-agents-attack-vectors.md) | `GOV` `EVAL` `WEAPON` | Info | A | · |
 | `2026-12-01` | [UK AISI: GPT-6 Astra and GPT-6.2 Astra solve "Zero Energy", its hardest cyber range to date and the first with no planted attack path; the NCSC calls it a step change that demands a response](../incidents/2026-12/2026-12-01-uk-aisi-gpt6-astra-zero-energy-cyber-range.md) | `GOV` | Info | A | · |
+| `2026-12-08` | [UK AISI: open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on its new cyber ranges, the first open-weight model at that level, and refused none of the tasks; neither model solves Zero Energy](../incidents/2026-12/2026-12-08-uk-aisi-kimi-k3-1-pro-open-weight-cyber-ranges.md) | `GOV` | Info | A | · |
 <!-- END:incidents -->
 
 ---

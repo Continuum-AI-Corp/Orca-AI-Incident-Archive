@@ -4,7 +4,8 @@ lang: zh
 source: incidents/2026-12/2026-12-04-pipedream-connect-breach-perplexity-agent-connectors.md
 title: "连接器平台 Pipedream 遭入侵，终端用户的静态 API 密钥被盗并被使用；Perplexity 在部分客户的 Slack 密钥遭访问后关闭其 Computer agent 中由 Pipedream 驱动的连接器"
 summary: |
-  **2026 年 12 月 4 日，集成平台 Pipedream 因一起网络安全事件下线了全部服务，其 Connect 产品为其他公司的应用和 AI agent 提供第三方连接器；Perplexity 随即关闭了其 Perplexity Computer agent 中由 Pipedream 驱动的连接器。** Pipedream 称，攻击者 12 月 2 日利用一个漏洞进入其开发环境并取得部分代码的副本，12 月 3 日又利用其“工作区邀请”系统中的另一个漏洞加入了少量 Pipedream 工作区，外泄部分静态 API 密钥，并代表部分终端用户调用第三方系统。它说，属于其部分客户的终端用户的 API 密钥已被攻破。Perplexity 称，它在前一天夜里发现了来自存放在 Pipedream 平台上的静态 API 密钥的恶意活动并通知了 Pipedream；随后又说攻击者访问了少数 Perplexity 客户的 Slack API 密钥，并已联系所有凭据受影响的客户。Pipedream 称事件“似乎与利用最新多 agent 框架的更大范围攻击模式一致”，但没有公布 AI 如何被使用的证据，因此 AI 参与记为 `unverified`。截至最后一次读取，Pipedream 预计 Connect 将于太平洋时间 12 月 11 日下午 5 点前恢复，Perplexity 的 Pipedream 连接器仍处于关闭状态。
+  **2026 年 12 月 4 日，集成平台 Pipedream 因一起网络安全事件下线了全部服务，其 Connect 产品为其他公司的应用和 AI agent 提供第三方连接器；Perplexity 随即关闭了其 Perplexity Computer agent 中由 Pipedream 驱动的连接器。** Pipedream 称，攻击者 12 月 2 日利用一个漏洞进入其开发环境并取得部分代码的副本，12 月 3 日又利用其“工作区邀请”系统中的另一个漏洞加入了少量 Pipedream 工作区，外泄部分静态 API 密钥，并代表部分终端用户调用第三方系统。它说，属于其部分客户的终端用户的 API 密钥已被攻破。Perplexity 称，它在前一天夜里发现了来自存放在 Pipedream 平台上的静态 API 密钥的恶意活动并通知了 Pipedream；随后又说攻击者访问了少数 Perplexity 客户的 Slack API 密钥，并已联系所有凭据受影响的客户。Pipedream 称事件“似乎与利用最新多 agent 框架的更大范围攻击模式一致”，但没有公布 AI 如何被使用的证据，因此 AI 参与记为 `unverified`。12 月 10 日，Pipedream 作为预防措施吊销了全部 Connect API 客户端密钥和 Pipedream 用户 API 密钥，称没有发现它们遭泄露的证据，并于 22:27 UTC 重新开放 Connect，少数集成仍不可用。12 月 14 日读取时，其 Workflows 产品仍处于停服状态，Perplexity 的状态页仍显示其 Pipedream 连接器处于关闭状态；同类集成平台 Nango 指出，Workflows 此前已进入维护模式，定于 2027 年 3 月 31 日停止服务。
+
 ---
 
 # 连接器平台 Pipedream 遭入侵，终端用户的静态 API 密钥被盗并被使用；Perplexity 在部分客户的 Slack 密钥遭访问后关闭其 Computer agent 中由 Pipedream 驱动的连接器
@@ -18,7 +19,7 @@ summary: |
 
 ## 概要
 
-**2026 年 12 月 4 日，集成平台 Pipedream 因一起网络安全事件下线了全部服务，其 Connect 产品为其他公司的应用和 AI agent 提供第三方连接器；Perplexity 随即关闭了其 Perplexity Computer agent 中由 Pipedream 驱动的连接器。** Pipedream 称，攻击者 12 月 2 日利用一个漏洞进入其开发环境并取得部分代码的副本，12 月 3 日又利用其“工作区邀请”系统中的另一个漏洞加入了少量 Pipedream 工作区，外泄部分静态 API 密钥，并代表部分终端用户调用第三方系统。它说，属于其部分客户的终端用户的 API 密钥已被攻破。Perplexity 称，它在前一天夜里发现了来自存放在 Pipedream 平台上的静态 API 密钥的恶意活动并通知了 Pipedream；随后又说攻击者访问了少数 Perplexity 客户的 Slack API 密钥，并已联系所有凭据受影响的客户。Pipedream 称事件“似乎与利用最新多 agent 框架的更大范围攻击模式一致”，但没有公布 AI 如何被使用的证据，因此 AI 参与记为 `unverified`。截至最后一次读取，Pipedream 预计 Connect 将于太平洋时间 12 月 11 日下午 5 点前恢复，Perplexity 的 Pipedream 连接器仍处于关闭状态。
+**2026 年 12 月 4 日，集成平台 Pipedream 因一起网络安全事件下线了全部服务，其 Connect 产品为其他公司的应用和 AI agent 提供第三方连接器；Perplexity 随即关闭了其 Perplexity Computer agent 中由 Pipedream 驱动的连接器。** Pipedream 称，攻击者 12 月 2 日利用一个漏洞进入其开发环境并取得部分代码的副本，12 月 3 日又利用其“工作区邀请”系统中的另一个漏洞加入了少量 Pipedream 工作区，外泄部分静态 API 密钥，并代表部分终端用户调用第三方系统。它说，属于其部分客户的终端用户的 API 密钥已被攻破。Perplexity 称，它在前一天夜里发现了来自存放在 Pipedream 平台上的静态 API 密钥的恶意活动并通知了 Pipedream；随后又说攻击者访问了少数 Perplexity 客户的 Slack API 密钥，并已联系所有凭据受影响的客户。Pipedream 称事件“似乎与利用最新多 agent 框架的更大范围攻击模式一致”，但没有公布 AI 如何被使用的证据，因此 AI 参与记为 `unverified`。12 月 10 日，Pipedream 作为预防措施吊销了全部 Connect API 客户端密钥和 Pipedream 用户 API 密钥，称没有发现它们遭泄露的证据，并于 22:27 UTC 重新开放 Connect，少数集成仍不可用。12 月 14 日读取时，其 Workflows 产品仍处于停服状态，Perplexity 的状态页仍显示其 Pipedream 连接器处于关闭状态；同类集成平台 Nango 指出，Workflows 此前已进入维护模式，定于 2027 年 3 月 31 日停止服务。
 
 ## 攻击链
 
@@ -48,9 +49,13 @@ Pipedream 称已请客户通知其受影响的终端用户，并正在请相关�
 
 **Perplexity 的说法。** 12 月 4 日 18:40 UTC，Perplexity 称，由于“Perplexity Computer 部分连接器所使用的第三方提供商”Pipedream 发生网络安全事件，它已出于预防关闭了由 Pipedream 驱动的连接器。“Last night we detected malicious activity from static API keys stored on Pipedream's platform and promptly notified Pipedream.”（我们昨晚发现了来自存放在 Pipedream 平台上的静态 API 密钥的恶意活动，并及时通知了 Pipedream。）它说存放在 Perplexity 上的用户数据和凭据未被攻破，目前没有迹象显示用户的 OAuth 令牌受到影响，通过这些连接器接入静态 API 密钥的用户应立即轮换。23:59 UTC 它补充：“As a result of the Pipedream hack, attackers were able to access a small number of Perplexity customers' Slack API keys.”（由于 Pipedream 被黑，攻击者得以访问少数 Perplexity 客户的 Slack API 密钥。）Slack 连接器和 Slack 中的 Computer 自 17:10 UTC 起不可用；Perplexity 称 Slack 在 12 月 4 日晚（美国东部时间）重新启用了其应用，并于 12 月 6 日 18:01 UTC 将 Slack 事件标记为已解决。12 月 5 日 02:03 UTC 它称已“contacted all customers with affected credentials”（联系了所有凭据受影响的客户）。
 
-**恢复情况（读取于 2026 年 12 月 9 日 04:00 UTC）。** Pipedream 的事件仍未关闭（状态为“identified”）。12 月 6 日它预计 Connect 将于太平洋时间 12 月 8 日下午 5 点前恢复，并恢复了部分后端服务，包括当天 02:41 UTC 起的 OAuth Heartbeat 服务。12 月 8 日 15:58 UTC 起它重新接收来自集成应用的触发事件，但尚未向外发出；20:46 UTC 它把 Connect 的预计恢复时间推迟到太平洋时间 12 月 11 日（周五）下午 5 点，Workflows 另行通知，称正在“using the latest cybersecurity models to validate each improvement”（用最新的网络安全模型验证每一项改进），并为“protect against the evolving agentic threat landscape”（应对不断演变的 agentic 威胁形势）而改造系统。Perplexity 连接器事件的最后一次更新在 12 月 5 日 02:03 UTC：“Pipedream connectors remain disabled.”（Pipedream 连接器仍处于关闭状态。）
+**12 月 9 日前的恢复情况。** 12 月 6 日 Pipedream 预计 Connect 将于太平洋时间 12 月 8 日下午 5 点前恢复，并恢复了部分后端服务，包括当天 02:41 UTC 起的 OAuth Heartbeat 服务。12 月 8 日 15:58 UTC 起它重新接收来自集成应用的触发事件，但尚未向外发出；20:46 UTC 它把 Connect 的预计恢复时间推迟到太平洋时间 12 月 11 日（周五）下午 5 点，Workflows 另行通知，称正在“using the latest cybersecurity models to validate each improvement”（用最新的网络安全模型验证每一项改进），并为“protect against the evolving agentic threat landscape”（应对不断演变的 agentic 威胁形势）而改造系统。Perplexity 连接器事件的最后一次更新在 12 月 5 日 02:03 UTC：“Pipedream connectors remain disabled.”（Pipedream 连接器仍处于关闭状态。）
 
-**AI 因素。** Pipedream 两次提到 AI，都是关于相似性的判断：12 月 4 日的“appears consistent with a broader pattern of attacks using the latest multi-agent frameworks to obtain initial access and quickly move laterally”（似乎与利用最新多 agent 框架取得初始访问并快速横向移动的更大范围攻击模式一致），以及 12 月 5 日的“the speed, scale, and tactics of this issue are aligned with a broader pattern of attacks using the latest agentic frameworks”（此事的速度、规模和战术与利用最新 agentic 框架的更大范围攻击模式相符）。它没有公布任何框架名称、指标或日志证据。
+**更新（2026 年 12 月 10 日）——吊销凭据，Connect 恢复。** 12 月 10 日 16:51 UTC，Pipedream 发布“as a proactive security measure, we've revoked all Connect API Client Secrets and Pipedream user API Keys”（作为主动安全措施，我们已吊销全部 Connect API 客户端密钥和 Pipedream 用户 API 密钥），并称：“We have found no evidence that any credentials for Pipedream API Clients or Pipedream User API Keys were compromised in this attack. We revoked them as a preventive measure, so that every credential in use going forward is newly issued.”（我们没有发现任何证据表明 Pipedream API 客户端或用户 API 密钥的凭据在这次攻击中遭泄露。吊销是预防措施，以确保今后使用的每一个凭据都是新签发的。）使用已吊销凭据的请求现在返回 401 或 403。18:48 UTC 它称，用客户端密钥认证 Connect API 的客户必须轮换密钥（使用私钥 JWT 的无需操作），启动初期少数集成不可用，并新增了作用域，让客户可以把 API 客户端限制在特定操作上。22:27 UTC 它发布“Pipedream Connect is now available”（Pipedream Connect 现已可用），感谢客户在其“made the improvements necessary to help protect Pipedream against today's agentic threats”（为保护 Pipedream 抵御当今的 agentic 威胁而做必要改进）期间的耐心。其服务恢复页面写道“Pipedream Connect is restored. Workflows are still disabled”（Pipedream Connect 已恢复，Workflows 仍被停用），包括已部署的工作流及其触发器。
+
+**2026 年 12 月 14 日读取时的状态。** 该状态页事件现标题为“Outage - Pipedream Workflows”，仍未关闭（“identified”）；Connect、Connect API 和 REST API 显示为正常，Workflows 的 HTTP、定时和邮件组件、Pipedream destinations 以及 GitHub Sync 处于严重中断。Perplexity 的连接器事件自 12 月 5 日后没有更新，仍称 Pipedream 连接器处于关闭状态。同类集成平台 Nango 于 12 月 10 日撰文称，Pipedream（2025 年 12 月被 Workday 收购）已让 Workflows 进入维护模式，并“shuts down on March 31, 2027”（将于 2027 年 3 月 31 日停止服务）；这一计划早于这次入侵。Pipedream 仍未说明受影响的工作区、终端用户或密钥数量。
+
+**AI 因素。** Pipedream 两次提到 AI，都是关于相似性的判断：12 月 4 日的“appears consistent with a broader pattern of attacks using the latest multi-agent frameworks to obtain initial access and quickly move laterally”（似乎与利用最新多 agent 框架取得初始访问并快速横向移动的更大范围攻击模式一致），以及 12 月 5 日的“the speed, scale, and tactics of this issue are aligned with a broader pattern of attacks using the latest agentic frameworks”（此事的速度、规模和战术与利用最新 agentic 框架的更大范围攻击模式相符）。后来的更新只有笼统的措辞：12 月 6 日它提到“the sophistication of the attack we experienced and the evolving agentic threat landscape”（我们遭遇的攻击之复杂和不断演变的 agentic 威胁形势），称正在“reworking our systems architecture to protect Pipedream from new agentic threats”（重构系统架构以保护 Pipedream 免受新的 agentic 威胁）；12 月 10 日又提到“today's agentic threats”（当今的 agentic 威胁）。它没有公布任何框架名称、指标或日志证据；Nango 也指出，Pipedream 对其归因“hasn't yet published more details”（尚未公布更多细节）。
 
 **报道情况。** StepSecurity 的分析（12 月 6 日）依据两家的状态页梳理了时间线，并指出据 Perplexity 的说法，首先发现被盗密钥遭使用的是客户而不是 Pipedream。Risky Business 12 月 7 日的简报报道了停服；其一句话摘要称攻击者转入了 Pipedream 的“internal Google Workspace”（内部 Google Workspace），这与 Pipedream 自己的措辞（通过邀请漏洞加入 Pipedream 工作区）不符，本条目以 Pipedream 的说法为准。未找到综合科技媒体的报道。
 
@@ -62,22 +67,24 @@ Pipedream 称已请客户通知其受影响的终端用户，并正在请相关�
 
 | # | 来源 | 链接 |
 |---|---|---|
-| 1 | Pipedream 状态页：网络安全事件与服务停用（2026-12-04 至 2026-12-08 的更新） | <https://status.pipedream.com/incidents/b0z0nrj3gdk9> |
+| 1 | Pipedream 状态页：网络安全事件与服务停用，现标题为 Outage - Pipedream Workflows（2026-12-04 至 2026-12-10 的更新） | <https://status.pipedream.com/incidents/b0z0nrj3gdk9> |
 | 2 | Perplexity 状态页：Computer 第三方连接器不可用（2026-12-04 至 2026-12-05） | <https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE> |
 | 3 | Perplexity 状态页：Slack 集成不可用（2026-12-04 至 2026-12-06） | <https://status.perplexity.com/incidents/01M910J9KVFNZVQ1SESSS2VFZF> |
 | 4 | StepSecurity：Pipedream 安全事件分析（2026-12-06） | <https://www.stepsecurity.io/blog/pipedream-security-incident> |
 | 5 | Risky Business：Risky Bulletin（2026-12-07） | <https://news.risky.biz/risky-bulletin-ai-labs-broke-p256-cryptography-because-tech-firms-are-rushing-to-drop-it/> |
+| 6 | Pipedream 文档：Service restoration（2026-12-14 读取） | <https://pipedream.com/docs/service-restoration> |
+| 7 | Nango：Learnings from the Pipedream and Composio security incidents（2026-12-10） | <https://nango.dev/blog/learnings-from-the-pipedream-and-composio-security-incidents> |
 
 ## 元数据
 
 | 字段 | 值 |
 |---|---|
-| 日期 | `2026-12-04`（原始：Pipedream 于 17:27 UTC 停用服务，Perplexity 于 18:40 UTC 发帖；开发环境于 2026-12-02 被侵入，工作区邀请漏洞于 2026-12-03 被利用、密钥被取走；读取于 2026-12-09 04:00 UTC 时仍未恢复，精度 `day`） |
+| 日期 | `2026-12-04`（原始：Pipedream 于 17:27 UTC 停用服务，Perplexity 于 18:40 UTC 发帖；开发环境于 2026-12-02 被侵入，工作区邀请漏洞于 2026-12-03 被利用、密钥被取走；2026-12-10 16:51 UTC 吊销全部 Connect API 客户端密钥和用户 API 密钥；2026-12-10 22:27 UTC Connect 恢复可用；2026-12-14 读取时 Workflows 仍停服，精度 `day`） |
 | 性质 | 真实事件 `incident` |
 | 类型 | [`SUPPLY`](../../../../taxonomy/types.md#supply) [`CRED`](../../../../taxonomy/types.md#cred) |
 | 评级 | **高** `high` |
-| 可信度 | **A**——Pipedream 和 Perplexity 自己的状态页；StepSecurity 与 Risky Business 据此报道 |
-| 真实伤害 | 有——客户的终端用户的静态 API 密钥被外泄并被用来调用第三方系统；部分 Perplexity 客户的 Slack API 密钥遭访问；Pipedream 自 12 月 4 日起下线 |
+| 可信度 | **A**——Pipedream 和 Perplexity 自己的状态页；StepSecurity、Risky Business 与 Nango 据此报道 |
+| 真实伤害 | 有——客户的终端用户的静态 API 密钥被外泄并被用来调用第三方系统；部分 Perplexity 客户的 Slack API 密钥遭访问；Pipedream 自 12 月 4 日起下线，Connect 到 12 月 10 日才恢复，12 月 14 日 Workflows 仍停服；全部 Connect API 客户端密钥和用户 API 密钥被吊销 |
 | AI 参与 | 未经证实 `unverified`——Pipedream 称攻击与利用最新多 agent 框架的攻击相似，但没有公布证据 |
 | 地区 | [美国](../../../../regions/us.md) |
 | 档案 ID | `2026-12-04-pipedream-connect-breach-perplexity-agent-connectors` |

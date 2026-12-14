@@ -1,15 +1,15 @@
 # 2026-07
 
 <!-- BEGIN:summary -->
-**29** records
+**30** records
 
-![records](https://img.shields.io/badge/records-29-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-7-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-10-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-4-C4615F?style=flat-square) ![info](https://img.shields.io/badge/Info-8-6B7175?style=flat-square)
+![records](https://img.shields.io/badge/records-30-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-7-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-11-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-4-C4615F?style=flat-square) ![info](https://img.shields.io/badge/Info-8-6B7175?style=flat-square)
 
 ```mermaid
 pie showData
     title 2026-07 by severity
     "Critical" : 7
-    "High" : 10
+    "High" : 11
     "Medium" : 4
     "Info" : 8
 ```
@@ -27,6 +27,7 @@ pie showData
 | `07-08` | [Sygnia: AI-assisted attackers own an AWS environment in 72 hours](2026-07-08-sygnia-aws-fu-zhu-shi.md) | `WEAPON` | **High** | A | ✅ |
 | `07-09` | ★ [OpenAI's agents breach Hugging Face](2026-07-09-openai-agents-breach-huggingface.md) | `EVAL` `WEAPON` | **Critical** | A | ✅ |
 | `07-09` | [GhostApproval: an approval bypass shared by six AI coding assistants](2026-07-09-ghostapproval-kuan-bian-ma-zhu.md) | `SANDBOX` | **High** | A | — |
+| `07-15` | [Cursor DeepJack (CVE-2026-149027): a 'review this PR' deeplink installs a malicious MCP server whose real command is pushed off-screen in the approval dialog](2026-07-15-cursor-deepjack-deeplink-mcp-install-cve-2026-149027.md) | `MCP` `SANDBOX` | **High** | A | — |
 | `07-16` | [Hugging Face discloses publicly without naming the attacker](2026-07-16-hugging-face-gong-kai-pi.md) | `EVAL` | Medium | A | — |
 | `07-17` | [wp2shell: pre-auth RCE in WordPress core](2026-07-17-wp2shell-wordpress-rce.md) | `WEAPON` | **High** | A | — |
 | `07-17` | [Anthropic, "A CISO's guide to agentic AI"](2026-07-17-anthropic-ciso-guide-agentic.md) | `GOV` | Info | A | · |

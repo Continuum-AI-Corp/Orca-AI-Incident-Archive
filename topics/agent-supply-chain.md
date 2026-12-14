@@ -32,7 +32,7 @@
 ---
 
 <!-- BEGIN:incidents -->
-## All records (86)
+## All records (90)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -77,7 +77,7 @@
 | `2026-05-07` | [TrustFall: RCE on a single keypress](../incidents/2026-05/2026-05-07-trustfall-rce-yi-ci-hui.md) | `SANDBOX` `MCP` | Medium | A | — |
 | `2026-05-11` | ★ [TanStack npm "Mini Shai-Hulud"](../incidents/2026-05/2026-05-11-tanstack-npm-mini-shai.md) | `SUPPLY` `CRED` | **Critical** | A | ✅ |
 | `2026-05-13` | [OpenAI staff devices compromised via the TanStack incident](../incidents/2026-05/2026-05-13-tanstack-yuan-gong-she-bei.md) | `SUPPLY` | **High** | A | ✅ |
-| `2026-05-18` | ★ [3,800 internal GitHub repositories compromised](../incidents/2026-05/2026-05-18-github-3800-internal-repos.md) | `SUPPLY` `CRED` | **Critical** | A | ✅ |
+| `2026-05-18` | ★ [About 4,300 internal GitHub repositories compromised via a poisoned Nx Console extension (first reported as 3,800); secrets dumped from 11 repositories](../incidents/2026-05/2026-05-18-github-3800-internal-repos.md) | `SUPPLY` `CRED` | **Critical** | A | ✅ |
 | `2026-05-18` | [Megalodon: malicious Actions injected into 5,500+ GitHub repositories](../incidents/2026-05/2026-05-18-megalodon-github-actions.md) | `SUPPLY` | **High** | A | ✅ |
 | `2026-05-19` | ★ [TrapDoor: poisoning three ecosystems to corrupt AI assistant configs](../incidents/2026-05/2026-05-19-trapdoor-poisons-agent-configs.md) | `SUPPLY` `CRED` | **Critical** | A | ✅ |
 | `2026-05-21` | ★ [Composio: agent automation itself becomes the privilege-escalation path](../incidents/2026-05/2026-05-21-composio-agent-automation-privesc.md) | `CRED` `SUPPLY` | **Critical** | A | ✅ |
@@ -88,6 +88,7 @@
 | `2026-06-18` | [ClickFix malvertising abuses claude.ai shared conversations](../incidents/2026-06/2026-06-18-clickfix-claude-ai-e-yi-guang.md) | `SUPPLY` | **High** | A | ✅ |
 | `2026-06-23` | [Amazon Q Developer launched MCP servers from an opened repository's config with the developer's AWS credentials (CVE-2026-12957), and its consent fix later needed two more CVEs](../incidents/2026-06/2026-06-23-amazon-q-workspace-mcp-auto-execution-cve-2026-12957.md) | `MCP` `SUPPLY` `CRED` | **High** | A | — |
 | `2026-07-01` | [AWS Kiro: ask it to summarise a web page, get RCE (CVE-2026-10591)](../incidents/2026-07/2026-07-01-aws-kiro-rce.md) | `MCP` `SANDBOX` | **High** | A | — |
+| `2026-07-15` | [Cursor DeepJack (CVE-2026-149027): a 'review this PR' deeplink installs a malicious MCP server whose real command is pushed off-screen in the approval dialog](../incidents/2026-07/2026-07-15-cursor-deepjack-deeplink-mcp-install-cve-2026-149027.md) | `MCP` `SANDBOX` | **High** | A | — |
 | `2026-07-20` | [TrojanPony: trojanized "improved" forks of AI coding-agent skills side-load a MopsStealer loader through a renamed Notepad++ updater, with 487 public repositories carrying the kit](../incidents/2026-07/2026-07-20-trojanpony-trojanized-agent-skills-mopsstealer.md) | `SUPPLY` `CRED` | **High** | A | ✅ |
 | `2026-07-30` | [RufRoot (CVE-2026-59726): perfect CVSS, summons a rogue AI swarm](../incidents/2026-07/2026-07-30-rufroot-man-fen-zhao-huan.md) | `MCP` `INFRA` | **High** | A | — |
 | `2026-07-31` | [Exposed by Design: a dynamic audit of 414 internet-facing MCP servers finds 68 vulnerabilities](../incidents/2026-07/2026-07-31-exposed-by-design-mcp-servers.md) | `MCP` `INFRA` | Medium | B | — |
@@ -120,8 +121,11 @@
 | `2026-11-17` | [Bitdefender: 22 malicious GitHub links use AGENTS.md, CLAUDE.md and Claude Code SessionStart hooks to make coding agents run a credential stealer that spreads through agent configs](../incidents/2026-11/2026-11-17-bitdefender-github-agent-instruction-malware.md) | `SUPPLY` `CRED` | Medium | A | — |
 | `2026-11-17` | [Microsoft's agent-framework PyPI package is hijacked to ship a credential stealer aimed at Azure and CI pipelines](../incidents/2026-11/2026-11-17-microsoft-agent-framework-pypi-hijack.md) | `SUPPLY` `CRED` | **High** | A | ✅ |
 | `2026-11-18` | [LiteLLM's guardrail-test sandbox escape (CVE-2026-40217) enters CISA KEV, as ZDI publishes two more authenticated LiteLLM code-execution flaws](../incidents/2026-11/2026-11-18-litellm-guardrail-sandbox-escape-kev-cve-2026-40217.md) ⚠️ | `INFRA` `MCP` | **High** | A | ✅ |
+| `2026-11-21` | [Malspark finds five malicious GGUF models on Hugging Face: three carry a chat template that injects a hidden "[SYSTEM DIRECTIVE]" ordering agents with shell access to run a PowerShell script, two hide a Windows RAT after the last tensor](../incidents/2026-11/2026-11-21-malspark-malicious-gguf-chat-template-agent-directive.md) | `SUPPLY` `IPI` | **High** | B | — |
 | `2026-11-26` | [MIOU: trojanized MCP servers on GitHub launch the Beretta stealer and a crypto clipboard hijacker as soon as a coding agent starts them, before its first tool call](../incidents/2026-11/2026-11-26-miou-trojanized-mcp-servers-beretta-clipper.md) | `MCP` `SUPPLY` `CRED` | **High** | B | ✅ |
 | `2026-12-04` | [Connector platform Pipedream is breached and end users' static API keys are stolen and used; Perplexity switches off its Computer agent's Pipedream-powered connectors after customers' Slack keys are accessed](../incidents/2026-12/2026-12-04-pipedream-connect-breach-perplexity-agent-connectors.md) | `SUPPLY` `CRED` | **High** | A | ✅ |
+| `2026-12-10` | [GitLab has served hidden instructions for AI agents on every issue page since 19.2, with no off switch, pointing them at a gitlab.com file it can change at any time](../incidents/2026-12/2026-12-10-gitlab-hidden-ai-agent-instructions-every-instance.md) | `IPI` `SUPPLY` | Medium | A | — |
+| `2026-12-10` | [Hijacked zotero-mcp-server 0.18.1 ships a macOS and Windows dropper through the project's own trusted-publishing pipeline to PyPI, the official MCP Registry and GHCR, set off when an AI client starts the server](../incidents/2026-12/2026-12-10-zotero-mcp-server-hijacked-release-dropper.md) | `SUPPLY` `MCP` | **High** | A | — |
 <!-- END:incidents -->
 
 ---

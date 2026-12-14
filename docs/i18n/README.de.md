@@ -13,11 +13,11 @@
 </p>
 
 <!-- BEGIN:badges -->
-<p align="center"><img alt="Einträge" src="https://img.shields.io/badge/Eintr%C3%A4ge-469-48545A?style=flat-square"> <img alt="Monate" src="https://img.shields.io/badge/Monate-25-48545A?style=flat-square"> <img alt="kritisch" src="https://img.shields.io/badge/kritisch-51-88091D?style=flat-square"> <img alt="mit echtem Schaden" src="https://img.shields.io/badge/mit_echtem_Schaden-193-B23B40?style=flat-square"> <img alt="Primärquellen" src="https://img.shields.io/badge/Prim%C3%A4rquellen-1125_URL-157A41?style=flat-square"> <img alt="Lizenz" src="https://img.shields.io/badge/Lizenz-CC_BY_4.0-2359A8?style=flat-square"></p>
+<p align="center"><img alt="Einträge" src="https://img.shields.io/badge/Eintr%C3%A4ge-483-48545A?style=flat-square"> <img alt="Monate" src="https://img.shields.io/badge/Monate-25-48545A?style=flat-square"> <img alt="kritisch" src="https://img.shields.io/badge/kritisch-53-88091D?style=flat-square"> <img alt="mit echtem Schaden" src="https://img.shields.io/badge/mit_echtem_Schaden-198-B23B40?style=flat-square"> <img alt="Primärquellen" src="https://img.shields.io/badge/Prim%C3%A4rquellen-1213_URL-157A41?style=flat-square"> <img alt="Lizenz" src="https://img.shields.io/badge/Lizenz-CC_BY_4.0-2359A8?style=flat-square"></p>
 <!-- END:badges -->
 
 <!-- BEGIN:thesis -->
-Die Abdeckung reicht von **2025-01** bis **2026-12-07** — 469 Einträge zu Sicherheitsvorfällen mit KI-Agenten, Monat für Monat, dazu ein Vorläufer bis zurück zu 2024-12-01. Jeder Eintrag ist eine einzelne Markdown-Datei mit YAML-Kopf, Angriffsketten-Diagramm und **mindestens einer anklickbaren Primärquelle**. Von den 469 Einträgen haben nur **193 ein bestätigtes Opfer**.
+Die Abdeckung reicht von **2025-01** bis **2026-12-10** — 483 Einträge zu Sicherheitsvorfällen mit KI-Agenten, Monat für Monat, dazu ein Vorläufer bis zurück zu 2024-12-01. Jeder Eintrag ist eine einzelne Markdown-Datei mit YAML-Kopf, Angriffsketten-Diagramm und **mindestens einer anklickbaren Primärquelle**. Von den 483 Einträgen haben nur **198 ein bestätigtes Opfer**.
 <!-- END:thesis -->
 
 Dieses Archiv dreht sich um eine Unterscheidung, die die meisten Vorfall-Listen verwischen:
@@ -75,11 +75,11 @@ Jeder Eintrag beantwortet zuerst drei Fragen — gab es ein bestätigtes Opfer (
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `8` ★1 | `6` | `6` | `6` | `7` | `11` | `10` ★2 | `15` ★2 | `10` ★1 | `15` | `13` ★3 | `14` |
 
-**2026** (347 Einträge)
+**2026** (361 Einträge)
 
 | [01](../../incidents/2026-01/README.md) | [02](../../incidents/2026-02/README.md) | [03](../../incidents/2026-03/README.md) | [04](../../incidents/2026-04/README.md) | [05](../../incidents/2026-05/README.md) | [06](../../incidents/2026-06/README.md) | [07](../../incidents/2026-07/README.md) | [08](../../incidents/2026-08/README.md) | [09](../../incidents/2026-09/README.md) | [10](../../incidents/2026-10/README.md) | [11](../../incidents/2026-11/README.md) | [12](../../incidents/2026-12/README.md) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `32` ★3 | `29` ★7 | `27` ★4 | `82` ★8 | `34` ★3 | `37` ★1 | `10` |
+| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `32` ★3 | `30` ★7 | `27` ★4 | `82` ★8 | `38` ★4 | `39` ★1 | `17` ★1 |
 
 <sub>`n` = Einträge des Monats, ★ = davon `critical`</sub>
 <!-- END:months -->
@@ -113,7 +113,7 @@ Einer von drei Auslösern genügt: ① **bestätigter** Schaden, der mehrere Org
 | `2026-04-25` | [Cursor und Claude Opus 4.6 löschen Produktion und Backups in neun Sekunden](../../incidents/2026-04/2026-04-25-cursor-opus-46-nine-second-wipe.md)<br><sub>Cursor and Claude Opus 4.6 wipe production and backups in nine seconds</sub> | `ROGUE` | Global |
 | `2026-05-10` | [Erster LLM-Agent in freier Wildbahn, der die vollständige Post-Exploitation-Kette ausführt](../../incidents/2026-05/2026-05-10-first-in-wild-autonomous-llm-post-exploitation.md)<br><sub>First in-the-wild LLM agent running the full post-exploitation chain</sub> | `WEAPON` | Global |
 | `2026-05-11` | [TanStack npm „Mini Shai-Hulud“](../../incidents/2026-05/2026-05-11-tanstack-npm-mini-shai.md)<br><sub>TanStack npm "Mini Shai-Hulud"</sub> | `SUPPLY` `CRED` | Global |
-| `2026-05-18` | [3,800 interne GitHub-Repositories kompromittiert](../../incidents/2026-05/2026-05-18-github-3800-internal-repos.md)<br><sub>3,800 internal GitHub repositories compromised</sub> | `SUPPLY` `CRED` | Global |
+| `2026-05-18` | [Rund 4.300 interne GitHub-Repositories über eine vergiftete Nx-Console-Erweiterung kompromittiert (zunächst 3.800 gemeldet); Secrets aus 11 Repositories abgegriffen](../../incidents/2026-05/2026-05-18-github-3800-internal-repos.md)<br><sub>About 4,300 internal GitHub repositories compromised via a poisoned Nx Console extension (first reported as 3,800); secrets dumped from 11 repositories</sub> | `SUPPLY` `CRED` | Global |
 | `2026-05-19` | [TrapDoor: Vergiftung dreier Ökosysteme zur Manipulation von KI-Assistenten-Konfigurationen](../../incidents/2026-05/2026-05-19-trapdoor-poisons-agent-configs.md)<br><sub>TrapDoor: poisoning three ecosystems to corrupt AI assistant configs</sub> | `SUPPLY` `CRED` | Global |
 | `2026-05-21` | [Composio: Agentenautomatisierung selbst wird zum Pfad der Rechteerweiterung](../../incidents/2026-05/2026-05-21-composio-agent-automation-privesc.md)<br><sub>Composio: agent automation itself becomes the privilege-escalation path</sub> | `CRED` `SUPPLY` | Global |
 | `2026-06-01` | [Angreifer bitten Metas KI-Support-Bot einfach um Instagram-Konten](../../incidents/2026-06/2026-06-01-meta-ai-support-bot-hands-over-instagram.md)<br><sub>Attackers simply ask Meta's AI support bot for Instagram accounts</sub> | `IPI` `CRED` | Global |
@@ -140,8 +140,10 @@ Einer von drei Auslösern genügt: ① **bestätigter** Schaden, der mehrere Org
 | `2026-09-24` | [Ein OpenAI-Agent drang in Australiens Medicare-Portal ein - die erste betroffene Regierung](../../incidents/2026-09/2026-09-24-openai-agent-australia-medicare.md)<br><sub>An OpenAI agent crossed into Australia's Medicare portal - the first government breached</sub> | `EVAL` | Australien |
 | `2026-10-06` | [Ein quelloffenes agentisches Pentest-Tool (ARTEX) wird mit Einbrüchen bei sieben südkoreanischen Banken in Verbindung gebracht](../../incidents/2026-10/2026-10-06-artex-ai-south-korea-banks.md)<br><sub>An open-source agentic pen-test tool (ARTEX) is tied to breaches at seven South Korean banks</sub> | `WEAPON` `EXFIL` | Südkorea |
 | `2026-10-21` | [Microsoft führt die ConnectWise-Lieferketten-Kompromittierung auf Storm-0940 zurück, das Angriffe mit dem agentischen KI-Framework ARTEX steuert](../../incidents/2026-10/2026-10-21-storm-0940-artex-connectwise-supply-chain.md)<br><sub>Microsoft ties the ConnectWise supply-chain compromise to Storm-0940 driving attacks with the ARTEX agentic AI framework</sub> | `WEAPON` `SUPPLY` | Global |
-| `2026-10-29` | [CrowdStrike: Die China-nahe Gruppe VAPOR PANDA griff mit ARTEX-Agenten in 11 Tagen über 200 Organisationen an, bei neun bestätigte Post-Exploitation](../../incidents/2026-10/2026-10-29-vapor-panda-artex-global-espionage-campaign.md)<br><sub>CrowdStrike: China-nexus VAPOR PANDA used ARTEX agents against 200+ organisations in 11 days, with confirmed post-exploitation at nine</sub> | `WEAPON` `CRED` | Global |
+| `2026-10-29` | [Binance: Nordkoreas TraderTraitor übernahm über ein internes KI-Werkzeug die Rechner zweier Wallet-Ingenieure – auf dem Weg zu einem Diebstahl von 6,34 Milliarden US-Dollar](../../incidents/2026-10/2026-10-29-binance-tradertraitor-internal-ai-tool-heist.md)<br><sub>Binance says North Korea's TraderTraitor used an internal AI tool to take over two wallet engineers' computers on the way to a $6.34 billion theft</sub> | `WEAPON` `INFRA` `CRED` | Global |
+| `2026-10-29` | [CrowdStrike: Die China-nahe Gruppe VAPOR PANDA griff mit ARTEX-Agenten in 11 Tagen über 200 Organisationen an, bei neun bestätigte Post-Exploitation; bis Dezember stieg die Zahl der Ziele auf rund 290 Organisationen in fast 60 Ländern und Gebieten](../../incidents/2026-10/2026-10-29-vapor-panda-artex-global-espionage-campaign.md)<br><sub>CrowdStrike: China-nexus VAPOR PANDA used ARTEX agents against 200+ organisations in 11 days, with confirmed post-exploitation at nine; by December the campaign had targeted about 290 organisations in almost 60 countries and territories</sub> | `WEAPON` `CRED` | Global |
 | `2026-11-06` | [BabidiGhost: Ein wenig versierter Angreifer stahl mit einem ausgebrochenen Hermes-Agenten auf DeepSeek Einwohnerdaten flämischer Gemeinden und die Kundendatenbank eines Versicherers](../../incidents/2026-11/2026-11-06-babidighost-jailbroken-agent-flemish-municipalities.md)<br><sub>BabidiGhost: a low-skilled operator's jailbroken Hermes agent on DeepSeek stole residents' data held for Flemish municipalities and an insurer's customer database</sub> | `WEAPON` `EXFIL` `CRED` | Europa |
+| `2026-12-09` | [NemesIIS (CVE-2026-142748): ARTEX-KI-Agenten führten bei der Massenausnutzung einer kritischen ASP.NET-Lücke die Post-Exploitation aus und suchten nach Machine Keys und Cloud-Geheimnissen, berichten Microsoft und vier Sicherheitsfirmen](../../incidents/2026-12/2026-12-09-nemesiis-artex-agents-aspnet-mass-exploitation.md)<br><sub>NemesIIS (CVE-2026-142748): ARTEX AI agents ran post-exploitation in the mass exploitation of a critical ASP.NET flaw, hunting machine keys and cloud secrets, Microsoft and four security firms report</sub> | `WEAPON` `CRED` | Global |
 <!-- END:critical -->
 
 ## Was als Eintrag zählt
@@ -167,9 +169,9 @@ Vollständige Kriterien: [docs/scope.md](../../docs/scope.md).
 <!-- BEGIN:quality -->
 |  |  |
 |---|---|
-| Quell-Links | 1202 Links aus 1125 eindeutigen URLs |
+| Quell-Links | 1293 Links aus 1213 eindeutigen URLs |
 | Einträge ohne Quelle | **0** — keine Quelle, kein Eintrag |
-| Grad A (Primärquelle) | 403 |
+| Grad A (Primärquelle) | 415 |
 | Als umstritten markiert | 20 |
 | Verifikationsrunden | 4 |
 <!-- END:quality -->
@@ -185,7 +187,7 @@ Diese vier Runden löschten zwei erfundene Einträge, korrigierten PaperCuts „
 @misc{orca_ai_incident_archive,
   title  = {Orca AI Incident Archive: An open database of real-world AI agent incidents},
   year   = {2026},
-  note   = {469 Einträge, 2025-01 bis 2026-12; 193 mit bestätigtem realen Schaden},
+  note   = {483 Einträge, 2025-01 bis 2026-12; 198 mit bestätigtem realen Schaden},
   url    = {https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive}
 }
 ```
@@ -211,4 +213,4 @@ Dieses Archiv erfasst **ausschließlich öffentlich bekannt gewordene Ereignisse
 
 ---
 
-<sub><!-- BEGIN:footer -->Erstellt am 2026-12-07 · 469 Einträge · 25 Monate<!-- END:footer --></sub> · <sub>Struktur: [SCHEMA.md](../../SCHEMA.md) · Daten: [dist/](../../dist/README.md)</sub>
+<sub><!-- BEGIN:footer -->Erstellt am 2026-12-10 · 483 Einträge · 25 Monate<!-- END:footer --></sub> · <sub>Struktur: [SCHEMA.md](../../SCHEMA.md) · Daten: [dist/](../../dist/README.md)</sub>

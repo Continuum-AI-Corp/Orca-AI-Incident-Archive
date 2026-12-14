@@ -33,7 +33,7 @@ pie showData
 | `05-12` | [ClaudeBleed: a zero-permission extension hijacks Claude for Chrome](2026-05-12-claudebleed-claude-chrome.md) | `IPI` `CRED` | Medium | B | — |
 | `05-12` | [GTIG AI threat tracker, 2026 edition](2026-05-12-gtig-wei-xie-zhui-zong.md) | `WEAPON` | Info | A | · |
 | `05-13` | [OpenAI staff devices compromised via the TanStack incident](2026-05-13-tanstack-yuan-gong-she-bei.md) | `SUPPLY` | **High** | A | ✅ |
-| `05-18` | ★ [3,800 internal GitHub repositories compromised](2026-05-18-github-3800-internal-repos.md) | `SUPPLY` `CRED` | **Critical** | A | ✅ |
+| `05-18` | ★ [About 4,300 internal GitHub repositories compromised via a poisoned Nx Console extension (first reported as 3,800); secrets dumped from 11 repositories](2026-05-18-github-3800-internal-repos.md) | `SUPPLY` `CRED` | **Critical** | A | ✅ |
 | `05-18` | [Megalodon: malicious Actions injected into 5,500+ GitHub repositories](2026-05-18-megalodon-github-actions.md) | `SUPPLY` | **High** | A | ✅ |
 | `05-19` | ★ [TrapDoor: poisoning three ecosystems to corrupt AI assistant configs](2026-05-19-trapdoor-poisons-agent-configs.md) | `SUPPLY` `CRED` | **Critical** | A | ✅ |
 | `05-19` | [Google ships Gemini Spark autonomous agents](2026-05-19-google-gemini-spark-agent.md) | `OTHER` | Info | A | · |
