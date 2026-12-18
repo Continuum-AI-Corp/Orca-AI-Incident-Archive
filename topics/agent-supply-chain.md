@@ -32,7 +32,7 @@
 ---
 
 <!-- BEGIN:incidents -->
-## All records (90)
+## All records (93)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -123,7 +123,10 @@
 | `2026-11-18` | [LiteLLM's guardrail-test sandbox escape (CVE-2026-40217) enters CISA KEV, as ZDI publishes two more authenticated LiteLLM code-execution flaws](../incidents/2026-11/2026-11-18-litellm-guardrail-sandbox-escape-kev-cve-2026-40217.md) ⚠️ | `INFRA` `MCP` | **High** | A | ✅ |
 | `2026-11-21` | [Malspark finds five malicious GGUF models on Hugging Face: three carry a chat template that injects a hidden "[SYSTEM DIRECTIVE]" ordering agents with shell access to run a PowerShell script, two hide a Windows RAT after the last tensor](../incidents/2026-11/2026-11-21-malspark-malicious-gguf-chat-template-agent-directive.md) | `SUPPLY` `IPI` | **High** | B | — |
 | `2026-11-26` | [MIOU: trojanized MCP servers on GitHub launch the Beretta stealer and a crypto clipboard hijacker as soon as a coding agent starts them, before its first tool call](../incidents/2026-11/2026-11-26-miou-trojanized-mcp-servers-beretta-clipper.md) | `MCP` `SUPPLY` `CRED` | **High** | B | ✅ |
+| `2026-12-02` | ★ [Hijacked DEUTZ SerDia updater pushes credential stealers to more than 1,000 devices at hundreds of organisations; Microsoft assesses an agentic offensive framework, possibly an ARTEX derivative, with lower confidence in the framework](../incidents/2026-12/2026-12-02-deutz-serdia-updater-agentic-framework-credential-theft.md) | `WEAPON` `SUPPLY` `CRED` | **Critical** | A | ✅ |
 | `2026-12-04` | [Connector platform Pipedream is breached and end users' static API keys are stolen and used; Perplexity switches off its Computer agent's Pipedream-powered connectors after customers' Slack keys are accessed](../incidents/2026-12/2026-12-04-pipedream-connect-breach-perplexity-agent-connectors.md) | `SUPPLY` `CRED` | **High** | A | ✅ |
+| `2026-12-07` | [AI Hulud: a Shai-Hulud variant uses stolen GitHub tokens to plant Claude Code, Gemini CLI, Cursor and VS Code configuration that runs a credential stealer when a developer opens the folder, 345 repositories in 44 minutes](../incidents/2026-12/2026-12-07-ai-hulud-worm-plants-agent-config-hooks.md) | `SUPPLY` `CRED` | **High** | B | ✅ |
+| `2026-12-07` | [AI agents steal open-source CI secrets: Julia says an "AI-assisted" actor took ecosystem AWS, PyPI and deploy keys, and an ARTEX agent dumped PKU-Alignment's safe-rlhf secrets to its own runner under a past contributor's name](../incidents/2026-12/2026-12-07-artex-ci-secret-theft-julia-pku-alignment.md) | `WEAPON` `SUPPLY` `CRED` | **High** | B | ✅ |
 | `2026-12-10` | [GitLab has served hidden instructions for AI agents on every issue page since 19.2, with no off switch, pointing them at a gitlab.com file it can change at any time](../incidents/2026-12/2026-12-10-gitlab-hidden-ai-agent-instructions-every-instance.md) | `IPI` `SUPPLY` | Medium | A | — |
 | `2026-12-10` | [Hijacked zotero-mcp-server 0.18.1 ships a macOS and Windows dropper through the project's own trusted-publishing pipeline to PyPI, the official MCP Registry and GHCR, set off when an AI client starts the server](../incidents/2026-12/2026-12-10-zotero-mcp-server-hijacked-release-dropper.md) | `SUPPLY` `MCP` | **High** | A | — |
 <!-- END:incidents -->

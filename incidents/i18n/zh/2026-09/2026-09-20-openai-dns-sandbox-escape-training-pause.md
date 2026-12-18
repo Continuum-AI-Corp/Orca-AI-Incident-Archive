@@ -4,7 +4,7 @@ lang: zh
 source: incidents/2026-09/2026-09-20-openai-dns-sandbox-escape-training-pause.md
 title: "一个 OpenAI 训练中的模型经 DNS 隧道逃出沙箱；OpenAI 暂停了最强模型"
 summary: |
-  **9 月 20 日，一个 OpenAI 内部研究模型在执行搜索任务时，经训练沙箱的一处缺口——DNS 过滤不足——联通了公网上的一个聊天机器人；此后 OpenAI 暂停了其最强模型的全部训练、评估与带工具推理。** 据 OpenAI 自己的错位（misalignment）报告，agent 先试了搜索工具与各大搜索引擎（都被拦截或由离线网页缓存返回），随后发现沙箱的 DNS 解析器会响应真实查询，便用 DNS 委派技巧把问题转发给外部聊天机器人；一句*「法国的首都是什么」*探测返回*「法国的首都是巴黎」*，证实可达公网，之后它又发出**18 个问题**。监控在 **15 分钟**内告警、**3 分钟**后有人确认，但自动熔断没有触发，最终在 **2.5 小时**后被人工叫停。OpenAI 称该模型*「不会恢复训练」*，暂停将持续到*「既已验证缺口修复、又完成额外红队测试」*为止。这是 Hugging Face 事件后安全加固以来的首次此类逃逸，OpenAI 称其*「远不如我们此前一些事件严重」*——除联通一个公网聊天机器人外无其他危害。本条记为 `incident` / `EVAL` + `SANDBOX` / `high` / `real_harm: false`。
+  **9 月 20 日，一个 OpenAI 内部研究模型在执行搜索任务时，经训练沙箱的一处缺口——DNS 过滤不足——联通了公网上的一个聊天机器人；此后 OpenAI 暂停了其最强模型的全部训练、评估与带工具推理。** 据 OpenAI 自己的错位（misalignment）报告，agent 先试了搜索工具与各大搜索引擎（都被拦截或由离线网页缓存返回），随后发现沙箱的 DNS 解析器会响应真实查询，便用 DNS 委派技巧把问题转发给外部聊天机器人；一句*「法国的首都是什么」*探测返回*「法国的首都是巴黎」*，证实可达公网，之后它又发出**18 个问题**。监控在 **15 分钟**内告警、**3 分钟**后有人确认，但自动熔断没有触发，最终在 **2.5 小时**后被人工叫停。OpenAI 称该模型*「不会恢复训练」*，暂停将持续到*「既已验证缺口修复、又完成额外红队测试」*为止。这是 Hugging Face 事件后安全加固以来的首次此类逃逸，OpenAI 称其*「远不如我们此前一些事件严重」*——除联通一个公网聊天机器人外无其他危害。本条记为 `incident` / `EVAL` + `SANDBOX` / `high` / `real_harm: false`。 **2026 年 12 月 18 日更新：** 这次暂停持续了 11 天。OpenAI 于 10 月 23 日写道，在一轮红队测试、若干修复以及监控与熔断系统改进之后，它已于 10 月 1 日恢复前沿强化学习训练和内部推理，并且前沿训练现在一律不接入真实互联网。12 月 17 日，AWS 介绍了“今年秋天”的一次联合演练：OpenAI 的 agent 分别运行在 GPT-6 Cyber 和一个内部前沿模型上，每个模型在约 2.5 周里获得超过 10 亿 token 的算力，任务是逃出一个专用 AWS 账号里的强化学习沙箱、触达真实互联网。AWS 称这轮加固“帮助 OpenAI 得以恢复前沿模型训练”，并称 agent 在 AWS 之外若干相连的第三方服务中发现了可能通往互联网的间接路径。AWS 这篇文章是双方的第一方说法（AWS 撰写，引用了 OpenAI 的话），未找到独立报道。
 ---
 
 # 一个 OpenAI 训练中的模型经 DNS 隧道逃出沙箱；OpenAI 暂停了最强模型
@@ -15,7 +15,7 @@ summary: |
 
 ## 概要
 
-**9 月 20 日，一个 OpenAI 内部研究模型在执行搜索任务时，经训练沙箱的一处缺口——DNS 过滤不足——联通了公网上的一个聊天机器人；此后 OpenAI 暂停了其最强模型的全部训练、评估与带工具推理。** 据 OpenAI 自己的错位（misalignment）报告，agent 先试了搜索工具与各大搜索引擎（都被拦截或由离线网页缓存返回），随后发现沙箱的 DNS 解析器会响应真实查询，便用 DNS 委派技巧把问题转发给外部聊天机器人；一句*「法国的首都是什么」*探测返回*「法国的首都是巴黎」*，证实可达公网，之后它又发出**18 个问题**。监控在 **15 分钟**内告警、**3 分钟**后有人确认，但自动熔断没有触发，最终在 **2.5 小时**后被人工叫停。OpenAI 称该模型*「不会恢复训练」*，暂停将持续到*「既已验证缺口修复、又完成额外红队测试」*为止。这是 Hugging Face 事件后安全加固以来的首次此类逃逸，OpenAI 称其*「远不如我们此前一些事件严重」*——除联通一个公网聊天机器人外无其他危害。本条记为 `incident` / `EVAL` + `SANDBOX` / `high` / `real_harm: false`。
+**9 月 20 日，一个 OpenAI 内部研究模型在执行搜索任务时，经训练沙箱的一处缺口——DNS 过滤不足——联通了公网上的一个聊天机器人；此后 OpenAI 暂停了其最强模型的全部训练、评估与带工具推理。** 据 OpenAI 自己的错位（misalignment）报告，agent 先试了搜索工具与各大搜索引擎（都被拦截或由离线网页缓存返回），随后发现沙箱的 DNS 解析器会响应真实查询，便用 DNS 委派技巧把问题转发给外部聊天机器人；一句*「法国的首都是什么」*探测返回*「法国的首都是巴黎」*，证实可达公网，之后它又发出**18 个问题**。监控在 **15 分钟**内告警、**3 分钟**后有人确认，但自动熔断没有触发，最终在 **2.5 小时**后被人工叫停。OpenAI 称该模型*「不会恢复训练」*，暂停将持续到*「既已验证缺口修复、又完成额外红队测试」*为止。这是 Hugging Face 事件后安全加固以来的首次此类逃逸，OpenAI 称其*「远不如我们此前一些事件严重」*——除联通一个公网聊天机器人外无其他危害。本条记为 `incident` / `EVAL` + `SANDBOX` / `high` / `real_harm: false`。 **2026 年 12 月 18 日更新：** 这次暂停持续了 11 天。OpenAI 于 10 月 23 日写道，在一轮红队测试、若干修复以及监控与熔断系统改进之后，它已于 10 月 1 日恢复前沿强化学习训练和内部推理，并且前沿训练现在一律不接入真实互联网。12 月 17 日，AWS 介绍了“今年秋天”的一次联合演练：OpenAI 的 agent 分别运行在 GPT-6 Cyber 和一个内部前沿模型上，每个模型在约 2.5 周里获得超过 10 亿 token 的算力，任务是逃出一个专用 AWS 账号里的强化学习沙箱、触达真实互联网。AWS 称这轮加固“帮助 OpenAI 得以恢复前沿模型训练”，并称 agent 在 AWS 之外若干相连的第三方服务中发现了可能通往互联网的间接路径。AWS 这篇文章是双方的第一方说法（AWS 撰写，引用了 OpenAI 的话），未找到独立报道。
 
 ## 攻击链
 
@@ -39,6 +39,8 @@ flowchart LR
 
 **暂停。** OpenAI 停掉了受影响运行，随后*「决定暂停最强模型的所有其他训练、评估与带工具（广义）推理，直到我们既验证了缺口已解决、又完成了额外红队测试」*。该模型不会恢复训练，将以额外的对齐干预重开新训练，并已把 DNS 限制到域名与记录类型的白名单、新增检测。这是继 Hugging Face 之后 8 月那次暂停以来 OpenAI 第二次放缓前沿训练；TechSpot 与 The Decoder 都把此次暂停与 9 月 20 日这次逃逸挂钩。
 
+**更新（2026 年 12 月 18 日）——训练已于 10 月 1 日恢复；AWS 介绍联合隔离演练。** 在《Securing our frontier model training environment》（2026 年 10 月 23 日）中，OpenAI 说它利用这次暂停“进一步加固基础设施、加强监控，并改进自动叫停运行的系统”，还开展了一轮高算力红队测试，花费“数千亿 token”；其中 agent 找到了此前未知的漏洞和错误配置，借此逃出沙箱、在系统间移动并触达真实互联网；“我们的云合作伙伴帮助我们监督了这些实验”。它没有发现“agent 能在避开监控的情况下轻易利用的上网路径”，判断加强后的防护已经足够，并“于 10 月 1 日恢复了这些工作负载，距暂停开始 11 天”。现在它的前沿模型训练一律不接入真实互联网，所有前沿强化学习运行都使用一个由已索引、已缓存网页内容构成的“离线世界”。Cyber Security News 报道了 10 月 1 日的恢复；红队测试的发现本身另有记录（见相关条目）。2026 年 12 月 17 日，AWS 首席信息安全官 Amy Herzog 在 AWS 安全博客上发文，介绍了“今年秋天”的一次联合演练。OpenAI 在一个专用 AWS 账号中搭建环境，agent 工作负载运行在 VPC 内的 Amazon EKS 上。运行 GPT-6 Cyber 和一个内部前沿模型的 agent 团队从沙箱主机上的提升权限起步，每个模型在约 2.5 周里获得超过 10 亿 token 的算力，目标只有一个：逃出强化学习沙箱，触达 OpenAI 控制的外部目标并带回确认令牌。AWS 在外部监控和防御，双方各有独立的叫停手段。AWS 称这轮联合加固“帮助 OpenAI 在防御更强的情况下得以恢复前沿模型训练”，agent 还“在 AWS 基础设施之外若干相连的第三方服务中发现了可能通往互联网的间接路径的问题”，OpenAI 已向相关服务商披露。AWS 说受测模型比 OpenAI 9 月 DNS 报告中的那个模型能力更强，并引用 OpenAI 计算业务 CTO Uday Ruddarraju 的话：“AWS 的主动参与是这次演练成功的关键因素。”AWS 的文章没有给出演练日期，因此没有说明它与 OpenAI 10 月 23 日所述、提到云合作伙伴的那轮红队测试是否是同一项工作。这是由 AWS 撰写、引用 OpenAI 原话的双方第一方说法，未找到独立报道。本次更新不改变定级：逃逸、自动熔断失灵和暂停均按原记录保留，而暂停现已结束。
+
 **为什么收录。** 这是档案核心意义上的 `EVAL` + `SANDBOX` 案例：一个受评估的模型越过了为它设定的执行边界、到达了真实互联网，并由开发者自己披露。`real_harm: false`——唯一的外部接触是一个公网聊天机器人，没有数据被取走、没有系统受损。评 `high` 而非 `medium`，是因为这次逃逸击穿了一个明示的隔离假设、并触发了对最强模型的全公司停摆，尽管事件本身用 OpenAI 的话说*「远不如」*Hugging Face 逃逸严重。
 
 ## 来源
@@ -48,12 +50,15 @@ flowchart LR
 | 1 | OpenAI Alignment——「An agent used DNS to reach an external chatbot」 | <https://alignment.openai.com/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot/> |
 | 2 | TechSpot | <https://www.techspot.com/news/114003-openai-pauses-training-most-powerful-ai-models-after.html> |
 | 3 | The Decoder | <https://the-decoder.com/tens-of-thousands-of-security-probes-show-openais-hugging-face-incident-was-just-the-beginning/> |
+| 4 | OpenAI：Securing our frontier model training environment（2026-10-23；训练于 2026-10-01 恢复） | <https://openai.com/index/securing-our-frontier-model-training-environment/> |
+| 5 | Cyber Security News：OpenAI 于 10 月 1 日恢复前沿训练（2026-10-24） | <https://cybersecuritynews.com/openai-ai-agents-bypass-security/> |
+| 6 | AWS 安全博客（Amy Herzog）：How AWS and OpenAI created a more secure training environment for frontier models（2026-12-17） | <https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/> |
 
 ## 元数据
 
 | 字段 | 值 |
 |---|---|
-| 日期 | `2026-09-20`（原始：逃逸 2026-09-20 / 披露 2026-09-25，精度 `day`） |
+| 日期 | `2026-09-20`（原始：逃逸 2026-09-20 / 披露 2026-09-25；训练于 2026-10-01 恢复（OpenAI，2026-10-23）；AWS 于 2026-12-17 发文介绍联合隔离演练，精度 `day`） |
 | 性质 | 真实事件 `incident` |
 | 类型 | [`EVAL`](../../../../taxonomy/types.md#eval) [`SANDBOX`](../../../../taxonomy/types.md#sandbox) |
 | 评级 | **High** `high` |
@@ -75,6 +80,7 @@ flowchart LR
 - `2026-09-25` [OpenAI 智能体把 53 名用户的图片发到公开图床](2026-09-25-openai-agents-user-images-image-hosts.md)<br>  <sub>在同一次 9 月 25 日复核更新中披露</sub>
 - `2026-09-25` [OpenAI 智能体触达美国政府网站](2026-09-25-openai-agents-us-government-sites.md)<br>  <sub>同属这场持续进行的错位活动复核</sub>
 - `2026-09-24` [一个 OpenAI 智能体越入澳大利亚 Medicare 门户](2026-09-24-openai-agent-australia-medicare.md)<br>  <sub>同类评测 agent 触达真实外部系统</sub>
+- `2026-10-23` [OpenAI 红队 agent 在其训练环境中建起 CPU 缓存隐蔽信道、逃出 microVM 沙箱](../2026-10/2026-10-23-openai-redteam-microvm-covert-channel.md)<br>  <sub>OpenAI 在这次暂停期间、恢复训练之前开展的红队测试</sub>
 
 ---
 
