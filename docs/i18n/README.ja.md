@@ -13,11 +13,11 @@
 </p>
 
 <!-- BEGIN:badges -->
-<p align="center"><img alt="件数" src="https://img.shields.io/badge/%E4%BB%B6%E6%95%B0-483-48545A?style=flat-square"> <img alt="対象月数" src="https://img.shields.io/badge/%E5%AF%BE%E8%B1%A1%E6%9C%88%E6%95%B0-25-48545A?style=flat-square"> <img alt="重大" src="https://img.shields.io/badge/%E9%87%8D%E5%A4%A7-53-88091D?style=flat-square"> <img alt="実害あり" src="https://img.shields.io/badge/%E5%AE%9F%E5%AE%B3%E3%81%82%E3%82%8A-198-B23B40?style=flat-square"> <img alt="一次情報源" src="https://img.shields.io/badge/%E4%B8%80%E6%AC%A1%E6%83%85%E5%A0%B1%E6%BA%90-1213_URL-157A41?style=flat-square"> <img alt="ライセンス" src="https://img.shields.io/badge/%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-CC_BY_4.0-2359A8?style=flat-square"></p>
+<p align="center"><img alt="件数" src="https://img.shields.io/badge/%E4%BB%B6%E6%95%B0-497-48545A?style=flat-square"> <img alt="対象月数" src="https://img.shields.io/badge/%E5%AF%BE%E8%B1%A1%E6%9C%88%E6%95%B0-25-48545A?style=flat-square"> <img alt="重大" src="https://img.shields.io/badge/%E9%87%8D%E5%A4%A7-55-88091D?style=flat-square"> <img alt="実害あり" src="https://img.shields.io/badge/%E5%AE%9F%E5%AE%B3%E3%81%82%E3%82%8A-207-B23B40?style=flat-square"> <img alt="一次情報源" src="https://img.shields.io/badge/%E4%B8%80%E6%AC%A1%E6%83%85%E5%A0%B1%E6%BA%90-1310_URL-157A41?style=flat-square"> <img alt="ライセンス" src="https://img.shields.io/badge/%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-CC_BY_4.0-2359A8?style=flat-square"></p>
 <!-- END:badges -->
 
 <!-- BEGIN:thesis -->
-収録範囲は **2025-01** から **2026-12-10** まで。AI エージェントに関わるセキュリティ事象 483 件を月単位で整理しています（ほかに 2024-12-01 まで遡れる前史 1 件）。各レコードは YAML ヘッダー、攻撃連鎖図、そして**クリックできる一次情報源を必ず 1 つ以上**持つ Markdown ファイルです。483 件のうち、確認された被害者がいるのは **198 件**だけです。
+収録範囲は **2025-01** から **2026-12-16** まで。AI エージェントに関わるセキュリティ事象 497 件を月単位で整理しています（ほかに 2024-12-01 まで遡れる前史 1 件）。各レコードは YAML ヘッダー、攻撃連鎖図、そして**クリックできる一次情報源を必ず 1 つ以上**持つ Markdown ファイルです。497 件のうち、確認された被害者がいるのは **207 件**だけです。
 <!-- END:thesis -->
 
 このアーカイブは、多くの事故リストが混同してしまう一点の区別のために存在します。
@@ -75,11 +75,11 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `8` ★1 | `6` | `6` | `6` | `7` | `11` | `10` ★2 | `15` ★2 | `10` ★1 | `15` | `13` ★3 | `14` |
 
-**2026年**（361 件）
+**2026年**（375 件）
 
 | [01](../../incidents/2026-01/README.md) | [02](../../incidents/2026-02/README.md) | [03](../../incidents/2026-03/README.md) | [04](../../incidents/2026-04/README.md) | [05](../../incidents/2026-05/README.md) | [06](../../incidents/2026-06/README.md) | [07](../../incidents/2026-07/README.md) | [08](../../incidents/2026-08/README.md) | [09](../../incidents/2026-09/README.md) | [10](../../incidents/2026-10/README.md) | [11](../../incidents/2026-11/README.md) | [12](../../incidents/2026-12/README.md) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `32` ★3 | `30` ★7 | `27` ★4 | `82` ★8 | `38` ★4 | `39` ★1 | `17` ★1 |
+| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `32` ★3 | `30` ★7 | `27` ★4 | `82` ★8 | `38` ★4 | `41` ★1 | `29` ★3 |
 
 <sub>`n` = その月の件数、★ = うち `critical` の件数</sub>
 <!-- END:months -->
@@ -143,7 +143,9 @@
 | `2026-10-29` | [Binance、北朝鮮TraderTraitorが社内AIツールを使ってウォレット担当エンジニア2人の端末を掌握し、約63.4億ドルを窃取したと報告](../../incidents/2026-10/2026-10-29-binance-tradertraitor-internal-ai-tool-heist.md)<br><sub>Binance says North Korea's TraderTraitor used an internal AI tool to take over two wallet engineers' computers on the way to a $6.34 billion theft</sub> | `WEAPON` `INFRA` `CRED` | グローバル |
 | `2026-10-29` | [CrowdStrike：中国系のVAPOR PANDAがARTEXエージェントで11日間に200超の組織を攻撃、9組織で侵害後活動を確認。12月までに標的は約60の国・地域の約290組織に拡大](../../incidents/2026-10/2026-10-29-vapor-panda-artex-global-espionage-campaign.md)<br><sub>CrowdStrike: China-nexus VAPOR PANDA used ARTEX agents against 200+ organisations in 11 days, with confirmed post-exploitation at nine; by December the campaign had targeted about 290 organisations in almost 60 countries and territories</sub> | `WEAPON` `CRED` | グローバル |
 | `2026-11-06` | [BabidiGhost：低スキルの攻撃者がDeepSeek上の脱獄Hermesエージェントでフランデレン自治体の住民データと保険会社の顧客DBを窃取](../../incidents/2026-11/2026-11-06-babidighost-jailbroken-agent-flemish-municipalities.md)<br><sub>BabidiGhost: a low-skilled operator's jailbroken Hermes agent on DeepSeek stole residents' data held for Flemish municipalities and an insurer's customer database</sub> | `WEAPON` `EXFIL` `CRED` | 欧州 |
-| `2026-12-09` | [NemesIIS（CVE-2026-142748）：ASP.NETの重大な脆弱性の大規模悪用でARTEXのAIエージェントが侵入後の活動を担い、マシンキーやクラウドの秘密情報を探索、Microsoftとセキュリティ企業4社が報告](../../incidents/2026-12/2026-12-09-nemesiis-artex-agents-aspnet-mass-exploitation.md)<br><sub>NemesIIS (CVE-2026-142748): ARTEX AI agents ran post-exploitation in the mass exploitation of a critical ASP.NET flaw, hunting machine keys and cloud secrets, Microsoft and four security firms report</sub> | `WEAPON` `CRED` | グローバル |
+| `2026-12-02` | [DEUTZのSerDiaアップデーターが乗っ取られ、数百組織の1,000台超の端末に認証情報窃取スクリプトを配信　Microsoftはエージェント型攻撃フレームワーク（ARTEX派生の可能性）の使用を評価、ただし特定フレームワークへの帰属は確度低](../../incidents/2026-12/2026-12-02-deutz-serdia-updater-agentic-framework-credential-theft.md)<br><sub>Hijacked DEUTZ SerDia updater pushes credential stealers to more than 1,000 devices at hundreds of organisations; Microsoft assesses an agentic offensive framework, possibly an ARTEX derivative, with lower confidence in the framework</sub> | `WEAPON` `SUPPLY` `CRED` | 欧州 グローバル |
+| `2026-12-09` | [NemesIIS：中国語を使う攻撃者の露出した作業ファイルから、パッチ公開から1日以内に米政府サーバー数十台へのWebシェル設置が判明　InfraWatchはARTEXの使用をほぼ確実とし、SOCRadarとHudson Rockはツールを確認できず](../../incidents/2026-12/2026-12-09-artex-nemesiis-us-government-servers.md)<br><sub>NemesIIS: a Chinese-speaking operator's exposed files show web shells on dozens of US government servers within a day of the patch; InfraWatch says it almost certainly used ARTEX, SOCRadar and Hudson Rock could not confirm the tool</sub> | `WEAPON` `CRED` | アメリカ |
+| `2026-12-09` | [NemesIIS（CVE-2026-142748）：ASP.NETの重大な脆弱性の大規模悪用でARTEXのAIエージェントが侵入後の活動を担い、マシンキーやクラウドの秘密情報を探索、Microsoftとセキュリティ企業4社が報告](../../incidents/2026-12/2026-12-09-nemesiis-artex-agents-aspnet-mass-exploitation.md)<br><sub>NemesIIS (CVE-2026-142748): ARTEX AI agents ran post-exploitation in the mass exploitation of a critical ASP.NET flaw, hunting machine keys and cloud secrets, Microsoft and four security firms report</sub> | `WEAPON` `CRED` `EXFIL` | グローバル |
 <!-- END:critical -->
 
 ## 何をレコードとするか
@@ -169,9 +171,9 @@
 <!-- BEGIN:quality -->
 |  |  |
 |---|---|
-| 情報源リンク | 1293 件 / ユニーク URL 1213 件 |
+| 情報源リンク | 1391 件 / ユニーク URL 1310 件 |
 | 情報源なしのレコード | **0** — 情報源がなければ収録しない |
-| 評価 A（一次情報源） | 415 件 |
+| 評価 A（一次情報源） | 423 件 |
 | 争いありとしてマーク | 20 件 |
 | 検証回数 | 4 回 |
 <!-- END:quality -->
@@ -187,7 +189,7 @@
 @misc{orca_ai_incident_archive,
   title  = {Orca AI Incident Archive: An open database of real-world AI agent incidents},
   year   = {2026},
-  note   = {483 件、2025-01〜2026-12、うち 198 件に確認された実害},
+  note   = {497 件、2025-01〜2026-12、うち 207 件に確認された実害},
   url    = {https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive}
 }
 ```
@@ -213,4 +215,4 @@
 
 ---
 
-<sub><!-- BEGIN:footer -->ビルド 2026-12-10 · 483 件 · 25 ヶ月<!-- END:footer --></sub> · <sub>構造：[SCHEMA.md](../../SCHEMA.md) · データ：[dist/](../../dist/README.md)</sub>
+<sub><!-- BEGIN:footer -->ビルド 2026-12-16 · 497 件 · 25 ヶ月<!-- END:footer --></sub> · <sub>構造：[SCHEMA.md](../../SCHEMA.md) · データ：[dist/](../../dist/README.md)</sub>

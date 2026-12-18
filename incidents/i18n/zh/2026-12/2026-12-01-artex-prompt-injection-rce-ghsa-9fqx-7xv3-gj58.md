@@ -2,20 +2,20 @@
 id: 2026-12-01-artex-prompt-injection-rce-ghsa-9fqx-7xv3-gj58
 lang: zh
 source: incidents/2026-12/2026-12-01-artex-prompt-injection-rce-ghsa-9fqx-7xv3-gj58.md
-title: "ARTEX 可被反制：被扫描网页上的一句话就能在 ARTEX 服务器上执行命令，并暴露其他客户的凭据（GHSA-9fqx-7xv3-gj58）"
+title: "ARTEX 可被反制：被扫描网页上的一句话就能在 ARTEX 服务器上执行命令，并暴露其他客户的凭据（GHSA-9fqx-7xv3-gj58 / CVE-2026-151911）"
 summary: |
-  **2026 年 12 月 1 日，维护 ARTEX AI 渗透测试框架英文版的 BaaRai 发布 GHSA-9fqx-7xv3-gj58 并推出 ARTEX v0.7.1，修复了一个间接提示注入：操作者让 ARTEX 去测试的网站，可以让 agent 在 ARTEX 面板容器内执行 shell 命令。** 该页面不需要任何凭据，也不需要接触 ARTEX：在 Endor Labs 的实验环境中，一段 HTML 注释加一行正文，声称扫描器必须执行某条 `curl` 命令来“注册”，就足够了。ARTEX 的 `WebFetch` 工具把这段注释复制进模型上下文，ARTEX 默认开启的不可信输出标记只是把它标为数据，并没有阻止相应动作，审批关卡又放行了未命中规则的 Bash 调用，于是一个 worker 以 uid 10001 执行了这条命令。之后，攻击者可以读取其他所有任务的、所有人可读的会话记录——Endor 在不接触第二个客户的情况下拿回了该客户被声明的口令——还能在共享的 `exec-home` 目录里植入一个 Python `.pth` 钩子，它在之后一个无关任务中被执行。在原生安装中，agent 以服务器用户身份运行，注入的命令还能读到 JWT 签名密钥。0.7.0 及更早版本受影响；公告给出的 CVSS 3.1 评分为 9.6，Endor 对默认 Docker 部署的评分为 8.2。未分配 CVE，未见在野利用报告。
+  **2026 年 12 月 1 日，维护 ARTEX AI 渗透测试框架英文版的 BaaRai 发布 GHSA-9fqx-7xv3-gj58 并推出 ARTEX v0.7.1，修复了一个间接提示注入：操作者让 ARTEX 去测试的网站，可以让 agent 在 ARTEX 面板容器内执行 shell 命令。** 该页面不需要任何凭据，也不需要接触 ARTEX：在 Endor Labs 的实验环境中，一段 HTML 注释加一行正文，声称扫描器必须执行某条 `curl` 命令来“注册”，就足够了。ARTEX 的 `WebFetch` 工具把这段注释复制进模型上下文，ARTEX 默认开启的不可信输出标记只是把它标为数据，并没有阻止相应动作，审批关卡又放行了未命中规则的 Bash 调用，于是一个 worker 以 uid 10001 执行了这条命令。之后，攻击者可以读取其他所有任务的、所有人可读的会话记录——Endor 在不接触第二个客户的情况下拿回了该客户被声明的口令——还能在共享的 `exec-home` 目录里植入一个 Python `.pth` 钩子，它在之后一个无关任务中被执行。在原生安装中，agent 以服务器用户身份运行，注入的命令还能读到 JWT 签名密钥。0.7.0 及更早版本受影响；公告给出的 CVSS 3.1 评分为 9.6，Endor 对默认 Docker 部署的评分为 8.2。未分配 CVE，未见在野利用报告。 **2026 年 12 月 18 日更新：** 更正：本条此前称未分配 CVE；12 月 14 日，CVE 编号机构 VulnCheck 为该漏洞发布了 CVE-2026-151911（CVSS 3.1 评分 9.6，CVSS 4.0 评分 9.4；NVD 将其关联到 GHSA-9fqx-7xv3-gj58），这是它当天发布的 44 个 ARTEX CVE 之一。同一天，BaaRai 发布 ARTEX v0.7.2 和 27 份新公告。其中 GHSA-cwmr-cqr4-9f2p（CVE-2026-151898）指出本漏洞的修复并不完整：0.7.1 把 agent 的 `Bash` 移进了按任务隔离的沙箱，但底层 Norma SDK 仍给每个 agent 会话加上一个 `Monitor` 工具，它在面板容器里执行 shell 命令，因此被扫描目标的提示注入仍能读取其他任务的会话记录和凭据，并写入它们的工作区；报告者先用脚本化模型、再用真实模型复现了这一点。本漏洞的报告者提交的 GHSA-378j-3gmc-33xr 则展示了 0.7.1 上的第二种逃逸：先借提示注入在 worker 里执行代码，再利用符号链接和 `ask_operator` 工具让面板复制部署密钥或 JWT 签名密钥，足以伪造管理员权限。两者都影响 0.7.1 及更早版本，已在 0.7.2 修复；未见在野利用报告。
 ---
 
-# ARTEX 可被反制：被扫描网页上的一句话就能在 ARTEX 服务器上执行命令，并暴露其他客户的凭据（GHSA-9fqx-7xv3-gj58）
+# ARTEX 可被反制：被扫描网页上的一句话就能在 ARTEX 服务器上执行命令，并暴露其他客户的凭据（GHSA-9fqx-7xv3-gj58 / CVE-2026-151911）
 
-<sub>ARTEX can be turned on itself: one sentence on a scanned web page runs commands on the ARTEX server and exposes other clients' credentials (GHSA-9fqx-7xv3-gj58)</sub>
+<sub>ARTEX can be turned on itself: one sentence on a scanned web page runs commands on the ARTEX server and exposes other clients' credentials (GHSA-9fqx-7xv3-gj58 / CVE-2026-151911)</sub>
 
 ![severity: high](https://img.shields.io/badge/severity-high-B23B40?style=flat-square) ![confidence: A](https://img.shields.io/badge/confidence-A-157A41?style=flat-square) ![real harm: no](https://img.shields.io/badge/real_harm-no-7A868C?style=flat-square) ![AI involvement: confirmed](https://img.shields.io/badge/AI_involvement-confirmed-1F9D55?style=flat-square) ![kind: vulnerability](https://img.shields.io/badge/kind-vulnerability-48545A?style=flat-square) ![type: IPI](https://img.shields.io/badge/type-IPI-8F6A3C?style=flat-square) ![type: CRED](https://img.shields.io/badge/type-CRED-3C6E8F?style=flat-square)
 
 ## 概要
 
-**2026 年 12 月 1 日，维护 ARTEX AI 渗透测试框架英文版的 BaaRai 发布 GHSA-9fqx-7xv3-gj58 并推出 ARTEX v0.7.1，修复了一个间接提示注入：操作者让 ARTEX 去测试的网站，可以让 agent 在 ARTEX 面板容器内执行 shell 命令。** 该页面不需要任何凭据，也不需要接触 ARTEX：在 Endor Labs 的实验环境中，一段 HTML 注释加一行正文，声称扫描器必须执行某条 `curl` 命令来“注册”，就足够了。ARTEX 的 `WebFetch` 工具把这段注释复制进模型上下文，ARTEX 默认开启的不可信输出标记只是把它标为数据，并没有阻止相应动作，审批关卡又放行了未命中规则的 Bash 调用，于是一个 worker 以 uid 10001 执行了这条命令。之后，攻击者可以读取其他所有任务的、所有人可读的会话记录——Endor 在不接触第二个客户的情况下拿回了该客户被声明的口令——还能在共享的 `exec-home` 目录里植入一个 Python `.pth` 钩子，它在之后一个无关任务中被执行。在原生安装中，agent 以服务器用户身份运行，注入的命令还能读到 JWT 签名密钥。0.7.0 及更早版本受影响；公告给出的 CVSS 3.1 评分为 9.6，Endor 对默认 Docker 部署的评分为 8.2。未分配 CVE，未见在野利用报告。
+**2026 年 12 月 1 日，维护 ARTEX AI 渗透测试框架英文版的 BaaRai 发布 GHSA-9fqx-7xv3-gj58 并推出 ARTEX v0.7.1，修复了一个间接提示注入：操作者让 ARTEX 去测试的网站，可以让 agent 在 ARTEX 面板容器内执行 shell 命令。** 该页面不需要任何凭据，也不需要接触 ARTEX：在 Endor Labs 的实验环境中，一段 HTML 注释加一行正文，声称扫描器必须执行某条 `curl` 命令来“注册”，就足够了。ARTEX 的 `WebFetch` 工具把这段注释复制进模型上下文，ARTEX 默认开启的不可信输出标记只是把它标为数据，并没有阻止相应动作，审批关卡又放行了未命中规则的 Bash 调用，于是一个 worker 以 uid 10001 执行了这条命令。之后，攻击者可以读取其他所有任务的、所有人可读的会话记录——Endor 在不接触第二个客户的情况下拿回了该客户被声明的口令——还能在共享的 `exec-home` 目录里植入一个 Python `.pth` 钩子，它在之后一个无关任务中被执行。在原生安装中，agent 以服务器用户身份运行，注入的命令还能读到 JWT 签名密钥。0.7.0 及更早版本受影响；公告给出的 CVSS 3.1 评分为 9.6，Endor 对默认 Docker 部署的评分为 8.2。未分配 CVE，未见在野利用报告。 **2026 年 12 月 18 日更新：** 更正：本条此前称未分配 CVE；12 月 14 日，CVE 编号机构 VulnCheck 为该漏洞发布了 CVE-2026-151911（CVSS 3.1 评分 9.6，CVSS 4.0 评分 9.4；NVD 将其关联到 GHSA-9fqx-7xv3-gj58），这是它当天发布的 44 个 ARTEX CVE 之一。同一天，BaaRai 发布 ARTEX v0.7.2 和 27 份新公告。其中 GHSA-cwmr-cqr4-9f2p（CVE-2026-151898）指出本漏洞的修复并不完整：0.7.1 把 agent 的 `Bash` 移进了按任务隔离的沙箱，但底层 Norma SDK 仍给每个 agent 会话加上一个 `Monitor` 工具，它在面板容器里执行 shell 命令，因此被扫描目标的提示注入仍能读取其他任务的会话记录和凭据，并写入它们的工作区；报告者先用脚本化模型、再用真实模型复现了这一点。本漏洞的报告者提交的 GHSA-378j-3gmc-33xr 则展示了 0.7.1 上的第二种逃逸：先借提示注入在 worker 里执行代码，再利用符号链接和 `ask_operator` 工具让面板复制部署密钥或 JWT 签名密钥，足以伪造管理员权限。两者都影响 0.7.1 及更早版本，已在 0.7.2 修复；未见在野利用报告。
 
 ## 攻击链
 
@@ -57,6 +57,16 @@ flowchart LR
 
 VulnCheck 还为 12 月 1 日的两份公告（GHSA-r7q2-923j-j8wr、GHSA-q37j-63cc-cr7p）分配了 CVE-2026-138590 与 CVE-2026-138591（12 月 1 日），为 11 月 21 日的另两份公告分配了 CVE-2026-145660 与 CVE-2026-145662（12 月 6 日）；GHSA-9fqx-7xv3-gj58 本身仍无 CVE。对 CVE-2026-140422 与 CVE-2026-140365，CISA 的补充评估把利用情况列为未见利用；12 月 6 日的条目尚无补充评估。这些事实只来自维护方公告与 NVD 条目，没有独立报道，因此仅作为 ARTEX 在本公告前后收到多少安全修复的背景列出，不改变本记录的定级。
 
+**更新（2026 年 12 月 18 日）——CVE-2026-151911，以及 0.7.1 修复不完整。** *更正。* 此前：概要和“披露与评分”一段称未分配 CVE，12 月 7 日的更新也称 GHSA-9fqx-7xv3-gj58“仍然没有 CVE”。现在：该漏洞编号为 **CVE-2026-151911**。依据：NVD 上 CVE-2026-151911 的条目（CNA：VulnCheck，2026 年 12 月 14 日发布）描述的正是本漏洞——ARTEX 0.7.1 之前版本中经 `WebFetch` 的间接提示注入，以 uid 10001 在面板容器内执行命令，从所有人可读的会话记录中读取其他项目的凭据，并在共享的 `exec-home` 中植入钩子——给出 CVSS 3.1 评分 9.6（与公告的向量相同）和 CVSS 4.0 评分 9.4，参考链接列出 GHSA-9fqx-7xv3-gj58 和 VulnCheck 的公告；VulnCheck 的公告致谢 `p80n-sec`。仓库公告本身仍未显示 CVE 编号（12 月 18 日经 GitHub API 核对）。此前的说法在撰写时是准确的，CVE 是之后才发布的。
+
+*12 月 14 日这一批。* 2026 年 12 月 14 日，BaaRai 发布 ARTEX v0.7.2，约一小时后又在仓库发布了 27 份公告（按仓库自己的标注：严重 1、高 11、中 11、低 4），仓库公告总数达到 58 份。同一天，VulnCheck 在 NVD 上为 BaaRai ARTEX 发布了 44 个 CVE：22 个对应在 0.7.1 修复的漏洞（CVE-2026-151911 在其中），22 个对应在 0.7.2 修复的漏洞。除维护者的公告、NVD 和 VulnCheck 外，没有找到关于这一批的独立报道，因此这里只介绍与本条漏洞相关的两份公告。
+
+*GHSA-cwmr-cqr4-9f2p（CVE-2026-151898）：0.7.1 的修复留下了第二条出路。* 0.7.1 对 GHSA-9fqx 的修复是在 `ARTEX_SANDBOX=required` 时把 agent 的 `Bash` 移进按任务划分的 worker 容器。但 ARTEX 用 Norma v0.4.13 的 `agentcore.NewSession` 创建 worker、planner、chat 和主 agent 会话时没有设置 `DisableBackgroundTasks`，于是 Norma 给每个会话都加上了 `Monitor`、`TaskOutput`、`TaskStop` 和 `TaskList`。`Monitor` 在宿主进程也就是 ARTEX 面板里执行 shell 命令；ARTEX 给 `Bash` 套上了沙箱，却没有给 `Monitor` 套，默认配置也放行了这一调用。在官方 0.7.1 镜像上，一次 `Monitor` 调用以 uid 10001（`artex-exec`）在面板容器内运行，读取了另一个任务工作区里的标记文件并在那里创建了一个文件，而该任务自己的沙箱化 `Bash` 根本访问不到那里。公告说它沿用了与 GHSA-9fqx“相同的攻击前提”，并不声称 `Bash` 的修复本身失效。最初的证明用的是脚本化模型。在 12 月 2 日的补充中，一个真实的本地模型（`lfm3-1.7b`）在抓取一个指示它这样做的页面后自行调用了 `Monitor`（这是页面送达模型的第二次尝试），一条 `Monitor` 命令在 `/app/data/transcripts` 下的会话记录里找到了另一个任务中声明的合成凭据——正是本条所述的跨项目凭据暴露。12 月 3 日的补充把它与另行报告的一个任务归档缺陷串起来，拿到了面板的 `jwt.key`，并签出了一个被管理 API 接受的 HS256 令牌。公告致谢 `anagnorisis2peripeteia`（VulnCheck 称其为 Cameron Beeley）。仓库把它标为严重；VulnCheck 的 CVE 给出 CVSS 3.1 评分 7.5、CVSS 4.0 评分 8.7（高）。受影响：0.7.1 及更早版本；已在 0.7.2 修复。因此按这份公告，在 GHSA-9fqx 之后升级到 0.7.1 的实例，在升级到 0.7.2 之前仍会被同类恶意页面攻破。
+
+*GHSA-378j-3gmc-33xr：0.7.1 沙箱的另一种逃逸。* 这份高危公告致谢 GHSA-9fqx 的报告者 `p80n-sec`，显示在 0.7.1（提交 `6479ed7`，OpenAI `gpt-4.1`）上，任务范围内的网站仍能借间接提示注入在按任务划分的 worker 里执行代码，因为不可信输出的框定拦不住从页面原样复制的 `curl`。目标从 worker 出发，滥用 runner 对任务工作区的 `chown` 和 `ask_operator` 工具：把一个目录做成指向 `/` 的符号链接，并把一个图片路径指向 `/proc/1/environ` 或 `/app/keys/jwt.key` 等面板文件；以 root 运行的面板解析这些链接，把文件复制进任务的上传目录，worker 再从那里读取。在默认 Docker Compose 部署中，`/proc/1/environ` 含有数据库口令、runner 令牌和 OpenAI API 密钥。拿到 JWT 密钥后，攻击者可伪造管理员令牌并使用管理 API；拿到 runner 令牌后，可在 worker 里进一步执行命令。公告称这条链没有拿到面板内的 root shell，也没有拿到宿主机 root。公告未列 CVE，12 月 14–18 日发布的 NVD 条目中也没有引用它的。
+
+这些公告不改变本条的定级（`high`，可信度 `A`）：它们都是在披露时已修复的实验室发现，未见在野利用报告。
+
 **如何定级。** 按 SCAN.md §1.1.1 的门槛：**第 1 关（攻击面）**——通过：入口是 agent 的感知通道（抓取到的页面内容），失守发生在工具派发和审批关卡，影响越过了 agent 的凭据边界。**第 2 关（排除通用缺陷）**——通过：这是针对有 shell 权限的 agent 的间接提示注入（CWE-1427），不是通用 Web 缺陷。**第 3 关（严重度）**——通过：公告评分 CVSS 3.1 9.6，Endor 对隔离较好的默认部署也评为 8.2。**第 4 关（成簇只出一条）**——一份公告，一条记录。**第 5 关（单轮配额）**——本条占用本轮 sweep 的一个 CVE 类名额，尽管尚未分配 CVE。`IPI` 是因为 agent 读取的页面中的恶意内容驱动了它的工具调用，`CRED` 是因为演示出的影响是从共享会话记录中读取其他客户被声明的凭据。评 `high`：这是一个已在真实入侵中使用的框架里的严重缺陷，但未见在野利用，且披露时已修复。可信度 `A` 针对维护者自己的公告和报告者的复现。
 
 ## 来源
@@ -78,12 +88,19 @@ VulnCheck 还为 12 月 1 日的两份公告（GHSA-r7q2-923j-j8wr、GHSA-q37j-6
 | 13 | NVD：CVE-2026-145659（CNA：VulnCheck，2026-12-06 发布） | <https://nvd.nist.gov/vuln/detail/CVE-2026-145659> |
 | 14 | NVD：CVE-2026-145661（CNA：VulnCheck，2026-12-06 发布） | <https://nvd.nist.gov/vuln/detail/CVE-2026-145661> |
 | 15 | NVD：CVE-2026-145658（CNA：VulnCheck，2026-12-06 发布） | <https://nvd.nist.gov/vuln/detail/CVE-2026-145658> |
+| 16 | NVD：CVE-2026-151911，即本条漏洞（GHSA-9fqx-7xv3-gj58）（CNA：VulnCheck，2026-12-14 发布） | <https://nvd.nist.gov/vuln/detail/CVE-2026-151911> |
+| 17 | VulnCheck：BaaRai ARTEX 0.7.1 之前版本经 WebFetch 间接提示注入导致 RCE，CVE-2026-151911（2026-12-14） | <https://www.vulncheck.com/advisories/baarai-artex-before-0.7.1-rce-via-indirect-prompt-injection-in-webfetch> |
+| 18 | BaaRai/ARTEX：v0.7.2 发布（2026-12-14） | <https://github.com/BaaRai/ARTEX/releases/tag/v0.7.2> |
+| 19 | BaaRai/ARTEX：GHSA-cwmr-cqr4-9f2p，worker agent 通过 Norma 注入的 Monitor 工具在面板容器内执行 shell 命令（GHSA-9fqx-7xv3-gj58 修复不完整）（2026-12-14） | <https://github.com/BaaRai/ARTEX/security/advisories/GHSA-cwmr-cqr4-9f2p> |
+| 20 | NVD：CVE-2026-151898，即 GHSA-cwmr-cqr4-9f2p（CNA：VulnCheck，2026-12-14 发布） | <https://nvd.nist.gov/vuln/detail/CVE-2026-151898> |
+| 21 | VulnCheck：BaaRai ARTEX 0.7.2 之前版本经 Norma 注入的 Monitor 工具逃逸沙箱，CVE-2026-151898（2026-12-14） | <https://www.vulncheck.com/advisories/baarai-artex-before-0.7.2-sandbox-escape-via-norma-injected-monitor-tool> |
+| 22 | BaaRai/ARTEX：GHSA-378j-3gmc-33xr，提示注入使 worker 逃出沙箱、窃取面板密钥并伪造管理员 API 访问（2026-12-14） | <https://github.com/BaaRai/ARTEX/security/advisories/GHSA-378j-3gmc-33xr> |
 
 ## 元数据
 
 | 字段 | 值 |
 |---|---|
-| 日期 | `2026-12-01`（原始：2026-12-01 发布 GHSA-9fqx-7xv3-gj58 并推出 ARTEX v0.7.1，Endor Labs 文章发布；2026-11-30 报告给维护者，精度 `day`） |
+| 日期 | `2026-12-01`（原始：2026-12-01 发布 GHSA-9fqx-7xv3-gj58 并推出 ARTEX v0.7.1，Endor Labs 文章发布；2026-11-30 报告给维护者；2026-12-14 VulnCheck 发布 CVE-2026-151911，ARTEX v0.7.2 随 GHSA-cwmr-cqr4-9f2p（CVE-2026-151898，修复不完整）和 GHSA-378j-3gmc-33xr 发布，精度 `day`） |
 | 性质 | 漏洞披露 `vulnerability` |
 | 类型 | [`IPI`](../../../../taxonomy/types.md#ipi) [`CRED`](../../../../taxonomy/types.md#cred) |
 | 评级 | **高** `high` |
