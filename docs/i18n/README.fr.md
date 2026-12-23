@@ -13,11 +13,11 @@
 </p>
 
 <!-- BEGIN:badges -->
-<p align="center"><img alt="entrées" src="https://img.shields.io/badge/entr%C3%A9es-497-48545A?style=flat-square"> <img alt="mois" src="https://img.shields.io/badge/mois-25-48545A?style=flat-square"> <img alt="critiques" src="https://img.shields.io/badge/critiques-55-88091D?style=flat-square"> <img alt="préjudice réel" src="https://img.shields.io/badge/pr%C3%A9judice_r%C3%A9el-207-B23B40?style=flat-square"> <img alt="sources primaires" src="https://img.shields.io/badge/sources_primaires-1310_URL-157A41?style=flat-square"> <img alt="licence" src="https://img.shields.io/badge/licence-CC_BY_4.0-2359A8?style=flat-square"></p>
+<p align="center"><img alt="entrées" src="https://img.shields.io/badge/entr%C3%A9es-512-48545A?style=flat-square"> <img alt="mois" src="https://img.shields.io/badge/mois-25-48545A?style=flat-square"> <img alt="critiques" src="https://img.shields.io/badge/critiques-59-88091D?style=flat-square"> <img alt="préjudice réel" src="https://img.shields.io/badge/pr%C3%A9judice_r%C3%A9el-218-B23B40?style=flat-square"> <img alt="sources primaires" src="https://img.shields.io/badge/sources_primaires-1454_URL-157A41?style=flat-square"> <img alt="licence" src="https://img.shields.io/badge/licence-CC_BY_4.0-2359A8?style=flat-square"></p>
 <!-- END:badges -->
 
 <!-- BEGIN:thesis -->
-La couverture va de **2025-01** à **2026-12-16** — 497 entrées d'événements de sécurité liés aux agents IA, mois par mois, plus un précurseur remontant à 2024-12-01. Chaque entrée est un fichier Markdown unique avec un en-tête YAML, un schéma de chaîne d'attaque et **au moins une source primaire cliquable**. Sur ces 497 entrées, seules **207 ont une victime confirmée**.
+La couverture va de **2025-01** à **2026-12-22** — 512 entrées d'événements de sécurité liés aux agents IA, mois par mois, plus un précurseur remontant à 2024-12-01. Chaque entrée est un fichier Markdown unique avec un en-tête YAML, un schéma de chaîne d'attaque et **au moins une source primaire cliquable**. Sur ces 512 entrées, seules **218 ont une victime confirmée**.
 <!-- END:thesis -->
 
 Cette archive repose sur une distinction que la plupart des listes d'incidents aplatissent :
@@ -75,11 +75,11 @@ Chaque entrée répond d'abord à trois questions — y a-t-il eu une victime co
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `8` ★1 | `6` | `6` | `6` | `7` | `11` | `10` ★2 | `15` ★2 | `10` ★1 | `15` | `13` ★3 | `14` |
 
-**2026** (375 entrées)
+**2026** (390 entrées)
 
 | [01](../../incidents/2026-01/README.md) | [02](../../incidents/2026-02/README.md) | [03](../../incidents/2026-03/README.md) | [04](../../incidents/2026-04/README.md) | [05](../../incidents/2026-05/README.md) | [06](../../incidents/2026-06/README.md) | [07](../../incidents/2026-07/README.md) | [08](../../incidents/2026-08/README.md) | [09](../../incidents/2026-09/README.md) | [10](../../incidents/2026-10/README.md) | [11](../../incidents/2026-11/README.md) | [12](../../incidents/2026-12/README.md) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `32` ★3 | `30` ★7 | `27` ★4 | `82` ★8 | `38` ★4 | `41` ★1 | `29` ★3 |
+| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `32` ★3 | `30` ★7 | `30` ★5 | `82` ★8 | `38` ★4 | `44` ★2 | `38` ★5 |
 
 <sub>`n` = entrées du mois, ★ = dont `critical`</sub>
 <!-- END:months -->
@@ -130,6 +130,7 @@ L'un de ces trois déclencheurs suffit : ① des dommages **confirmés** touchan
 | `2026-08-06` | [Le RCE non authentifié de Langflow ajouté au KEV de la CISA](../../incidents/2026-08/2026-08-06-langflow-rce-cisa-kev.md)<br><sub>Unauthenticated Langflow RCE added to CISA KEV</sub> | `INFRA` | Mondial |
 | `2026-08-26` | [Trail of Bits : les VM ne contiendront pas les agents dotés de capacités cyber](../../incidents/2026-08/2026-08-26-trailofbits-vm-cannot-contain-networked-agents.md)<br><sub>Trail of Bits: VMs won't contain cyber-capable agents</sub> | `EVAL` `SANDBOX` | Mondial |
 | `2026-08-28` | [Début de la campagne d'essaim d'agents IA contre PaperCut](../../incidents/2026-08/2026-08-28-papercut-agent-swarm-campaign-begins.md)<br><sub>PaperCut AI agent swarm campaign begins</sub> | `WEAPON` | Mondial |
+| `2026-08-31` | [La police de Séoul interpelle sept personnes pour le piratage et l'extorsion d'environ 90 organisations sud-coréennes ; une soixantaine ont été compromises en 44 jours après le passage du meneur présumé à ARTEX et à un agent de codage](../../incidents/2026-08/2026-08-31-seoul-police-artex-90-organisations-extortion.md)<br><sub>Seoul police arrest seven over the hacking and extortion of about 90 South Korean organisations; some 60 were breached in 44 days after the alleged ringleader turned to ARTEX and a coding agent</sub> | `WEAPON` `EXFIL` | Corée du Sud |
 | `2026-09-01` | [GitSpawn : un .git/config malveillant exécute du code attaquant dans 7 agents de code avant même tout contact avec le modèle](../../incidents/2026-09/2026-09-01-gitspawn-git-config-pre-model-rce.md)<br><sub>GitSpawn: a malicious .git/config runs attacker code in 7 coding agents before the model is ever contacted</sub> | `SUPPLY` `SANDBOX` | Mondial |
 | `2026-09-02` | [Langflow CVE-2026-0768 : la 12e faille de Langflow exploitée en conditions réelles cette année](../../incidents/2026-09/2026-09-02-langflow-jin-di-ye-li.md)<br><sub>Langflow CVE-2026-0768: the 12th Langflow flaw exploited in the wild this year</sub> | `INFRA` `CRED` | Mondial |
 | `2026-09-10` | [Rapport de renseignement sur les menaces de septembre d'Anthropic](../../incidents/2026-09/2026-09-10-anthropic-september-threat-report.md)<br><sub>Anthropic September threat intelligence report</sub> | `WEAPON` | Mondial |
@@ -143,9 +144,12 @@ L'un de ces trois déclencheurs suffit : ① des dommages **confirmés** touchan
 | `2026-10-29` | [Binance affirme que TraderTraitor (Corée du Nord) a utilisé un outil d'IA interne pour prendre le contrôle des ordinateurs de deux ingénieurs wallet avant un vol de 6,34 milliards de dollars](../../incidents/2026-10/2026-10-29-binance-tradertraitor-internal-ai-tool-heist.md)<br><sub>Binance says North Korea's TraderTraitor used an internal AI tool to take over two wallet engineers' computers on the way to a $6.34 billion theft</sub> | `WEAPON` `INFRA` `CRED` | Mondial |
 | `2026-10-29` | [CrowdStrike : le groupe lié à la Chine VAPOR PANDA a visé plus de 200 organisations en 11 jours avec des agents ARTEX, avec post-exploitation confirmée chez neuf ; en décembre, la campagne visait environ 290 organisations dans près de 60 pays et territoires](../../incidents/2026-10/2026-10-29-vapor-panda-artex-global-espionage-campaign.md)<br><sub>CrowdStrike: China-nexus VAPOR PANDA used ARTEX agents against 200+ organisations in 11 days, with confirmed post-exploitation at nine; by December the campaign had targeted about 290 organisations in almost 60 countries and territories</sub> | `WEAPON` `CRED` | Mondial |
 | `2026-11-06` | [BabidiGhost : un opérateur peu qualifié vole, avec un agent Hermes jailbreaké sur DeepSeek, des données d'habitants de communes flamandes et la base clients d'un assureur](../../incidents/2026-11/2026-11-06-babidighost-jailbroken-agent-flemish-municipalities.md)<br><sub>BabidiGhost: a low-skilled operator's jailbroken Hermes agent on DeepSeek stole residents' data held for Flemish municipalities and an insurer's customer database</sub> | `WEAPON` `EXFIL` `CRED` | Europe |
+| `2026-11-29` | [Le sud-coréen NHN Cloud est piraté et les données d'environ 6 millions de membres de NHN Payco fuitent, ainsi que celles d'autres clients ; une console ARTEX a été vue sur une adresse IP liée à l'attaque, mais son utilisation n'est pas confirmée](../../incidents/2026-11/2026-11-29-nhn-cloud-payco-breach-artex-console.md)<br><sub>South Korea's NHN Cloud is breached and data of about 6 million NHN Payco members leaks, along with data of other customers; an ARTEX console was seen on an IP address linked to the attack, but its use is unconfirmed</sub> | `WEAPON` `EXFIL` | Corée du Sud |
 | `2026-12-02` | [Le programme de mise à jour de SerDia de DEUTZ, détourné, pousse des voleurs d'identifiants vers plus de 1 000 appareils dans des centaines d'organisations ; Microsoft estime qu'un framework offensif agentique, peut-être dérivé d'ARTEX, a été utilisé, avec une confiance moindre sur le framework précis](../../incidents/2026-12/2026-12-02-deutz-serdia-updater-agentic-framework-credential-theft.md)<br><sub>Hijacked DEUTZ SerDia updater pushes credential stealers to more than 1,000 devices at hundreds of organisations; Microsoft assesses an agentic offensive framework, possibly an ARTEX derivative, with lower confidence in the framework</sub> | `WEAPON` `SUPPLY` `CRED` | Europe Mondial |
 | `2026-12-09` | [NemesIIS : les fichiers exposés d'un opérateur sinophone montrent des web shells sur des dizaines de serveurs du gouvernement américain moins d'un jour après le correctif ; InfraWatch juge presque certain l'usage d'ARTEX, SOCRadar et Hudson Rock n'ont pas pu confirmer l'outil](../../incidents/2026-12/2026-12-09-artex-nemesiis-us-government-servers.md)<br><sub>NemesIIS: a Chinese-speaking operator's exposed files show web shells on dozens of US government servers within a day of the patch; InfraWatch says it almost certainly used ARTEX, SOCRadar and Hudson Rock could not confirm the tool</sub> | `WEAPON` `CRED` | États-Unis |
 | `2026-12-09` | [NemesIIS (CVE-2026-142748) : des agents IA ARTEX ont mené la post-exploitation lors de l'exploitation massive d'une faille critique d'ASP.NET, à la recherche de clés machine et de secrets cloud, selon Microsoft et quatre sociétés de sécurité](../../incidents/2026-12/2026-12-09-nemesiis-artex-agents-aspnet-mass-exploitation.md)<br><sub>NemesIIS (CVE-2026-142748): ARTEX AI agents ran post-exploitation in the mass exploitation of a critical ASP.NET flaw, hunting machine keys and cloud secrets, Microsoft and four security firms report</sub> | `WEAPON` `CRED` `EXFIL` | Mondial |
+| `2026-12-09` | [Zscaler : un acteur sinophone a lancé des agents Cairn sous DeepSeek-Flash-Cyber contre plus de 50 organisations, surtout à Taïwan et en Asie du Sud-Est, et en a compromis plusieurs, dont des systèmes gouvernementaux](../../incidents/2026-12/2026-12-09-zscaler-cairn-deepseek-taiwan-southeast-asia.md)<br><sub>Zscaler: a Chinese-speaking actor ran Cairn agents on DeepSeek-Flash-Cyber against more than 50 organisations, mainly in Taiwan and Southeast Asia, and breached several, including government systems</sub> | `WEAPON` `EXFIL` | Taïwan Asie du Sud-Est Mondial |
+| `2026-12-17` | [Ivanti met hors ligne tout son cloud ITSM après une attaque automatisée qu'il attribue à des outils d'IA, dont ARTEX ; Storm-3429 a utilisé les identifiants clients qui y étaient stockés pour entrer dans des locataires Microsoft Entra et lire des boîtes aux lettres](../../incidents/2026-12/2026-12-17-ivanti-itsm-storm-3429-artex-entra-credentials.md)<br><sub>Ivanti takes its whole ITSM cloud offline after an automated attack it attributes to AI tooling including ARTEX; Storm-3429 used the customer credentials stored there to enter Microsoft Entra tenants and read mailboxes</sub> | `WEAPON` `CRED` `EXFIL` | Mondial |
 <!-- END:critical -->
 
 ## Qu'est-ce qui compte comme entrée
@@ -171,10 +175,10 @@ Critères complets : [docs/scope.md](../../docs/scope.md).
 <!-- BEGIN:quality -->
 |  |  |
 |---|---|
-| Liens sources | 1391 liens sur 1310 URL uniques |
+| Liens sources | 1537 liens sur 1454 URL uniques |
 | Entrées sans source | **0** — pas de source, pas d'entrée |
-| Grade A (source primaire) | 423 |
-| Marquées comme contestées | 20 |
+| Grade A (source primaire) | 432 |
+| Marquées comme contestées | 22 |
 | Cycles de vérification | 4 |
 <!-- END:quality -->
 
@@ -189,7 +193,7 @@ Ces quatre tours ont supprimé deux entrées fabriquées, corrigé le « domaine
 @misc{orca_ai_incident_archive,
   title  = {Orca AI Incident Archive: An open database of real-world AI agent incidents},
   year   = {2026},
-  note   = {497 entrées, de 2025-01 à 2026-12 ; 207 avec préjudice réel confirmé},
+  note   = {512 entrées, de 2025-01 à 2026-12 ; 218 avec préjudice réel confirmé},
   url    = {https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive}
 }
 ```
@@ -215,4 +219,4 @@ Cette archive ne consigne que des **événements rendus publics**. Elle ne conti
 
 ---
 
-<sub><!-- BEGIN:footer -->Généré le 2026-12-16 · 497 entrées · 25 mois<!-- END:footer --></sub> · <sub>Structure : [SCHEMA.md](../../SCHEMA.md) · Données : [dist/](../../dist/README.md)</sub>
+<sub><!-- BEGIN:footer -->Généré le 2026-12-22 · 512 entrées · 25 mois<!-- END:footer --></sub> · <sub>Structure : [SCHEMA.md](../../SCHEMA.md) · Données : [dist/](../../dist/README.md)</sub>

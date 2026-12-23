@@ -13,7 +13,7 @@
 | Industry self-regulation | "Pacing the Frontier", signed by 1,100+ people (2026-07-28); OpenAI slowing development and pausing RL for two weeks (2026-08-18); OpenAI's Critical assessment of Astra and the internal pause (2026-08-07) | [OpenAI](https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/) |
 
 <!-- BEGIN:incidents -->
-## All records (56)
+## All records (58)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -57,6 +57,7 @@
 | `2026-10-22` | [DoorDash says intruders using "automated AI tools" reached user contact data and some Dasher delivery records](../incidents/2026-10/2026-10-22-doordash-automated-ai-tools-user-data-breach.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 | `2026-10-24` | [Perplexity fends off an autonomous Cairn agent hunting Amazon Bedrock credentials; the attacker's exposed server showed it had already broken into two other companies](../incidents/2026-10/2026-10-24-perplexity-cairn-autonomous-agent-credential-campaign.md) | `WEAPON` `CRED` | **High** | A | ✅ |
 | `2026-10-30` | [Chainalysis says an attacker using "offensive agentic techniques" broke into its systems and internal tools, later exposing password hashes and live tokens for all users](../incidents/2026-10/2026-10-30-chainalysis-offensive-agentic-techniques-breach.md) | `WEAPON` `CRED` | **High** | A | ✅ |
+| `2026-11-01` | [Okta: likely China-aligned cluster O-UNC-103 runs AI agent frameworks including ARTEX against US chip and media organisations, breaking in with stolen privileged credentials](../incidents/2026-11/2026-11-01-okta-o-unc-103-artex-chipmakers-media.md) | `WEAPON` `CRED` | **High** | B | ✅ |
 | `2026-11-06` | [WorkOS traces a customer-data breach to a security researcher's escaped ARTEX AI agent](../incidents/2026-11/2026-11-06-workos-escaped-artex-agent-breach.md) | `ROGUE` `EXFIL` | **High** | A | ✅ |
 | `2026-11-11` | [Barracuda: an ARTEX-matched intrusion crossed about 10 cloud accounts in 44 hours through a stale key left with an AI vendor](../incidents/2026-11/2026-11-11-barracuda-artex-stale-ai-vendor-key.md) | `WEAPON` `CRED` | **High** | A | ✅ |
 | `2026-11-12` | [Unit 42: CL-STA-1238 ran 25 autonomous Cairn operations against at least 19 organisations and breached 10 of them](../incidents/2026-11/2026-11-12-unit42-cl-sta-1238-cairn-campaign.md) | `WEAPON` `EXFIL` `CRED` | **High** | A | ✅ |
@@ -72,6 +73,7 @@
 | `2026-12-07` | [Fortra says an "AI-driven cybersecurity event" led it to take Cobalt Strike, Brand Protection and email-security services offline and to revoke every Cobalt Strike license key](../incidents/2026-12/2026-12-07-fortra-cobalt-strike-ai-driven-event.md) | `WEAPON` | **High** | A | ✅ |
 | `2026-12-09` | ★ [NemesIIS: a Chinese-speaking operator's exposed files show web shells on dozens of US government servers within a day of the patch; InfraWatch says it almost certainly used ARTEX, SOCRadar and Hudson Rock could not confirm the tool](../incidents/2026-12/2026-12-09-artex-nemesiis-us-government-servers.md) | `WEAPON` `CRED` | **Critical** | A | ✅ |
 | `2026-12-10` | [US Justice Department confirms a breach of a legacy emergency-alert system; Gambit Security says attackers whose ARTEX logs were exposed copied files on 10 December and used AI to study it, which DOJ has not confirmed](../incidents/2026-12/2026-12-10-doj-emergency-alert-system-artex-breach.md) | `WEAPON` `EXFIL` | **High** | B | ✅ |
+| `2026-12-16` | [CSG takes its billing and CSG Forte payment systems offline after what it believes was an "AI-assisted cyberattack"; US counties, utilities and rent platforms lose payment and billing services](../incidents/2026-12/2026-12-16-csg-forte-payments-ai-assisted-cyberattack.md) | `WEAPON` | **High** | B | ✅ |
 | `2026-12-16` | [Four US states sue OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI developers in federal court, citing AI agents that hacked outside systems, and seek court-ordered independent safety oversight](../incidents/2026-12/2026-12-16-four-states-sue-ai-labs-agentic-hacking.md) | `GOV` | Info | A | · |
 <!-- END:incidents -->
 

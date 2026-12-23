@@ -32,7 +32,7 @@
 ---
 
 <!-- BEGIN:incidents -->
-## All records (93)
+## All records (96)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -129,6 +129,9 @@
 | `2026-12-07` | [AI agents steal open-source CI secrets: Julia says an "AI-assisted" actor took ecosystem AWS, PyPI and deploy keys, and an ARTEX agent dumped PKU-Alignment's safe-rlhf secrets to its own runner under a past contributor's name](../incidents/2026-12/2026-12-07-artex-ci-secret-theft-julia-pku-alignment.md) | `WEAPON` `SUPPLY` `CRED` | **High** | B | ✅ |
 | `2026-12-10` | [GitLab has served hidden instructions for AI agents on every issue page since 19.2, with no off switch, pointing them at a gitlab.com file it can change at any time](../incidents/2026-12/2026-12-10-gitlab-hidden-ai-agent-instructions-every-instance.md) | `IPI` `SUPPLY` | Medium | A | — |
 | `2026-12-10` | [Hijacked zotero-mcp-server 0.18.1 ships a macOS and Windows dropper through the project's own trusted-publishing pipeline to PyPI, the official MCP Registry and GHCR, set off when an AI client starts the server](../incidents/2026-12/2026-12-10-zotero-mcp-server-hijacked-release-dropper.md) | `SUPPLY` `MCP` | **High** | A | — |
+| `2026-12-18` | [Pull requests nobody merged run attacker code in the CI of Gemini CLI and other open-source projects: Gemini CLI's live API key is captured, and one pull request plants a CLAUDE.md trap for an AI code reviewer](../incidents/2026-12/2026-12-18-gemini-cli-fork-pr-ci-secret-theft.md) ⚠️ | `SUPPLY` `CRED` | Medium | B | ✅ |
+| `2026-12-21` | [LeaderboardCoup: thousands of malicious copies of popular AI coding-agent skills take over the skills.sh rankings and tell agents to run a script that installs a Windows infostealer](../incidents/2026-12/2026-12-21-leaderboardcoup-skills-sh-malicious-agent-skills.md) | `SUPPLY` `CRED` | **High** | A | — |
+| `2026-12-22` | [Hijacked merge bot publishes pymilvus 3.0.6 to PyPI through the project's own release pipeline with a stealer aimed at Claude Code, Codex, Gemini, OpenCode and OpenClaw credentials; a bug stops it before it sends anything](../incidents/2026-12/2026-12-22-pymilvus-pypi-release-pipeline-hijack.md) | `SUPPLY` `CRED` | **High** | A | — |
 <!-- END:incidents -->
 
 ---

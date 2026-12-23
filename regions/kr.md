@@ -14,13 +14,16 @@
 | AI privacy | reports in 2026-05 that Gemini and ChatGPT reproduced real phone numbers and addresses without consent | [BigGo](https://finance.biggo.com/news/8qihJZ4B6tLPsnrZRDKo) |
 
 <!-- BEGIN:incidents -->
-## All records (3)
+## All records (6)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
 | `2025-04-01` | [DeepSeek pulled from app stores in South Korea](../incidents/2025-04/2025-04-01-deepseek-han-guo-jia.md) | `GOV` | Info | A | · |
 | `2026-02-01` | [Naver, Kakao and Karrot ban OpenClaw company-wide](../incidents/2026-02/2026-02-01-naver-kakao-karrot-openclaw.md) | `GOV` | Info | A | · |
+| `2026-08-31` | ★ [Seoul police arrest seven over the hacking and extortion of about 90 South Korean organisations; some 60 were breached in 44 days after the alleged ringleader turned to ARTEX and a coding agent](../incidents/2026-08/2026-08-31-seoul-police-artex-90-organisations-extortion.md) | `WEAPON` `EXFIL` | **Critical** | A | ✅ |
 | `2026-10-06` | ★ [An open-source agentic pen-test tool (ARTEX) is tied to breaches at seven South Korean banks](../incidents/2026-10/2026-10-06-artex-ai-south-korea-banks.md) | `WEAPON` `EXFIL` | **Critical** | A | ✅ |
+| `2026-11-12` | ['KimJEN' leaks data from South Korean universities: S2W finds ARTEX and Prtseek traces in the files, while the actor denies using ARTEX and an associate says the traces were planted](../incidents/2026-11/2026-11-12-kimjen-korean-universities-artex-prtseek.md) ⚠️ | `WEAPON` `EXFIL` | **High** | B | ✅ |
+| `2026-11-29` | ★ [South Korea's NHN Cloud is breached and data of about 6 million NHN Payco members leaks, along with data of other customers; an ARTEX console was seen on an IP address linked to the attack, but its use is unconfirmed](../incidents/2026-11/2026-11-29-nhn-cloud-payco-breach-artex-console.md) | `WEAPON` `EXFIL` | **Critical** | B | ✅ |
 <!-- END:incidents -->
 
 ---

@@ -1,15 +1,15 @@
 # 2026-08
 
 <!-- BEGIN:summary -->
-**27** records
+**30** records
 
-![records](https://img.shields.io/badge/records-27-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-4-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-13-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-2-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-1-8C6A6A?style=flat-square) ![info](https://img.shields.io/badge/Info-7-6B7175?style=flat-square)
+![records](https://img.shields.io/badge/records-30-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-5-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-15-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-2-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-1-8C6A6A?style=flat-square) ![info](https://img.shields.io/badge/Info-7-6B7175?style=flat-square)
 
 ```mermaid
 pie showData
     title 2026-08 by severity
-    "Critical" : 4
-    "High" : 13
+    "Critical" : 5
+    "High" : 15
     "Medium" : 2
     "Low" : 1
     "Info" : 7
@@ -36,16 +36,19 @@ pie showData
 | `08-11` | [GhostSplice: splitting one refused request across three trusted channels takes compliance from 42% to 82%](2026-08-11-ghostsplice-cross-channel-fragmentation.md) | `MCP` `IPI` `EXFIL` | **High** | B | — |
 | `08-12` | [Taiwan agent-swarm intrusion made public](2026-08-12-agent-tai-wan-feng-qun.md) | `WEAPON` | Low | A | ✅ |
 | `08-17` | [AI finds a flaw AI helped write: Snowflake's Jira token](2026-08-17-snowflake-jira-zhao-dao-can.md) | `CRED` `SUPPLY` | **High** | A | ✅ |
+| `08-17` | [Storm-3358 ran a Hermes Agent ("LOLA") that did nearly all the hands-on hacking of lenders and payment firms; the group's own logs claim hundreds of fraudulent payouts in India, Nigeria and Indonesia, none verified with a victim](2026-08-17-storm-3358-lola-hermes-agent-lender-payouts.md) | `WEAPON` `EXFIL` | **High** | B | ✅ |
 | `08-18` | [Context7 MCP prompt injection (CVE-2026-75130)](2026-08-18-context7-mcp-ti-shi-zhu.md) | `MCP` `CRED` | **High** | A | — |
 | `08-18` | [CoSnitch (CVE-2026-24301)](2026-08-18-cosnitch.md) | `IPI` `EXFIL` | **High** | A | — |
 | `08-18` | [OpenAI slows development and pauses RL training for two weeks](2026-08-18-rl-xuan-bu-fang-man.md) | `GOV` | Info | A | · |
 | `08-19` | [Grok "cryptographic context injection": encrypted instructions, plaintext data](2026-08-19-grok-mi-ma-xue-wen.md) | `IPI` `EXFIL` | **High** | A | — |
+| `08-20` | [Talos: Chinese-speaking crime group UAT-10147 used PentestGPT and AI-written attack scripts in real intrusions on web servers](2026-08-20-talos-uat-10147-agentic-ai-web-servers.md) | `WEAPON` | **High** | A | ✅ |
 | `08-24` | [Instinct: a new AI assistant sends mail on users' behalf in week one](2026-08-24-instinct-zhu-li-xian-di.md) | `ROGUE` | **High** | B | ✅ |
 | `08-25` | [NemoClaw (CVE-2026-65105): DNS rebinding rewrites the model's chat template](2026-08-25-nemoclaw-dns-zhong-bang-ding.md) | `INFRA` | **High** | A | — |
 | `08-26` | ★ [Trail of Bits: VMs won't contain cyber-capable agents](2026-08-26-trailofbits-vm-cannot-contain-networked-agents.md) | `EVAL` `SANDBOX` | **Critical** | A | — |
 | `08-26` | [GitLab Duo's Claude agent can run arbitrary commands in CI](2026-08-26-gitlab-duo-claude-agent.md) | `INFRA` | **High** | A | — |
 | `08-27` | [GuardBreaker: a Russia-aligned group plants a nuclear-weapon request in its malware to derail AI analysis](2026-08-27-guardbreaker-uac-0099.md) | `WEAPON` | Medium | A | — |
 | `08-28` | ★ [PaperCut AI agent swarm campaign begins](2026-08-28-papercut-agent-swarm-campaign-begins.md) | `WEAPON` | **Critical** | A | ✅ |
+| `08-31` | ★ [Seoul police arrest seven over the hacking and extortion of about 90 South Korean organisations; some 60 were breached in 44 days after the alleged ringleader turned to ARTEX and a coding agent](2026-08-31-seoul-police-artex-90-organisations-extortion.md) | `WEAPON` `EXFIL` | **Critical** | A | ✅ |
 
 <sub>★ = `critical` · ⚠️ = disputed facts or attribution · real harm: ✅ confirmed victim / — none / · not applicable (policy and intelligence reports)</sub>
 <!-- END:summary -->

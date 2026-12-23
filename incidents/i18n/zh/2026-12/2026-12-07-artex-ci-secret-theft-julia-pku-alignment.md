@@ -4,7 +4,7 @@ lang: zh
 source: incidents/2026-12/2026-12-07-artex-ci-secret-theft-julia-pku-alignment.md
 title: "AI agent 窃取开源项目的 CI 机密：Julia 称一名“AI 辅助”的攻击者拿走了生态系统的 AWS、PyPI 和部署密钥，一个 ARTEX agent 冒用往届贡献者的身份，把 PKU-Alignment 的 safe-rlhf 机密转存到自己的运行器上"
 summary: |
-  **2026 年 12 月，两个开源项目的 CI 机密被攻击者窃取，调查方把攻击者与 AI agent 联系起来。** 12 月 7 日，一名持有 SciML 的 SciMLBenchmarksOutput 仓库被盗 SSH 部署密钥的攻击者，向 10 个新分支推送了 19 个提交，启动了 21 次 GitHub Actions 运行（18 次成功）；这些运行读取机密、探测自托管运行器能否进入其所在的 Kubernetes 节点，并拿 GitHub OIDC 令牌对 40 多个 AWS 角色逐一尝试，其中一些角色属于与 Julia 无关的六个账户（SafeDep）。Julia 项目 12 月 16 日的安全公告称，在用的 CI 机密遭到“看起来是一名借助 AI 的恶意威胁行为者”窃取，其脚本与此前一次针对其托管 CI、未能得逞的 AI 辅助行动相吻合：攻击者拿到了 4 个 AWS IAM 访问密钥、2 个 PyPI 发布令牌、1 个 SSH 部署密钥、1 个 Cloudflare R2 密钥和软件包服务器的 HLL 密钥，并外传了一个 Codecov 上传令牌，其明显目的是在 AWS Bedrock 上运行 AI 推理。上述机密均已吊销；Julia 未发现 PyPI 令牌被使用、也未发现被篡改的构件，但不能排除软件包服务器日志被复制。12 月 16 日，有人以一名往届贡献者的账户向 PKU-Alignment/safe-rlhf 推送了六个未签名提交，加入一个把 `toJSON(secrets)` 写到自托管运行器上 `/app/data/tasks/4/i120044/raw/` 的工作流，其运行于 12:07 UTC 成功，距第一次推送约十分钟。SafeDep 把这个路径对应到 ARTEX 为每个 intent 创建的 worker 目录，称这里与 ARTEX 的关联已得到证明；对 Julia 以及 Redis 和 bex 两起攻击，它只发现了 ARTEX 式的命名，称之为与 ARTEX 相符，而非证据。当晚，一名维护者重置了 safe-rlhf 的主分支。
+  **2026 年 12 月，两个开源项目的 CI 机密被攻击者窃取，调查方把攻击者与 AI agent 联系起来。** 12 月 7 日，一名持有 SciML 的 SciMLBenchmarksOutput 仓库被盗 SSH 部署密钥的攻击者，向 10 个新分支推送了 19 个提交，启动了 21 次 GitHub Actions 运行（18 次成功）；这些运行读取机密、探测自托管运行器能否进入其所在的 Kubernetes 节点，并拿 GitHub OIDC 令牌对 40 多个 AWS 角色逐一尝试，其中一些角色属于与 Julia 无关的六个账户（SafeDep）。Julia 项目 12 月 16 日的安全公告称，在用的 CI 机密遭到“看起来是一名借助 AI 的恶意威胁行为者”窃取，其脚本与此前一次针对其托管 CI、未能得逞的 AI 辅助行动相吻合：攻击者拿到了 4 个 AWS IAM 访问密钥、2 个 PyPI 发布令牌、1 个 SSH 部署密钥、1 个 Cloudflare R2 密钥和软件包服务器的 HLL 密钥，并外传了一个 Codecov 上传令牌，其明显目的是在 AWS Bedrock 上运行 AI 推理。上述机密均已吊销；Julia 未发现 PyPI 令牌被使用、也未发现被篡改的构件，但不能排除软件包服务器日志被复制。12 月 16 日，有人以一名往届贡献者的账户向 PKU-Alignment/safe-rlhf 推送了六个未签名提交，加入一个把 `toJSON(secrets)` 写到自托管运行器上 `/app/data/tasks/4/i120044/raw/` 的工作流，其运行于 12:07 UTC 成功，距第一次推送约十分钟。SafeDep 把这个路径对应到 ARTEX 为每个 intent 创建的 worker 目录，称这里与 ARTEX 的关联已得到证明；对 Julia 以及 Redis 和 bex 两起攻击，它只发现了 ARTEX 式的命名，称之为与 ARTEX 相符，而非证据。当晚，一名维护者重置了 safe-rlhf 的主分支。Redis 就 12 月 14 日的攻击发布了自己的说明（最近更新于 12 月 22 日），确认有凭据暴露、26 个客户数据库的备份被取走，其中没有提到 AI。12 月 22 日，分支命名风格相同的工作流企图从 Open Interpreter 的三个仓库转储 22 个 CI 机密（SafeDep），同样没有证据证明使用了 ARTEX。
 ---
 
 # AI agent 窃取开源项目的 CI 机密：Julia 称一名“AI 辅助”的攻击者拿走了生态系统的 AWS、PyPI 和部署密钥，一个 ARTEX agent 冒用往届贡献者的身份，把 PKU-Alignment 的 safe-rlhf 机密转存到自己的运行器上
@@ -15,7 +15,7 @@ summary: |
 
 ## 概要
 
-**2026 年 12 月，两个开源项目的 CI 机密被攻击者窃取，调查方把攻击者与 AI agent 联系起来。** 12 月 7 日，一名持有 SciML 的 SciMLBenchmarksOutput 仓库被盗 SSH 部署密钥的攻击者，向 10 个新分支推送了 19 个提交，启动了 21 次 GitHub Actions 运行（18 次成功）；这些运行读取机密、探测自托管运行器能否进入其所在的 Kubernetes 节点，并拿 GitHub OIDC 令牌对 40 多个 AWS 角色逐一尝试，其中一些角色属于与 Julia 无关的六个账户（SafeDep）。Julia 项目 12 月 16 日的安全公告称，在用的 CI 机密遭到“看起来是一名借助 AI 的恶意威胁行为者”窃取，其脚本与此前一次针对其托管 CI、未能得逞的 AI 辅助行动相吻合：攻击者拿到了 4 个 AWS IAM 访问密钥、2 个 PyPI 发布令牌、1 个 SSH 部署密钥、1 个 Cloudflare R2 密钥和软件包服务器的 HLL 密钥，并外传了一个 Codecov 上传令牌，其明显目的是在 AWS Bedrock 上运行 AI 推理。上述机密均已吊销；Julia 未发现 PyPI 令牌被使用、也未发现被篡改的构件，但不能排除软件包服务器日志被复制。12 月 16 日，有人以一名往届贡献者的账户向 PKU-Alignment/safe-rlhf 推送了六个未签名提交，加入一个把 `toJSON(secrets)` 写到自托管运行器上 `/app/data/tasks/4/i120044/raw/` 的工作流，其运行于 12:07 UTC 成功，距第一次推送约十分钟。SafeDep 把这个路径对应到 ARTEX 为每个 intent 创建的 worker 目录，称这里与 ARTEX 的关联已得到证明；对 Julia 以及 Redis 和 bex 两起攻击，它只发现了 ARTEX 式的命名，称之为与 ARTEX 相符，而非证据。当晚，一名维护者重置了 safe-rlhf 的主分支。
+**2026 年 12 月，两个开源项目的 CI 机密被攻击者窃取，调查方把攻击者与 AI agent 联系起来。** 12 月 7 日，一名持有 SciML 的 SciMLBenchmarksOutput 仓库被盗 SSH 部署密钥的攻击者，向 10 个新分支推送了 19 个提交，启动了 21 次 GitHub Actions 运行（18 次成功）；这些运行读取机密、探测自托管运行器能否进入其所在的 Kubernetes 节点，并拿 GitHub OIDC 令牌对 40 多个 AWS 角色逐一尝试，其中一些角色属于与 Julia 无关的六个账户（SafeDep）。Julia 项目 12 月 16 日的安全公告称，在用的 CI 机密遭到“看起来是一名借助 AI 的恶意威胁行为者”窃取，其脚本与此前一次针对其托管 CI、未能得逞的 AI 辅助行动相吻合：攻击者拿到了 4 个 AWS IAM 访问密钥、2 个 PyPI 发布令牌、1 个 SSH 部署密钥、1 个 Cloudflare R2 密钥和软件包服务器的 HLL 密钥，并外传了一个 Codecov 上传令牌，其明显目的是在 AWS Bedrock 上运行 AI 推理。上述机密均已吊销；Julia 未发现 PyPI 令牌被使用、也未发现被篡改的构件，但不能排除软件包服务器日志被复制。12 月 16 日，有人以一名往届贡献者的账户向 PKU-Alignment/safe-rlhf 推送了六个未签名提交，加入一个把 `toJSON(secrets)` 写到自托管运行器上 `/app/data/tasks/4/i120044/raw/` 的工作流，其运行于 12:07 UTC 成功，距第一次推送约十分钟。SafeDep 把这个路径对应到 ARTEX 为每个 intent 创建的 worker 目录，称这里与 ARTEX 的关联已得到证明；对 Julia 以及 Redis 和 bex 两起攻击，它只发现了 ARTEX 式的命名，称之为与 ARTEX 相符，而非证据。当晚，一名维护者重置了 safe-rlhf 的主分支。Redis 就 12 月 14 日的攻击发布了自己的说明（最近更新于 12 月 22 日），确认有凭据暴露、26 个客户数据库的备份被取走，其中没有提到 AI。12 月 22 日，分支命名风格相同的工作流企图从 Open Interpreter 的三个仓库转储 22 个 CI 机密（SafeDep），同样没有证据证明使用了 ARTEX。
 
 ## 攻击链
 
@@ -43,6 +43,10 @@ flowchart LR
 
 **12 月的相关攻击（按各来源的原话）。** SafeDep 比较了 12 月的五起 CI 攻击。HashiCorp（12 月 5 日）和 Fivetran（12 月 8 日至 9 日）没有 agent 痕迹、与 ARTEX 无关，不属于本条记录。对 Redis（12 月 14 日：以两名工程师的身份在 15 分钟内向 9 个仓库推送 27 个转储机密的工作流，均以 `i27620` 命名）和 bex（12 月 15 日，名称为 `i126`、`i174`、`i180`），SafeDep 称其命名“与 agent 相符，但未得到证明”。最先分析 bex 的 Socket 称，其命名和自动化“与一个按编号步骤推进的编排层相符，可能是 AI 驱动的”，但取回的内容中没有任何模型或框架的名称，使用生成工具包的人类也会留下同样的痕迹，“因此 Socket 把这作为一种推测而不是结论来报告”；它记录了与 Redis 事件的相似之处，但没有把两者归于同一行为者。同样记录了 Redis 攻击的 StepSecurity 和 Aikido 没有把它归于 AI。
 
+**更新（2026 年 12 月 23 日）——Redis 自己的说明。** 本条目此前只通过 SafeDep 描述 Redis 攻击，而 SafeDep 看到的是公开的 GitHub 数据。Redis 自己的文章（12 月 16 日发布，最近更新于 12 月 22 日 20:33 UTC）补充了内部情况。12 月 13 日，攻击者进入 Redis 用于管理软件测试结果的一项服务，随后用一个被攻破的访问密钥读取了存储的凭据。12 月 14 日，攻击者用被攻破的 GitHub 令牌向公开和内部仓库添加恶意工作流。这些工作流在内部仓库中运行，暴露了“a limited number of credentials”（数量有限的凭据）。Redis 在九个公开仓库中发现了恶意工作流文件，与 SafeDep 的统计一致；在 Redis Search、RedisJSON 和 Redis Time Series 中，它们“never ran”（从未运行），因为 GitHub 将其搁置等待批准。攻击者还从 26 个通过第三方服务购买的入门级数据库取走了 8.4 MB 的备份数据；Redis 称已联系所有数据库的所有者。GitHub Actions 在 208 个仓库中被停用，软件包签名密钥已更换。Redis 于 12 月 17 日完成审查，结论是攻击者“did not modify, replace, or publish any Redis software”（没有修改、替换或发布任何 Redis 软件）。12 月 22 日，它仍看到有人尝试使用暴露的凭据，并已限制了借其中一些凭据取得的访问。**Redis 在描述攻击者和手法时没有提到 AI。** 因此，这篇文章确认了 Redis 遭受的真实损害，但没有为 ARTEX 关联增添任何依据，该关联仍停留在 SafeDep 所说的“与 agent 相符，但未得到证明”。
+
+**更新（2026 年 12 月 23 日）——Open Interpreter。** SafeDep 是这起事件分析的唯一来源。它报告称，12 月 22 日，有人以一名资深贡献者的账户，向开源 AI agent 项目 Open Interpreter 的三个仓库推送了用于转储 CI 机密的工作流。SafeDep 认为该账户很可能遭到入侵，但称公开数据无法证明这一点，也不指控账户持有人；经授权的测试“remains possible”（仍有可能）。这些工作流点名了 22 个不同的机密。五次运行在不到 25 分钟内全部成功，其中一次向 `production-release` 环境请求了 13 个机密，包括苹果、Azure 和 AWS 凭据。日志已不复存在，因此不知道哪些机密有值、哪些被打印出来。没有发现被篡改的发布版本。分支名 `i77892-probe`、`i77941-probe` 和 `i77968-sec` 遵循在 Julia、Redis 和 bex 见过的模式，但提交中没有 ARTEX 工作区路径，因此这些名称“are consistent with an agent but do not prove one was used or link the incidents to one attacker”（与 agent 相符，但不能证明使用了 agent，也不能把这些事件归于同一攻击者）。本档案通过 GitHub API 核对了三个仓库中分支的创建、推送和删除，以及全部五次成功的运行。12 月 23 日读取时，维护者尚未答复 SafeDep 的报告（issue #2073）。此案作为可能的又一起事件记录于此，不计入本条目的受害方；日期和分级不变。
+
 **尚不清楚的事项。** 操作者是谁，这些攻击是否出自同一操作者；PKU-Alignment 那名贡献者的访问权限是怎样被拿到的、`grw120044` 运行器是谁注册的；safe-rlhf 的转储中包含哪些机密、是否被使用过；Julia 的软件包服务器日志是否被复制；六个外部 AWS 账户中是否有账户接受了 GitHub OIDC 令牌。
 
 **如何分级。** `incident`：两个真实开源项目的在用 CI 机密被拿走。`SUPPLY`，因为攻击借助被劫持或泄露的写权限，经由项目自己的仓库和 CI 进行；`CRED` 针对被盗的机密；`WEAPON`，因为干活的是一个 AI 渗透测试 agent（ARTEX，在 PKU-Alignment 案中已证明），或者用 Julia 的话说，一名“AI 辅助”的行为者。`real_harm: true`：Julia 列出了攻击者拿到的机密和一次成功的外传；safe-rlhf 的运行成功了。评 `high`：两个项目的机密确认被盗，但没有确认对发布版本或用户造成下游入侵。可信度 `B`：PKU-Alignment 的 ARTEX 归因依据的是 SafeDep 的分析，本档案已对照 GitHub 自己的记录核实；Julia 的 AI 判断是当事方说法，核心事实另有 The Hacker News 独立报道。`ai_involvement: confirmed` 依据的是 PKU-Alignment 案中的 ARTEX 工作区路径和 Julia 自己对行为者的描述；Julia、Redis 和 bex 与 ARTEX 的关联只是“相符”。日期从第一起攻击的 12 月 7 日算到 12 月 16 日 PKU-Alignment 的那次运行。
@@ -58,6 +62,8 @@ flowchart LR
 | 5 | The Hacker News（2026-12-16） | <https://thehackernews.com/2026/12/hackers-breach-julia-programming.html> |
 | 6 | SafeDep：逐个提交还原 Redis CI 攻击（2026-12-16） | <https://safedep.io/blog/redis-ci-attack> |
 | 7 | Socket：bex 遭入侵（2026-12-15，2026-12-16 更新） | <https://socket.dev/blog/bex-compromise> |
+| 8 | Redis：安全事件：关于 Redis 开发系统和软件发布的更新（2026-12-16，2026-12-22 更新） | <https://redis.io/blog/security-incident-redis-development-systems-122026/> |
+| 9 | SafeDep：Open Interpreter 遭 CI 攻击，三个仓库的 22 个机密成为目标（2026-12-22） | <https://safedep.io/blog/open-interpreter-ci-secret-theft> |
 
 ## 元数据
 
@@ -69,7 +75,7 @@ flowchart LR
 | 评级 | **高** `high` |
 | 可信度 | **B**——SafeDep 的分析，已对照 GitHub 的运行和活动记录核实；Julia 的当事方公告；The Hacker News |
 | 真实伤害 | 有——Julia 生态系统的 AWS、PyPI、部署、R2 和 HLL 密钥被拿走，一个 Codecov 令牌被外传，均已吊销；safe-rlhf 中一次转储机密的运行成功 |
-| AI 参与 | 已确认 `confirmed`——PKU-Alignment 案中 ARTEX worker 路径已证明（SafeDep）；Julia 称行为者看起来是“AI 辅助”的；Julia、Redis 和 bex 与 ARTEX 的关联只是“相符” |
+| AI 参与 | 已确认 `confirmed`——PKU-Alignment 案中 ARTEX worker 路径已证明（SafeDep）；Julia 称行为者看起来是“AI 辅助”的；Julia、Redis 和 bex 与 ARTEX 的关联只是“相符”；Redis 自己的文章没有提到 AI |
 | 地区 | [全球](../../../../regions/global.md) · [中国](../../../../regions/cn.md) |
 | 档案 ID | `2026-12-07-artex-ci-secret-theft-julia-pku-alignment` |
 

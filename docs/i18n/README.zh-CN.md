@@ -13,11 +13,11 @@
 </p>
 
 <!-- BEGIN:badges -->
-<p align="center"><img alt="条目" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-497-48545A?style=flat-square"> <img alt="覆盖月份" src="https://img.shields.io/badge/%E8%A6%86%E7%9B%96%E6%9C%88%E4%BB%BD-25-48545A?style=flat-square"> <img alt="严重" src="https://img.shields.io/badge/%E4%B8%A5%E9%87%8D-55-88091D?style=flat-square"> <img alt="真实伤害" src="https://img.shields.io/badge/%E7%9C%9F%E5%AE%9E%E4%BC%A4%E5%AE%B3-207-B23B40?style=flat-square"> <img alt="一手来源" src="https://img.shields.io/badge/%E4%B8%80%E6%89%8B%E6%9D%A5%E6%BA%90-1310_URL-157A41?style=flat-square"> <img alt="授权" src="https://img.shields.io/badge/%E6%8E%88%E6%9D%83-CC_BY_4.0-2359A8?style=flat-square"></p>
+<p align="center"><img alt="条目" src="https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-512-48545A?style=flat-square"> <img alt="覆盖月份" src="https://img.shields.io/badge/%E8%A6%86%E7%9B%96%E6%9C%88%E4%BB%BD-25-48545A?style=flat-square"> <img alt="严重" src="https://img.shields.io/badge/%E4%B8%A5%E9%87%8D-59-88091D?style=flat-square"> <img alt="真实伤害" src="https://img.shields.io/badge/%E7%9C%9F%E5%AE%9E%E4%BC%A4%E5%AE%B3-218-B23B40?style=flat-square"> <img alt="一手来源" src="https://img.shields.io/badge/%E4%B8%80%E6%89%8B%E6%9D%A5%E6%BA%90-1454_URL-157A41?style=flat-square"> <img alt="授权" src="https://img.shields.io/badge/%E6%8E%88%E6%9D%83-CC_BY_4.0-2359A8?style=flat-square"></p>
 <!-- END:badges -->
 
 <!-- BEGIN:thesis -->
-收录范围从 **2025-01** 到 **2026-12-16**，按月整理 497 条与 AI agent 有关的安全事件（另含 1 条可追到 2024-12-01 的前序事件）。每条一个 Markdown 文件，带 YAML frontmatter、攻击链示意图和**至少一条可点开的来源**。497 条里只有 **207 条**有确认的受害方。
+收录范围从 **2025-01** 到 **2026-12-22**，按月整理 512 条与 AI agent 有关的安全事件（另含 1 条可追到 2024-12-01 的前序事件）。每条一个 Markdown 文件，带 YAML frontmatter、攻击链示意图和**至少一条可点开的来源**。512 条里只有 **218 条**有确认的受害方。
 <!-- END:thesis -->
 
 这个档案存在，是为了守住一个大多数事故清单都糊掉的区分：
@@ -75,11 +75,11 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `8` ★1 | `6` | `6` | `6` | `7` | `11` | `10` ★2 | `15` ★2 | `10` ★1 | `15` | `13` ★3 | `14` |
 
-**2026**（375 条）
+**2026**（390 条）
 
 | [01](../../incidents/2026-01/README.md) | [02](../../incidents/2026-02/README.md) | [03](../../incidents/2026-03/README.md) | [04](../../incidents/2026-04/README.md) | [05](../../incidents/2026-05/README.md) | [06](../../incidents/2026-06/README.md) | [07](../../incidents/2026-07/README.md) | [08](../../incidents/2026-08/README.md) | [09](../../incidents/2026-09/README.md) | [10](../../incidents/2026-10/README.md) | [11](../../incidents/2026-11/README.md) | [12](../../incidents/2026-12/README.md) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `32` ★3 | `30` ★7 | `27` ★4 | `82` ★8 | `38` ★4 | `41` ★1 | `29` ★3 |
+| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `32` ★3 | `30` ★7 | `30` ★5 | `82` ★8 | `38` ★4 | `44` ★2 | `38` ★5 |
 
 <sub>`n` = 当月条目数，★ = 其中 `critical` 的条数</sub>
 <!-- END:months -->
@@ -130,6 +130,7 @@
 | `2026-08-06` | [Langflow 未认证 RCE 进 CISA KEV](../../incidents/2026-08/2026-08-06-langflow-rce-cisa-kev.md)<br><sub>Unauthenticated Langflow RCE added to CISA KEV</sub> | `INFRA` | 全球 |
 | `2026-08-26` | [Trail of Bits：虚拟机关不住有网络能力的 agent](../../incidents/2026-08/2026-08-26-trailofbits-vm-cannot-contain-networked-agents.md)<br><sub>Trail of Bits: VMs won't contain cyber-capable agents</sub> | `EVAL` `SANDBOX` | 全球 |
 | `2026-08-28` | [PaperCut AI agent 蜂群战役启动](../../incidents/2026-08/2026-08-28-papercut-agent-swarm-campaign-begins.md)<br><sub>PaperCut AI agent swarm campaign begins</sub> | `WEAPON` | 全球 |
+| `2026-08-31` | [首尔警方抓获七人，涉嫌入侵约 90 家韩国机构并勒索；主犯嫌疑人改用 ARTEX 和编程 agent 后，44 天内约 60 家被攻破](../../incidents/2026-08/2026-08-31-seoul-police-artex-90-organisations-extortion.md)<br><sub>Seoul police arrest seven over the hacking and extortion of about 90 South Korean organisations; some 60 were breached in 44 days after the alleged ringleader turned to ARTEX and a coding agent</sub> | `WEAPON` `EXFIL` | 韩国 |
 | `2026-09-01` | [GitSpawn：恶意 .git/config 让 7 款编码 agent 在联系模型之前就执行攻击者代码](../../incidents/2026-09/2026-09-01-gitspawn-git-config-pre-model-rce.md)<br><sub>GitSpawn: a malicious .git/config runs attacker code in 7 coding agents before the model is ever contacted</sub> | `SUPPLY` `SANDBOX` | 全球 |
 | `2026-09-02` | [Langflow CVE-2026-0768：今年第 12 个被在野利用的 Langflow 漏洞](../../incidents/2026-09/2026-09-02-langflow-jin-di-ye-li.md)<br><sub>Langflow CVE-2026-0768: the 12th Langflow flaw exploited in the wild this year</sub> | `INFRA` `CRED` | 全球 |
 | `2026-09-10` | [Anthropic 九月威胁情报报告](../../incidents/2026-09/2026-09-10-anthropic-september-threat-report.md)<br><sub>Anthropic September threat intelligence report</sub> | `WEAPON` | 全球 |
@@ -143,9 +144,12 @@
 | `2026-10-29` | [币安称朝鲜 TraderTraitor 借一款内部 AI 工具控制两名钱包工程师的电脑，最终盗走约 63.4 亿美元](../../incidents/2026-10/2026-10-29-binance-tradertraitor-internal-ai-tool-heist.md)<br><sub>Binance says North Korea's TraderTraitor used an internal AI tool to take over two wallet engineers' computers on the way to a $6.34 billion theft</sub> | `WEAPON` `INFRA` `CRED` | 全球 |
 | `2026-10-29` | [CrowdStrike：中国关联团伙 VAPOR PANDA 用 ARTEX agent 在 11 天内攻击 200 多家机构，9 家确认进入后渗透阶段；到 12 月，被瞄准的机构增至近 60 个国家和地区的约 290 家](../../incidents/2026-10/2026-10-29-vapor-panda-artex-global-espionage-campaign.md)<br><sub>CrowdStrike: China-nexus VAPOR PANDA used ARTEX agents against 200+ organisations in 11 days, with confirmed post-exploitation at nine; by December the campaign had targeted about 290 organisations in almost 60 countries and territories</sub> | `WEAPON` `CRED` | 全球 |
 | `2026-11-06` | [BabidiGhost：低技能操作者用越狱的 Hermes agent（DeepSeek 模型）窃取弗拉芒市镇居民数据和一家保险商的客户库](../../incidents/2026-11/2026-11-06-babidighost-jailbroken-agent-flemish-municipalities.md)<br><sub>BabidiGhost: a low-skilled operator's jailbroken Hermes agent on DeepSeek stole residents' data held for Flemish municipalities and an insurer's customer database</sub> | `WEAPON` `EXFIL` `CRED` | 欧洲 |
+| `2026-11-29` | [韩国 NHN Cloud 遭入侵，约 600 万 NHN Payco 会员及其他客户的数据外泄；一个与攻击有关的 IP 上出现过 ARTEX 控制台，但是否用于攻击未经证实](../../incidents/2026-11/2026-11-29-nhn-cloud-payco-breach-artex-console.md)<br><sub>South Korea's NHN Cloud is breached and data of about 6 million NHN Payco members leaks, along with data of other customers; an ARTEX console was seen on an IP address linked to the attack, but its use is unconfirmed</sub> | `WEAPON` `EXFIL` | 韩国 |
 | `2026-12-02` | [DEUTZ SerDia 更新程序被劫持，向数百家机构的 1,000 多台设备推送凭据窃取程序；微软评估攻击使用了 agent 化攻击框架，可能是 ARTEX 的衍生版本，但对具体框架的判断把握较低](../../incidents/2026-12/2026-12-02-deutz-serdia-updater-agentic-framework-credential-theft.md)<br><sub>Hijacked DEUTZ SerDia updater pushes credential stealers to more than 1,000 devices at hundreds of organisations; Microsoft assesses an agentic offensive framework, possibly an ARTEX derivative, with lower confidence in the framework</sub> | `WEAPON` `SUPPLY` `CRED` | 欧洲 全球 |
 | `2026-12-09` | [NemesIIS：一名讲中文的攻击者暴露的工作文件显示，补丁发布一天之内数十台美国政府服务器被植入 Web shell；InfraWatch 称其几乎可以肯定使用了 ARTEX，SOCRadar 和 Hudson Rock 无法确认所用工具](../../incidents/2026-12/2026-12-09-artex-nemesiis-us-government-servers.md)<br><sub>NemesIIS: a Chinese-speaking operator's exposed files show web shells on dozens of US government servers within a day of the patch; InfraWatch says it almost certainly used ARTEX, SOCRadar and Hudson Rock could not confirm the tool</sub> | `WEAPON` `CRED` | 美国 |
 | `2026-12-09` | [NemesIIS（CVE-2026-142748）：微软和四家安全公司报告，ARTEX AI agent 参与了对一个 ASP.NET 严重漏洞的大规模利用，在入侵后搜寻 machine key 和云端密钥](../../incidents/2026-12/2026-12-09-nemesiis-artex-agents-aspnet-mass-exploitation.md)<br><sub>NemesIIS (CVE-2026-142748): ARTEX AI agents ran post-exploitation in the mass exploitation of a critical ASP.NET flaw, hunting machine keys and cloud secrets, Microsoft and four security firms report</sub> | `WEAPON` `CRED` `EXFIL` | 全球 |
+| `2026-12-09` | [Zscaler：讲中文的攻击者用搭载 DeepSeek-Flash-Cyber 的 Cairn agent 攻击 50 多家机构，主要在台湾和东南亚，攻破其中数家，包括政府系统](../../incidents/2026-12/2026-12-09-zscaler-cairn-deepseek-taiwan-southeast-asia.md)<br><sub>Zscaler: a Chinese-speaking actor ran Cairn agents on DeepSeek-Flash-Cyber against more than 50 organisations, mainly in Taiwan and Southeast Asia, and breached several, including government systems</sub> | `WEAPON` `EXFIL` | 台湾 东南亚 全球 |
+| `2026-12-17` | [Ivanti 将整个 ITSM 云下线，称遭到源自 AI 工具（至少包括 ARTEX）的自动化攻击；Storm-3429 用其中存放的客户凭据进入 Microsoft Entra 租户并读取邮箱](../../incidents/2026-12/2026-12-17-ivanti-itsm-storm-3429-artex-entra-credentials.md)<br><sub>Ivanti takes its whole ITSM cloud offline after an automated attack it attributes to AI tooling including ARTEX; Storm-3429 used the customer credentials stored there to enter Microsoft Entra tenants and read mailboxes</sub> | `WEAPON` `CRED` `EXFIL` | 全球 |
 <!-- END:critical -->
 
 ## 什么算一条记录
@@ -171,10 +175,10 @@
 <!-- BEGIN:quality -->
 |  |  |
 |---|---|
-| 来源链接 | 1391 条，1310 个唯一 URL |
+| 来源链接 | 1537 条，1454 个唯一 URL |
 | 无来源条目 | **0** —— 没有来源的条目不进库 |
-| 可信度 A（一手源） | 423 条 |
-| 标记为争议 | 20 条 |
+| 可信度 A（一手源） | 432 条 |
+| 标记为争议 | 22 条 |
 | 复核轮次 | 4 轮 |
 <!-- END:quality -->
 
@@ -189,7 +193,7 @@
 @misc{orca_ai_incident_archive,
   title  = {Orca AI Incident Archive: An open database of real-world AI agent incidents},
   year   = {2026},
-  note   = {497 条，2025-01 至 2026-12；207 条有确认的真实伤害},
+  note   = {512 条，2025-01 至 2026-12；218 条有确认的真实伤害},
   url    = {https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive}
 }
 ```
@@ -215,4 +219,4 @@
 
 ---
 
-<sub><!-- BEGIN:footer -->构建于 2026-12-16 · 497 条 · 25 个月<!-- END:footer --></sub> · <sub>结构见 [SCHEMA.md](../../SCHEMA.md) · 数据在 [dist/](../../dist/README.md)</sub>
+<sub><!-- BEGIN:footer -->构建于 2026-12-22 · 512 条 · 25 个月<!-- END:footer --></sub> · <sub>结构见 [SCHEMA.md](../../SCHEMA.md) · 数据在 [dist/](../../dist/README.md)</sub>

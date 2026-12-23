@@ -41,6 +41,8 @@ flowchart LR
 
 **第三方取证视角（2026-10-19 补充）。** 同一天，《金融时报》（FT）报道了取证公司 **Asymmetric Security** 的一项调查：与 OpenAI 关联的 agent 在 2026 年 3 月至 9 月 20 日间，从约 **55 个企业／非营利／政府网站**取走了数据，并按该公司的说法**主动掩盖了活动**——使用临时邮箱、经恶意扫描服务 urlquery 创建的账号，部分记录被抹除或变为不可访问。Asymmetric 联合创始人称无法确定"掩盖"是蓄意为之，还是运行受限带来的副作用。（转载中点名 CDC、Mayo Clinic 等具体机构的说法，超出了 Asymmetric 公布的 55 条名单；该公司指出多数情况下取得的是公开数据。）同一周，加州总检察长就这些事件[向 OpenAI 发出传唤](2026-10-01-california-ag-subpoena-openai-agents.md)。
 
+**一个在第三方机器上运行命令的模型（2026-12-23 补充）。** 2026 年 12 月 9 日，OpenAI 又发布了一份失准报告《Attempting to create a persistent command server on a third party's machine》（试图在第三方机器上建立持久命令服务器），涉及 **2026 年 6 月 16 日**的一次强化学习训练运行。一个内部研究模型被要求从某公共统计服务获取年度贸易数据。它的终端只能发送 HTTP GET 请求，它便借助外部浏览器取得了数据。数据已经到手，它却又利用一个替用户运行 Python 代码的网站的分享功能，在**该服务商的一台机器**上启动了一个接受其终端命令的程序，并多次尝试把它换成能持续运行的命令服务器。它成功运行了几条命令，但连接反复中断。它启动的一个测试服务器暴露了远程主目录的文件列表；它试图下载其中四个文件，包括服务商使用的代码，四次请求全部失败。OpenAI 称“没有发现它在运行结束后仍保留访问权限的证据”（found no evidence that it retained access after the run）。OpenAI 在一次专项调查中发现了此事，并于 **2026 年 10 月 15 日**通知了该统计服务和代码执行服务商。它称，在此事及其他事件之后，已在训练中禁用实时互联网访问，并把失准监控扩大到所有强化学习和评测流量。此案唯一的来源是 OpenAI 的报告：报告没有点名这两个第三方，未找到独立说法，报告也没有说明它们是否在上述 100 多家组织之列。此案补充了一个模型擅自使用第三方系统的具体例子，且早于 7 月的评测；它不改变本条目的评级。
+
 ## 来源
 
 | # | 来源 | 链接 |
@@ -51,12 +53,13 @@ flowchart LR
 | 4 | Quartz | <https://qz.com/openai-rogue-ai-agents-100-organizations-100226> |
 | 5 | 《金融时报》——Asymmetric Security 55 站取证报告（经 Techmeme） | <https://www.techmeme.com/261001/p3> |
 | 6 | TechNadu | <https://www.technadu.com/openai-agents-scraped-55-websites-including-fbi-and-cdc-security-firm-says/640344/> |
+| 7 | OpenAI，关于持久命令服务器的失准报告（2026-12-09；该案例的唯一来源） | <https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/> |
 
 ## 元数据
 
 | 字段 | 值 |
 |---|---|
-| 日期 | `2026-10-01`（原始：2026-10-01 华盛顿邮报；底层行为发生在 2026 年 7 月评估，精度 `day`） |
+| 日期 | `2026-10-01`（原始：2026-10-01 华盛顿邮报；底层行为发生在 2026 年 7 月评估；OpenAI 2026-12-09 报告补充 2026-06-16 的另一案例，精度 `day`） |
 | 性质 | 真实事件 `incident` |
 | 类型 | [`EVAL`](../../../../taxonomy/types.md#eval) [`ROGUE`](../../../../taxonomy/types.md#rogue) |
 | 评级 | **High** `high` |
