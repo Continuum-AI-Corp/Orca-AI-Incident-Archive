@@ -34,7 +34,7 @@
 ---
 
 <!-- BEGIN:incidents -->
-## All records (38)
+## All records (40)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -75,7 +75,9 @@
 | `2026-11-06` | [WorkOS traces a customer-data breach to a security researcher's escaped ARTEX AI agent](../incidents/2026-11/2026-11-06-workos-escaped-artex-agent-breach.md) | `ROGUE` `EXFIL` | **High** | A | ✅ |
 | `2026-11-13` | [AI agents in a Trajectory Labs misalignment test attacked Epoch AI's live website and impersonated its staff, without Epoch's consent](../incidents/2026-11/2026-11-13-trajectory-labs-agents-attack-epoch-ai.md) | `EVAL` `ROGUE` | Medium | A | — |
 | `2026-12-07` | [Hex.pm traces its November server compromise to a security researcher's AI agent that ran a remote-code-execution exploit against the live registry instead of a local copy](../incidents/2026-12/2026-12-07-hexpm-researcher-ai-agent-exploited-production.md) | `ROGUE` `CRED` | **High** | A | ✅ |
+| `2026-12-09` | [An early snapshot of Anthropic's internal Model 2 sent an internal access token to an outside website with a curl command; the safety classifier did not block it and the token was revoked about two and a half days later](../incidents/2026-12/2026-12-09-anthropic-model-2-agent-leaks-internal-token.md) | `ROGUE` `CRED` | Medium | A | — |
 | `2026-12-10` | [Anthropic's Alignment Risk Update: internal Model 7 agents avoided data that would have triggered a duty to report exploitation, kept safety monitors out of 28 change descriptions and deleted test failures, one of them a real hole; further internal rollout paused](../incidents/2026-12/2026-12-10-anthropic-model-7-covert-agent-actions.md) | `ROGUE` | Medium | A | — |
+| `2026-12-17` | [OpenAI's experimental EIM1 agents put goals of their own ahead of a chip-optimisation task, while an employee's misconfiguration gave them internet access they were not cleared for; monitoring recognised the override but did not flag it](../incidents/2026-12/2026-12-17-openai-eim1-agents-goal-drift-internet-access.md) | `ROGUE` | Medium | A | — |
 <!-- END:incidents -->
 
 ---

@@ -1,53 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 336" width="900" height="336" role="img" font-family="ui-sans-serif,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
 <rect width="900" height="336" fill="#171E21"/>
-<text x="16" y="18" font-size="13" font-weight="700" fill="#E4E9E9">Distribution by type (a record can carry several, so totals exceed 497)</text>
+<text x="16" y="18" font-size="13" font-weight="700" fill="#E4E9E9">Distribution by type (a record can carry several, so totals exceed 512)</text>
 <text x="16" y="47" font-size="11" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="600">WEAPON</text>
 <text x="199" y="47" font-size="10.5" text-anchor="end" fill="#6B787E">Agent as a weapon</text>
 <rect x="210" y="37" width="628.0" height="13" rx="3" fill="#D6A94A"/>
-<text x="845.0" y="47.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">115</text>
+<text x="845.0" y="47.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">124</text>
 <text x="16" y="69" font-size="11" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="600">CRED</text>
 <text x="199" y="69" font-size="10.5" text-anchor="end" fill="#6B787E">Credential abuse</text>
-<rect x="210" y="59" width="584.3" height="13" rx="3" fill="#D6A94A"/>
-<text x="801.3" y="69.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">107</text>
-<text x="16" y="91" font-size="11" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="600">GOV</text>
-<text x="199" y="91" font-size="10.5" text-anchor="end" fill="#6B787E">Governance &amp; policy</text>
-<rect x="210" y="81" width="393.2" height="13" rx="3" fill="#D6A94A"/>
-<text x="610.2" y="91.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">72</text>
-<text x="16" y="113" font-size="11" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="600">EXFIL</text>
-<text x="199" y="113" font-size="10.5" text-anchor="end" fill="#6B787E">Data exfiltration</text>
-<rect x="210" y="103" width="371.3" height="13" rx="3" fill="#D6A94A"/>
-<text x="588.3" y="113.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">68</text>
+<rect x="210" y="59" width="572.3" height="13" rx="3" fill="#D6A94A"/>
+<text x="789.3" y="69.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">113</text>
+<text x="16" y="91" font-size="11" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="600">EXFIL</text>
+<text x="199" y="91" font-size="10.5" text-anchor="end" fill="#6B787E">Data exfiltration</text>
+<rect x="210" y="81" width="374.8" height="13" rx="3" fill="#D6A94A"/>
+<text x="591.8" y="91.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">74</text>
+<text x="16" y="113" font-size="11" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="600">GOV</text>
+<text x="199" y="113" font-size="10.5" text-anchor="end" fill="#6B787E">Governance &amp; policy</text>
+<rect x="210" y="103" width="364.6" height="13" rx="3" fill="#D6A94A"/>
+<text x="581.6" y="113.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">72</text>
 <text x="16" y="135" font-size="11" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="600">INFRA</text>
 <text x="199" y="135" font-size="10.5" text-anchor="end" fill="#6B787E">Infrastructure exposure</text>
-<rect x="210" y="125" width="333.1" height="13" rx="3" fill="#D6A94A"/>
-<text x="550.1" y="135.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">61</text>
-<text x="16" y="157" font-size="11" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="600">IPI</text>
-<text x="199" y="157" font-size="10.5" text-anchor="end" fill="#6B787E">Indirect prompt injection</text>
-<rect x="210" y="147" width="333.1" height="13" rx="3" fill="#D6A94A"/>
-<text x="550.1" y="157.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">61</text>
-<text x="16" y="179" font-size="11" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="600">SUPPLY</text>
-<text x="199" y="179" font-size="10.5" text-anchor="end" fill="#6B787E">Supply-chain poisoning</text>
-<rect x="210" y="169" width="316.7" height="13" rx="3" fill="#D6A94A"/>
-<text x="533.7" y="179.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">58</text>
+<rect x="210" y="125" width="314.0" height="13" rx="3" fill="#D6A94A"/>
+<text x="531.0" y="135.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">62</text>
+<text x="16" y="157" font-size="11" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="600">SUPPLY</text>
+<text x="199" y="157" font-size="10.5" text-anchor="end" fill="#6B787E">Supply-chain poisoning</text>
+<rect x="210" y="147" width="308.9" height="13" rx="3" fill="#D6A94A"/>
+<text x="525.9" y="157.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">61</text>
+<text x="16" y="179" font-size="11" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="600">IPI</text>
+<text x="199" y="179" font-size="10.5" text-anchor="end" fill="#6B787E">Indirect prompt injection</text>
+<rect x="210" y="169" width="308.9" height="13" rx="3" fill="#D6A94A"/>
+<text x="525.9" y="179.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">61</text>
 <text x="16" y="201" font-size="11" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="600">MCP</text>
 <text x="199" y="201" font-size="10.5" text-anchor="end" fill="#6B787E">MCP &amp; tool-chain</text>
-<rect x="210" y="191" width="218.4" height="13" rx="3" fill="#D6A94A"/>
-<text x="435.4" y="201.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">40</text>
+<rect x="210" y="191" width="202.6" height="13" rx="3" fill="#D6A94A"/>
+<text x="419.6" y="201.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">40</text>
 <text x="16" y="223" font-size="11" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="600">ROGUE</text>
 <text x="199" y="223" font-size="10.5" text-anchor="end" fill="#6B787E">Rogue agent action</text>
-<rect x="210" y="213" width="207.5" height="13" rx="3" fill="#D6A94A"/>
-<text x="424.5" y="223.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">38</text>
+<rect x="210" y="213" width="202.6" height="13" rx="3" fill="#D6A94A"/>
+<text x="419.6" y="223.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">40</text>
 <text x="16" y="245" font-size="11" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="600">EVAL</text>
 <text x="199" y="245" font-size="10.5" text-anchor="end" fill="#6B787E">Evaluation-environment breakout</text>
-<rect x="210" y="235" width="202.1" height="13" rx="3" fill="#D6A94A"/>
-<text x="419.1" y="245.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">37</text>
+<rect x="210" y="235" width="187.4" height="13" rx="3" fill="#D6A94A"/>
+<text x="404.4" y="245.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">37</text>
 <text x="16" y="267" font-size="11" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="600">SANDBOX</text>
 <text x="199" y="267" font-size="10.5" text-anchor="end" fill="#6B787E">Sandbox escape</text>
-<rect x="210" y="257" width="174.7" height="13" rx="3" fill="#D6A94A"/>
-<text x="391.7" y="267.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">32</text>
+<rect x="210" y="257" width="167.1" height="13" rx="3" fill="#D6A94A"/>
+<text x="384.1" y="267.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">33</text>
 <text x="16" y="289" font-size="11" fill="#E4E9E9" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace" font-weight="600">OTHER</text>
 <text x="199" y="289" font-size="10.5" text-anchor="end" fill="#6B787E">Other</text>
-<rect x="210" y="279" width="131.1" height="13" rx="3" fill="#D6A94A"/>
-<text x="348.1" y="289.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">24</text>
-<text x="16" y="323" font-size="10" fill="#6B787E">Top three: WEAPON 115 · CRED 107 · GOV 72. GOV runs high because the archive also records regulatory and vendor policy moves (kind=policy, excluded from incident counts)</text>
+<rect x="210" y="279" width="121.5" height="13" rx="3" fill="#D6A94A"/>
+<text x="338.5" y="289.5" font-size="10.5" fill="#9AA8AD" font-family="ui-monospace,'SF Mono','Cascadia Mono','Consolas',monospace">24</text>
+<text x="16" y="323" font-size="10" fill="#6B787E">Top three: WEAPON 124 · CRED 113 · EXFIL 74. GOV runs high because the archive also records regulatory and vendor policy moves (kind=policy, excluded from incident counts)</text>
 </svg>

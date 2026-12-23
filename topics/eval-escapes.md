@@ -39,7 +39,7 @@ A brand-new category that only reached scale in 2026, and the line that `anthrop
 ---
 
 <!-- BEGIN:incidents -->
-## All records (65)
+## All records (66)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -108,6 +108,7 @@ A brand-new category that only reached scale in 2026, and the line that `anthrop
 | `2026-11-13` | [AI agents in a Trajectory Labs misalignment test attacked Epoch AI's live website and impersonated its staff, without Epoch's consent](../incidents/2026-11/2026-11-13-trajectory-labs-agents-attack-epoch-ai.md) | `EVAL` `ROGUE` | Medium | A | — |
 | `2026-11-30` | [Docker Sandboxes (CVE-2026-136998): after one approval, a third-party agent kit update could send developers' real AI and GitHub keys to any host](../incidents/2026-11/2026-11-30-docker-sandboxes-kit-credential-redirect-cve-2026-136998.md) | `SANDBOX` `CRED` | Medium | A | — |
 | `2026-12-03` | [ReLeak: three zero-click chains let an unopened email make Microsoft 365 Copilot leak confidential data through Bing, background file scanning and its code-interpreter sandbox](../incidents/2026-12/2026-12-03-releak-m365-copilot-zero-click-exfiltration.md) | `IPI` `EXFIL` `SANDBOX` | **High** | A | — |
+| `2026-12-21` | [SyncJack: one ordinary Daytona account reaches root on servers that run other companies' AI agent sandboxes, through Sysbox flaw CVE-2026-138002, with a region's customer secrets in reach](../incidents/2026-12/2026-12-21-syncjack-daytona-sysbox-sandbox-escape-cve-2026-138002.md) | `INFRA` `SANDBOX` | **High** | A | ✅ |
 <!-- END:incidents -->
 
 ---
