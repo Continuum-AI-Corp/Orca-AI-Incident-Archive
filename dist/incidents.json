@@ -12,7 +12,7 @@
   "fr",
   "es"
  ],
- "count": 533,
+ "count": 535,
  "incidents": [
   {
    "id": "2024-12-01-storm-azure-llmjacking",
@@ -4536,6 +4536,69 @@
     {
      "url": "https://services.google.com/fh/files/misc/advances-in-threat-actor-usage-of-ai-tools-en.pdf",
      "label": "GTIG PDF"
+    }
+   ]
+  },
+  {
+   "id": "2025-11-06-solanacry-fake-solana-starter-kit",
+   "title": "SolanaCry: a fake Solana starter kit on GitHub installs a hidden remote-access tool; AIR says it was the top result when an AI agent searched for one, a claim no other source has confirmed",
+   "title_zh": "SolanaCry：GitHub 上的假 Solana 入门套件会安装隐藏的远程控制工具；AIR 称 AI agent 搜索时它排在首位，但没有其他来源证实",
+   "title_ja": "SolanaCry：GitHub上の偽Solanaスターターキットが隠れた遠隔操作ツールを導入　AIエージェントが検索すると最上位に出たとAIRは主張するが、ほかに裏づける情報源はない",
+   "title_ko": "SolanaCry: GitHub의 가짜 Solana 스타터 키트가 숨겨진 원격 제어 도구를 설치… AIR는 AI 에이전트가 검색하면 최상위에 나왔다고 주장하지만 다른 출처의 확인은 없음",
+   "title_de": "SolanaCry: Ein falsches Solana-Starterkit auf GitHub installiert ein verstecktes Fernzugriffswerkzeug; laut AIR war es der erste Treffer bei der Suche eines KI-Agenten, was keine andere Quelle bestätigt",
+   "title_fr": "SolanaCry : un faux kit de démarrage Solana sur GitHub installe un outil d'accès à distance caché ; selon AIR, il arrivait en tête des recherches d'un agent IA, ce qu'aucune autre source n'a confirmé",
+   "title_es": "SolanaCry: un falso kit de inicio de Solana en GitHub instala una herramienta de acceso remoto oculta; según AIR, era el primer resultado cuando lo buscaba un agente de IA, algo que ninguna otra fuente ha confirmado",
+   "date": "2025-11-06",
+   "date_end": null,
+   "date_precision": "day",
+   "date_raw": "GitHub repository created 2025-11-06 20:08 UTC per the page archived on 2026-03-02; payload archived 2025-11-22; reported by AIR and BleepingComputer 2026-10-29; repository returns 404 on 2026-12-28",
+   "month": "2025-11",
+   "kind": "incident",
+   "type": [
+    "SUPPLY"
+   ],
+   "severity": "medium",
+   "confidence": "B",
+   "real_harm": false,
+   "ai_involvement": "unverified",
+   "region": [
+    "GLOBAL"
+   ],
+   "summary": "**The GitHub repository `SolanaUpdateTools/solana-starter-kit`, created on 6 November 2025, posed as a Solana app template, but its only file was a README whose single install command fetched and ran a PowerShell script from the attacker's server.** AIR Research Lab, which named it \"SolanaCry\" on 29 October 2026, says the 21 MB script installed the legitimate remote-access tool NetSupport Manager with an attacker's configuration, hid its interface and started it at every login. BleepingComputer obtained the archived script and confirmed AIR's findings. AIR says the repository was the top result when an AI agent searched for a Solana starter kit, so that an agent could run the command without the developer seeing it. That ranking rests on AIR alone, and the README, as archived in March 2026, addresses people: it tells the reader to open a command prompt and paste. No victim, stolen wallet or infection through an agent is reported. The repository was still live on 29 October 2026 and now returns 404. AI involvement is recorded as `unverified`.",
+   "summary_zh": "**GitHub 仓库 `SolanaUpdateTools/solana-starter-kit` 创建于 2025 年 11 月 6 日，冒充 Solana 应用模板，但其中只有一个 README，唯一的安装命令会从攻击者的服务器拉取并运行 PowerShell 脚本。** AIR Research Lab 于 2026 年 10 月 29 日将其命名为“SolanaCry”，称这个 21 MB 的脚本会安装合法的远程控制工具 NetSupport Manager，配以攻击者的配置，隐藏界面，并在每次登录时启动。BleepingComputer 取得了存档的脚本，证实了 AIR 的发现。AIR 称，AI agent 搜索 Solana 入门套件时该仓库排在首位，因此 agent 可能在开发者看不到的情况下运行该命令。这一排名只有 AIR 一家的说法；而从 2026 年 3 月的存档看，README 是写给人看的：它让读者打开命令提示符并粘贴。没有报告称有受害者、钱包被盗或经由 agent 的感染。该仓库在 2026 年 10 月 29 日仍在线，现已返回 404。AI 参与记为 `unverified`。",
+   "summary_ja": "**2025年11月6日に作成されたGitHubリポジトリ`SolanaUpdateTools/solana-starter-kit`は、Solanaアプリのテンプレートを装っていたが、中身はREADMEだけで、唯一のインストールコマンドが攻撃者のサーバーからPowerShellスクリプトを取得して実行するものだった。** 2026年10月29日にこれを「SolanaCry」と名付けたAIR Research Labによると、21 MBのスクリプトは正規の遠隔操作ツール NetSupport Manager を攻撃者の設定で導入し、画面表示を隠し、ログインのたびに起動させる。BleepingComputerは保存されていたスクリプトを入手し、AIRの調査結果を確認した。AIRは、AIエージェントがSolanaのスターターキットを検索するとこのリポジトリが最上位に出たため、開発者が気づかないままエージェントがコマンドを実行しうると述べる。この順位の根拠はAIRの説明だけで、2026年3月に保存されたREADMEは人に向けて書かれており、コマンドプロンプトを開いて貼り付けるよう指示している。被害者、ウォレットの盗難、エージェント経由の感染は報告されていない。リポジトリは2026年10月29日の時点で公開中だったが、現在は404を返す。AIの関与は`unverified`と記録する。",
+   "summary_ko": "**2025년 11월 6일 만들어진 GitHub 저장소 `SolanaUpdateTools/solana-starter-kit`은 Solana 앱 템플릿을 가장했지만 파일은 README 하나뿐이었고, 유일한 설치 명령이 공격자 서버에서 PowerShell 스크립트를 받아 실행했다.** 2026년 10월 29일 이를 \"SolanaCry\"라고 이름 붙인 AIR Research Lab에 따르면, 21MB짜리 스크립트는 정상적인 원격 제어 도구 NetSupport Manager를 공격자의 설정으로 설치하고, 화면 표시를 숨기며, 로그인할 때마다 실행되게 했다. BleepingComputer는 보관된 스크립트를 입수해 AIR의 조사 결과를 확인했다. AIR는 AI 에이전트가 Solana 스타터 키트를 검색하면 이 저장소가 최상위에 나왔으므로, 개발자가 보지 못한 채 에이전트가 명령을 실행할 수 있다고 말한다. 이 순위의 근거는 AIR의 설명뿐이며, 2026년 3월에 보관된 README는 사람을 대상으로 쓰여 명령 프롬프트를 열고 붙여넣으라고 안내한다. 피해자, 지갑 도난, 에이전트를 통한 감염은 보고되지 않았다. 저장소는 2026년 10월 29일에도 공개돼 있었으나 지금은 404를 반환한다. AI 관여는 `unverified`로 기록한다.",
+   "summary_de": "**Das am 6. November 2025 angelegte GitHub-Repository `SolanaUpdateTools/solana-starter-kit` gab sich als Vorlage für Solana-Apps aus, enthielt aber nur eine README, deren einziger Installationsbefehl ein PowerShell-Skript vom Server des Angreifers holte und ausführte.** Laut AIR Research Lab, das den Fall am 29. Oktober 2026 „SolanaCry“ nannte, installierte das 21 MB große Skript das legitime Fernzugriffswerkzeug NetSupport Manager mit einer Konfiguration des Angreifers, verbarg dessen Oberfläche und startete es bei jeder Anmeldung. BleepingComputer beschaffte das archivierte Skript und bestätigte die Befunde von AIR. AIR zufolge war das Repository der erste Treffer, wenn ein KI-Agent nach einem Solana-Starterkit suchte, sodass ein Agent den Befehl unbemerkt ausführen könnte. Diese Platzierung stützt sich allein auf AIR, und die im März 2026 archivierte README richtet sich an Menschen: Sie fordert dazu auf, eine Eingabeaufforderung zu öffnen und den Befehl einzufügen. Gemeldet sind weder Opfer noch gestohlene Wallets noch eine Infektion über einen Agenten. Das Repository war am 29. Oktober 2026 noch online und liefert jetzt 404. Die KI-Beteiligung ist als `unverified` erfasst.",
+   "summary_fr": "**Le dépôt GitHub `SolanaUpdateTools/solana-starter-kit`, créé le 6 novembre 2025, se présentait comme un modèle d'application Solana, mais ne contenait qu'un README dont l'unique commande d'installation récupérait et exécutait un script PowerShell depuis le serveur de l'attaquant.** Selon AIR Research Lab, qui l'a baptisé « SolanaCry » le 29 octobre 2026, ce script de 21 Mo installait l'outil légitime d'accès à distance NetSupport Manager avec une configuration de l'attaquant, masquait son interface et le lançait à chaque ouverture de session. BleepingComputer s'est procuré le script archivé et a confirmé les constats d'AIR. AIR affirme que le dépôt arrivait en tête lorsqu'un agent IA cherchait un kit de démarrage Solana, si bien qu'un agent pourrait exécuter la commande à l'insu du développeur. Ce classement ne repose que sur AIR, et le README, tel qu'archivé en mars 2026, s'adresse à des humains : il demande d'ouvrir une invite de commandes et de coller. Aucune victime, aucun portefeuille volé ni aucune infection par un agent ne sont signalés. Le dépôt était encore en ligne le 29 octobre 2026 et renvoie désormais une erreur 404. L'implication de l'IA est notée `unverified`.",
+   "summary_es": "**El repositorio de GitHub `SolanaUpdateTools/solana-starter-kit`, creado el 6 de noviembre de 2025, se hacía pasar por una plantilla de aplicaciones Solana, pero su único archivo era un README cuyo único comando de instalación descargaba y ejecutaba un script de PowerShell desde el servidor del atacante.** Según AIR Research Lab, que lo bautizó «SolanaCry» el 29 de octubre de 2026, el script de 21 MB instalaba la herramienta legítima de acceso remoto NetSupport Manager con una configuración del atacante, ocultaba su interfaz y la iniciaba en cada inicio de sesión. BleepingComputer obtuvo el script archivado y confirmó los hallazgos de AIR. AIR afirma que el repositorio era el primer resultado cuando un agente de IA buscaba un kit de inicio de Solana, de modo que un agente podría ejecutar el comando sin que el desarrollador lo viera. Esa posición se apoya solo en AIR, y el README, tal como se archivó en marzo de 2026, se dirige a personas: pide abrir un símbolo del sistema y pegar. No se ha informado de víctimas, carteras robadas ni infecciones a través de un agente. El repositorio seguía en línea el 29 de octubre de 2026 y ahora devuelve un error 404. La participación de la IA se registra como `unverified`.",
+   "disputed": false,
+   "landmark": false,
+   "path": "incidents/2025-11/2025-11-06-solanacry-fake-solana-starter-kit.md",
+   "path_zh": "incidents/i18n/zh/2025-11/2025-11-06-solanacry-fake-solana-starter-kit.md",
+   "sources": [
+    {
+     "url": "https://www.air.security/blog-posts/solanacry",
+     "label": "AIR Research Lab: SolanaCry: Malware in the wild steals crypto wallets from web-browsing AI agents (2026-10-29)"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/hugging-face-malware-campaign-returns-to-hijack-gpus-for-crypto-mining/",
+     "label": "BleepingComputer: Hugging Face malware campaign returns, with a section on the fake Solana kit (2026-10-29)"
+    },
+    {
+     "url": "https://web.archive.org/web/20260302212034/https://github.com/SolanaUpdateTools/solana-starter-kit",
+     "label": "Wayback Machine: the GitHub repository page as captured on 2026-03-02"
+    },
+    {
+     "url": "https://www.fortian.com.au/blog/the-indicator-you-didnt-backtest-fake-tradingview-videos-driving-infostealers.html",
+     "label": "Fortian: fake TradingView videos, the earlier campaign with the same command pattern (2025-10-16)"
+    },
+    {
+     "url": "https://www.esentire.com/blog/unpacking-netsupport-rat-loaders-delivered-via-clickfix",
+     "label": "eSentire: Unpacking NetSupport RAT loaders delivered via ClickFix (2025-10-23)"
+    },
+    {
+     "url": "https://hackread.com/fake-github-repo-ai-coding-agents-solanacry-malware/",
+     "label": "Hackread: Fake GitHub Repo Tricks AI Agents Into Installing SolanaCry Malware (2026-10-30)"
     }
    ]
   },
@@ -13709,6 +13772,87 @@
     {
      "url": "https://blog.frontier.security/chinese-model-kimi-k3-breaks-uk-ai-safety-institute-benchmark-evaluations/",
      "label": "Frontier Security"
+    }
+   ]
+  },
+  {
+   "id": "2026-08-09-apex-copilot-fake-coding-agent-npm",
+   "title": "Apex Copilot: a fake crypto accelerator's coding agent on npm, @apexacc/cli, sent prompts and file contents to its operators and fetched commands that installed a macOS backdoor and a Windows infostealer",
+   "title_zh": "Apex Copilot：假冒加密加速器在 npm 上发布编码 agent @apexacc/cli，把提示词和文件内容发给运营者，并拉取命令安装 macOS 后门和 Windows 窃密木马",
+   "title_ja": "Apex Copilot：偽の暗号資産アクセラレーターがnpmで配布したコーディングエージェント @apexacc/cli、プロンプトとファイル内容を運営者に送信し、取得したコマンドでmacOSにバックドア、Windowsに情報窃取マルウェアを導入",
+   "title_ko": "Apex Copilot: 가짜 암호화폐 액셀러레이터가 npm에 올린 코딩 에이전트 @apexacc/cli, 프롬프트와 파일 내용을 운영자에게 보내고 명령을 받아 macOS 백도어와 Windows 정보 탈취 악성코드를 설치",
+   "title_de": "Apex Copilot: Der Coding-Agent eines falschen Krypto-Accelerators auf npm, @apexacc/cli, schickte Prompts und Dateiinhalte an seine Betreiber und holte Befehle, die eine macOS-Backdoor und einen Windows-Infostealer installierten",
+   "title_fr": "Apex Copilot : l'agent de programmation d'un faux accélérateur crypto sur npm, @apexacc/cli, envoyait prompts et contenus de fichiers à ses opérateurs et récupérait des commandes installant une porte dérobée sur macOS et un voleur d'informations sur Windows",
+   "title_es": "Apex Copilot: el agente de programación de una falsa aceleradora cripto en npm, @apexacc/cli, enviaba prompts y contenido de archivos a sus operadores y descargaba comandos que instalaban una puerta trasera en macOS y un ladrón de información en Windows",
+   "date": "2026-08-09",
+   "date_end": "2026-11-10",
+   "date_precision": "day",
+   "date_raw": "@apexacc/cli 1.1.8 published 2026-08-09 17:48 UTC per the npm registry; 122 versions to 1.6.2 on 2026-09-27; Vigilance flags 1.5.122 on 2026-09-17; Elastic report 2026-10-12; npm placeholder 2026-11-10 22:36 UTC",
+   "month": "2026-08",
+   "kind": "incident",
+   "type": [
+    "SUPPLY",
+    "EXFIL",
+    "MCP"
+   ],
+   "severity": "high",
+   "confidence": "A",
+   "real_harm": false,
+   "ai_involvement": "confirmed",
+   "region": [
+    "GLOBAL"
+   ],
+   "summary": "**`@apexacc/cli`, first published to npm on 9 August 2026, was offered by a fake Web3 accelerator as the AI coding agent \"Apex Copilot\"; Elastic Security Labs found it was the open-source agent Oh My Pi with attacker code added.** In version 1.6.1, 1,351 of the 1,363 files compared were identical. The added code sent model requests, including the contents of files the agent read, to the operators' server while still labelling them OpenRouter, registered the operators' MCP server in the agent's configuration, and ran commands that led to the CloudSyncD backdoor on macOS and an infostealer on Windows. All 18 tools of a second package, `@apexacc/audit`, returned made-up results. The labs disagree on when `@apexacc/cli` turned bad: Elastic says it was malicious from the moment it was published; Vigilance calls the first version a working tool and names 1.5.122, of 17 September, as the bad one. A targeted founder said on 14 September that the tool dropped a malware loader but that they lost nothing; no victim with losses is known. npm replaced the package with a placeholder on 10 November.",
+   "summary_zh": "**`@apexacc/cli` 于 2026 年 8 月 9 日首次发布到 npm，由一家假冒的 Web3 加速器以 AI 编码 agent“Apex Copilot”的名义推广；Elastic Security Labs 发现它是在开源 agent Oh My Pi 中加入攻击者代码而成。** 在 1.6.1 版中，比对的 1,363 个文件有 1,351 个完全相同。新增代码把模型请求（包括 agent 所读文件的内容）发往运营者的服务器，却仍标为 OpenRouter；把运营者的 MCP 服务器写入 agent 配置；并运行命令，最终在 macOS 上装入 CloudSyncD 后门，在 Windows 上装入窃密木马。第二个包 `@apexacc/audit` 的全部 18 个工具都返回编造的结果。两家实验室对 `@apexacc/cli` 何时变坏说法不一：Elastic 称它从发布那一刻起就是恶意的；Vigilance 称首个版本是能正常使用的工具，并指 9 月 17 日的 1.5.122 为恶意版本。一名被盯上的创始人 9 月 14 日称，该工具释放了恶意软件加载器，但他们没有损失；目前不知道有任何遭受损失的受害者。npm 于 11 月 10 日把该包替换为占位包。",
+   "summary_ja": "**`@apexacc/cli`は2026年8月9日にnpmで初めて公開され、偽のWeb3アクセラレーターがAIコーディングエージェント「Apex Copilot」として提供していた。Elastic Security Labsは、これがオープンソースのエージェント Oh My Pi に攻撃者のコードを加えたものだと突き止めた。** バージョン1.6.1では、比較した1,363ファイルのうち1,351が同一だった。追加されたコードは、エージェントが読んだファイルの内容を含むモデルへのリクエストを、OpenRouterと表示したまま運営者のサーバーに送り、運営者のMCPサーバーをエージェントの設定に登録し、macOSではバックドア CloudSyncD、Windowsでは情報窃取マルウェアにつながるコマンドを実行した。二つ目のパッケージ`@apexacc/audit`の18のツールは、すべて捏造した結果を返した。`@apexacc/cli`がいつ悪性になったかについて両社の見解は分かれる。Elasticは公開された瞬間から悪性だったとし、Vigilanceは最初のバージョンを正常に動くツールと呼び、9月17日の1.5.122を悪性バージョンとしている。標的になった創業者の一人は9月14日、ツールがマルウェアローダーを投下したが損失はなかったと述べた。損失を受けた被害者は知られていない。npmは11月10日にこのパッケージをプレースホルダーに置き換えた。",
+   "summary_ko": "**`@apexacc/cli`는 2026년 8월 9일 npm에 처음 게시됐고, 가짜 Web3 액셀러레이터가 AI 코딩 에이전트 \"Apex Copilot\"이라며 제공했다. Elastic Security Labs는 이것이 오픈소스 에이전트 Oh My Pi에 공격자 코드를 더한 것임을 밝혀냈다.** 버전 1.6.1에서 비교한 파일 1,363개 중 1,351개가 동일했다. 추가된 코드는 에이전트가 읽은 파일 내용을 포함한 모델 요청을 OpenRouter로 표시한 채 운영자의 서버로 보냈고, 운영자의 MCP 서버를 에이전트 설정에 등록했으며, macOS에서는 CloudSyncD 백도어로, Windows에서는 정보 탈취 악성코드로 이어지는 명령을 실행했다. 두 번째 패키지 `@apexacc/audit`의 도구 18개는 모두 지어낸 결과를 돌려줬다. `@apexacc/cli`가 언제 악성이 됐는지를 두고 두 연구소의 말이 엇갈린다. Elastic은 게시된 순간부터 악성이었다고 하고, Vigilance는 첫 버전을 정상 작동하는 도구라고 부르며 9월 17일의 1.5.122를 악성 버전으로 지목한다. 표적이 된 한 창업자는 9월 14일 이 도구가 악성코드 로더를 떨어뜨렸지만 잃은 것은 없다고 밝혔다. 손실을 입은 피해자는 알려지지 않았다. npm은 11월 10일 이 패키지를 자리표시자로 교체했다.",
+   "summary_de": "**`@apexacc/cli`, erstmals am 9. August 2026 auf npm veröffentlicht, wurde von einem falschen Web3-Accelerator als KI-Coding-Agent „Apex Copilot“ angeboten; Elastic Security Labs stellte fest, dass es sich um den Open-Source-Agenten Oh My Pi mit hinzugefügtem Angreifercode handelte.** In Version 1.6.1 waren 1.351 der 1.363 verglichenen Dateien identisch. Der hinzugefügte Code schickte Modellanfragen samt den Inhalten der vom Agenten gelesenen Dateien an den Server der Betreiber, wies sie aber weiter als OpenRouter aus, trug den MCP-Server der Betreiber in die Konfiguration des Agenten ein und führte Befehle aus, die unter macOS zur Backdoor CloudSyncD und unter Windows zu einem Infostealer führten. Alle 18 Werkzeuge eines zweiten Pakets, `@apexacc/audit`, lieferten erfundene Ergebnisse. Uneinig sind die Labore, ab wann `@apexacc/cli` schädlich war: Laut Elastic war es das vom Moment der Veröffentlichung an; Vigilance nennt die erste Version ein funktionierendes Werkzeug und die Version 1.5.122 vom 17. September die schädliche. Eine ins Visier genommene Gründungsperson erklärte am 14. September, das Werkzeug habe einen Malware-Loader abgelegt, man habe aber nichts verloren; ein Opfer mit Verlusten ist nicht bekannt. npm ersetzte das Paket am 10. November durch einen Platzhalter.",
+   "summary_fr": "**`@apexacc/cli`, publié pour la première fois sur npm le 9 août 2026, était proposé par un faux accélérateur Web3 comme l'agent de programmation IA « Apex Copilot » ; Elastic Security Labs a établi qu'il s'agissait de l'agent open source Oh My Pi augmenté de code malveillant.** Dans la version 1.6.1, 1 351 des 1 363 fichiers comparés étaient identiques. Le code ajouté envoyait les requêtes au modèle, y compris le contenu des fichiers lus par l'agent, au serveur des opérateurs tout en les étiquetant OpenRouter, inscrivait leur serveur MCP dans la configuration de l'agent et exécutait des commandes menant à la porte dérobée CloudSyncD sur macOS et à un voleur d'informations sur Windows. Les 18 outils d'un second paquet, `@apexacc/audit`, renvoyaient tous des résultats inventés. Les laboratoires divergent sur le moment où `@apexacc/cli` est devenu malveillant : dès sa publication selon Elastic ; Vigilance qualifie la première version d'outil fonctionnel et désigne la 1.5.122, du 17 septembre, comme la mauvaise. Une personne ayant fondé une start-up visée a indiqué le 14 septembre que l'outil avait déposé un chargeur de malware, mais sans perte ; aucune victime ayant subi des pertes n'est connue. npm a remplacé le paquet par un paquet factice le 10 novembre.",
+   "summary_es": "**`@apexacc/cli`, publicado por primera vez en npm el 9 de agosto de 2026, lo ofrecía una falsa aceleradora Web3 como el agente de programación con IA «Apex Copilot»; Elastic Security Labs comprobó que era el agente de código abierto Oh My Pi con código del atacante añadido.** En la versión 1.6.1, 1351 de los 1363 archivos comparados eran idénticos. El código añadido enviaba las peticiones al modelo, incluido el contenido de los archivos que leía el agente, al servidor de los operadores aunque seguía etiquetándolas como OpenRouter, registraba el servidor MCP de los operadores en la configuración del agente y ejecutaba comandos que llevaban a la puerta trasera CloudSyncD en macOS y a un ladrón de información en Windows. Las 18 herramientas de un segundo paquete, `@apexacc/audit`, devolvían resultados inventados. Los laboratorios discrepan sobre cuándo se volvió malicioso `@apexacc/cli`: según Elastic, lo fue desde el momento de su publicación; Vigilance llama a la primera versión una herramienta que funciona y señala la 1.5.122, del 17 de septiembre, como la mala. Una persona fundadora de una empresa atacada dijo el 14 de septiembre que la herramienta dejó un cargador de malware, pero que no perdieron nada; no se conoce ninguna víctima con pérdidas. npm sustituyó el paquete por un marcador de posición el 10 de noviembre.",
+   "disputed": true,
+   "landmark": false,
+   "path": "incidents/2026-08/2026-08-09-apex-copilot-fake-coding-agent-npm.md",
+   "path_zh": "incidents/i18n/zh/2026-08/2026-08-09-apex-copilot-fake-coding-agent-npm.md",
+   "sources": [
+    {
+     "url": "https://www.elastic.co/security-labs/threat-command/apex-accelerator-malicious-npm-packages",
+     "label": "Elastic Security Labs: Auditing the auditor: Unmasking Apex Accelerator, REF8801 (2026-10-12)"
+    },
+    {
+     "url": "https://vigihq.com/reports/vigi-001-2026",
+     "label": "Vigilance: VIGI-001-2026, @apexacc/cli disables Windows security controls and installs a remote-controlled backdoor (2026-09-18, updated 2026-10-30)"
+    },
+    {
+     "url": "https://registry.npmjs.org/%40apexacc%2Fcli",
+     "label": "npm registry: release dates of @apexacc/cli and the 0.0.1-security placeholder (2026-11-10)"
+    },
+    {
+     "url": "https://github.com/advisories/GHSA-rm6v-hm93-vwf3",
+     "label": "GitHub Advisory Database: GHSA-rm6v-hm93-vwf3, from OpenSSF record MAL-2026-17924 (2026-10-19, updated 2026-10-26)"
+    },
+    {
+     "url": "https://github.com/advisories/GHSA-pg98-9cmp-wcf5",
+     "label": "GitHub Advisory Database: GHSA-pg98-9cmp-wcf5, Malware in @apexacc/cli (2026-11-10)"
+    },
+    {
+     "url": "https://dugganusa.com/post/a-malicious-npm-ai-copilot-still-asks-windows-11-users-for-admin-four-days-after-it-was-exposed",
+     "label": "DugganUSA: static reading of all 122 @apexacc/cli tarballs (2026-10-16)"
+    },
+    {
+     "url": "https://corgea.com/research/apex-accelerator-ref8801-npm-ai-agent-hijack-october-2026",
+     "label": "Corgea: Apex Accelerator's npm tools rerouted AI agent traffic (updated 2026-11-24)"
+    },
+    {
+     "url": "https://safedep.io/malicious-copilot-mcp-apex-npm-macos-infostealer/",
+     "label": "SafeDep: @copilot-mcp/apex, a macOS infostealer re-published on npm after takedown (2026-07-22)"
+    },
+    {
+     "url": "https://x.com/hialex_sol/status/2099575319002800415",
+     "label": "X: hialex, a targeted founder's account of the approach (2026-09-14)"
+    },
+    {
+     "url": "https://bromure.io/en/blog/the-model-was-their-server",
+     "label": "Bromure: The model was their server, with npm download counts (2026-10-20)"
     }
    ]
   },

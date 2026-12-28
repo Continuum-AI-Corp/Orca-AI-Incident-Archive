@@ -29,7 +29,7 @@ The same pattern was replicated 13 times over 15 months, across 6 vendors. **Thi
 ---
 
 <!-- BEGIN:incidents -->
-## All records (122)
+## All records (123)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -77,6 +77,7 @@ The same pattern was replicated 13 times over 15 months, across 6 vendors. **Thi
 | `2026-06-24` | [BioShocking: dumb the agent down first, then take the password](../incidents/2026-06/2026-06-24-bioshocking-agent-xian-jiao-sha.md) | `IPI` `CRED` | Medium | A | — |
 | `2026-07-02` | ★ [Hidden web instructions make AI agents pay attackers (two in-the-wild campaigns)](../incidents/2026-07/2026-07-02-hidden-web-instructions-payment-fraud.md) | `IPI` `ROGUE` | **Critical** | A | ✅ |
 | `2026-07-07` | [GitLost: GitHub Agentic Workflows leak private repositories](../incidents/2026-07/2026-07-07-gitlost-github-agentic-workflows.md) | `IPI` `EXFIL` | Medium | A | — |
+| `2026-08-09` | [Apex Copilot: a fake crypto accelerator's coding agent on npm, @apexacc/cli, sent prompts and file contents to its operators and fetched commands that installed a macOS backdoor and a Windows infostealer](../incidents/2026-08/2026-08-09-apex-copilot-fake-coding-agent-npm.md) ⚠️ | `SUPPLY` `EXFIL` `MCP` | **High** | A | — |
 | `2026-08-11` | [GhostSplice: splitting one refused request across three trusted channels takes compliance from 42% to 82%](../incidents/2026-08/2026-08-11-ghostsplice-cross-channel-fragmentation.md) | `MCP` `IPI` `EXFIL` | **High** | B | — |
 | `2026-08-17` | [Storm-3358 ran a Hermes Agent ("LOLA") that did nearly all the hands-on hacking of lenders and payment firms; the group's own logs claim hundreds of fraudulent payouts in India, Nigeria and Indonesia, none verified with a victim](../incidents/2026-08/2026-08-17-storm-3358-lola-hermes-agent-lender-payouts.md) | `WEAPON` `EXFIL` | **High** | B | ✅ |
 | `2026-08-18` | [CoSnitch (CVE-2026-24301)](../incidents/2026-08/2026-08-18-cosnitch.md) | `IPI` `EXFIL` | **High** | A | — |

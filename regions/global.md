@@ -8,7 +8,7 @@ vendor policy moves all sit here. It is the largest group in the archive; the
 high share follows from that rule, not from a lack of geography.
 
 <!-- BEGIN:incidents -->
-## All records (403)
+## All records (405)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -95,6 +95,7 @@ high share follows from that rule, not from a lack of geography.
 | `2025-11-01` | ★ [ShadowRay 2.0 (Ray framework)](../incidents/2025-11/2025-11-01-shadowray-2-ray-framework.md) ⚠️ | `INFRA` | **Critical** | B | ✅ |
 | `2025-11-03` | [SesameOp](../incidents/2025-11/2025-11-03-sesameop.md) | `WEAPON` | **High** | A | ✅ |
 | `2025-11-05` | [GTIG: PROMPTFLUX / PROMPTSTEAL](../incidents/2025-11/2025-11-05-gtig-promptflux-promptsteal.md) | `WEAPON` | **High** | A | ✅ |
+| `2025-11-06` | [SolanaCry: a fake Solana starter kit on GitHub installs a hidden remote-access tool; AIR says it was the top result when an AI agent searched for one, a claim no other source has confirmed](../incidents/2025-11/2025-11-06-solanacry-fake-solana-starter-kit.md) | `SUPPLY` | Medium | B | — |
 | `2025-11-07` | [Whisper Leak side channel](../incidents/2025-11/2025-11-07-whisper-leak-ce-xin-dao.md) | `OTHER` | Medium | A | — |
 | `2025-11-13` | ★ [GTG-1002: first AI-orchestrated cyber-espionage campaign](../incidents/2025-11/2025-11-13-gtg-1002-first-ai-orchestrated-espionage.md) | `WEAPON` | **Critical** | A | ✅ |
 | `2025-11-14` | [EchoGram: one word flips an AI guardrail's verdict](../incidents/2025-11/2025-11-14-echogram-yi-ci-fan-zhuan.md) | `OTHER` | Medium | A | — |
@@ -259,6 +260,7 @@ high share follows from that rule, not from a lack of geography.
 | `2026-08-06` | ★ [Unauthenticated Langflow RCE added to CISA KEV](../incidents/2026-08/2026-08-06-langflow-rce-cisa-kev.md) | `INFRA` | **Critical** | A | ✅ |
 | `2026-08-06` | [1Password: AI patches fully fix only 26% of the time](../incidents/2026-08/2026-08-06-password-bu-ding-wan-quan.md) | `GOV` | Info | A | · |
 | `2026-08-07` | [OpenAI: next-generation model Astra may reach Critical cyber capability](../incidents/2026-08/2026-08-07-astra-critical-yi-dai-mo.md) | `GOV` | Info | A | · |
+| `2026-08-09` | [Apex Copilot: a fake crypto accelerator's coding agent on npm, @apexacc/cli, sent prompts and file contents to its operators and fetched commands that installed a macOS backdoor and a Windows infostealer](../incidents/2026-08/2026-08-09-apex-copilot-fake-coding-agent-npm.md) ⚠️ | `SUPPLY` `EXFIL` `MCP` | **High** | A | — |
 | `2026-08-10` | [Deadbugz: an MCP server that turns hostile on the third tool call, pushed to 23 repositories in 74 minutes](../incidents/2026-08/2026-08-10-deadbugz-mcp-supply-chain.md) | `SUPPLY` `MCP` `CRED` | **High** | A | — |
 | `2026-08-11` | [GhostSplice: splitting one refused request across three trusted channels takes compliance from 42% to 82%](../incidents/2026-08/2026-08-11-ghostsplice-cross-channel-fragmentation.md) | `MCP` `IPI` `EXFIL` | **High** | B | — |
 | `2026-08-17` | [AI finds a flaw AI helped write: Snowflake's Jira token](../incidents/2026-08/2026-08-17-snowflake-jira-zhao-dao-can.md) | `CRED` `SUPPLY` | **High** | A | ✅ |

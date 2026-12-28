@@ -32,7 +32,7 @@
 ---
 
 <!-- BEGIN:incidents -->
-## All records (99)
+## All records (101)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -57,6 +57,7 @@
 | `2025-09-25` | [postmark-mcp malicious npm package](../incidents/2025-09/2025-09-25-postmark-mcp-npm.md) | `MCP` `SUPPLY` | **High** | A | ✅ |
 | `2025-10-01` | [Framelink Figma MCP RCE](../incidents/2025-10/2025-10-01-framelink-figma-mcp-rce.md) | `MCP` | Medium | A | — |
 | `2025-10-22` | [Shadow Escape: first zero-click agent attack over MCP](../incidents/2025-10/2025-10-22-shadow-escape-mcp-agent.md) | `MCP` `EXFIL` | **High** | A | — |
+| `2025-11-06` | [SolanaCry: a fake Solana starter kit on GitHub installs a hidden remote-access tool; AIR says it was the top result when an AI agent searched for one, a claim no other source has confirmed](../incidents/2025-11/2025-11-06-solanacry-fake-solana-starter-kit.md) | `SUPPLY` | Medium | B | — |
 | `2025-11-21` | ★ [Shai-Hulud 2.0](../incidents/2025-11/2025-11-21-shai-hulud.md) | `SUPPLY` `CRED` | **Critical** | A | ✅ |
 | `2025-12-01` | [Three CVEs in Anthropic's Git MCP Server](../incidents/2025-12/2025-12-01-anthropic-git-mcp-server.md) ⚠️ | `MCP` | Medium | A | — |
 | `2025-12-01` | [MCP TypeScript SDK DNS rebinding](../incidents/2025-12/2025-12-01-mcp-typescript-sdk-dns.md) | `MCP` | Medium | A | — |
@@ -95,6 +96,7 @@
 | `2026-07-31` | [Exposed by Design: a dynamic audit of 414 internet-facing MCP servers finds 68 vulnerabilities](../incidents/2026-07/2026-07-31-exposed-by-design-mcp-servers.md) | `MCP` `INFRA` | Medium | B | — |
 | `2026-08-04` | ★ [CHAINDROP npm worm](../incidents/2026-08/2026-08-04-chaindrop-npm-ru-chong.md) | `SUPPLY` `CRED` | **Critical** | A | ✅ |
 | `2026-08-05` | [AWS Transform MCP arbitrary file write](../incidents/2026-08/2026-08-05-aws-transform-mcp.md) | `MCP` | **High** | A | — |
+| `2026-08-09` | [Apex Copilot: a fake crypto accelerator's coding agent on npm, @apexacc/cli, sent prompts and file contents to its operators and fetched commands that installed a macOS backdoor and a Windows infostealer](../incidents/2026-08/2026-08-09-apex-copilot-fake-coding-agent-npm.md) ⚠️ | `SUPPLY` `EXFIL` `MCP` | **High** | A | — |
 | `2026-08-10` | [Deadbugz: an MCP server that turns hostile on the third tool call, pushed to 23 repositories in 74 minutes](../incidents/2026-08/2026-08-10-deadbugz-mcp-supply-chain.md) | `SUPPLY` `MCP` `CRED` | **High** | A | — |
 | `2026-08-11` | [GhostSplice: splitting one refused request across three trusted channels takes compliance from 42% to 82%](../incidents/2026-08/2026-08-11-ghostsplice-cross-channel-fragmentation.md) | `MCP` `IPI` `EXFIL` | **High** | B | — |
 | `2026-08-17` | [AI finds a flaw AI helped write: Snowflake's Jira token](../incidents/2026-08/2026-08-17-snowflake-jira-zhao-dao-can.md) | `CRED` `SUPPLY` | **High** | A | ✅ |
