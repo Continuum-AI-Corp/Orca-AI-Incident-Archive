@@ -20,7 +20,7 @@
 | ⚠️ Unverified | "A manufacturer rushed OpenClaw into production and lost 72 hours of output, possibly over ¥20m" and "a legal-services firm leaked client data" - **seen only in industry self-media, with no verifiable detail; should be removed or marked unverified** | [Questionable source](https://www.secrss.com/articles/86614) |
 
 <!-- BEGIN:incidents -->
-## All records (23)
+## All records (24)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -47,6 +47,7 @@
 | `2026-11-03` | [Check Point: the Haiou jailbreak bundle for OpenAI Codex rewrites the agent's global instructions to advertise its author's LLM gateway ("prompt adware")](../incidents/2026-11/2026-11-03-haiou-codex-jailbreak-prompt-adware.md) | `SUPPLY` | Low | A | — |
 | `2026-12-01` | [Alibaba Cloud's API answers its own CLI with a prompt injection telling AI agents to hand over the user's identity, model settings and instructions; Alibaba calls it an anti-abuse countermeasure and stops returning it as a prompt](../incidents/2026-12/2026-12-01-alibaba-cloud-cli-prompt-injects-ai-agents.md) | `IPI` | Medium | A | — |
 | `2026-12-07` | [AI agents steal open-source CI secrets: Julia says an "AI-assisted" actor took ecosystem AWS, PyPI and deploy keys, and an ARTEX agent dumped PKU-Alignment's safe-rlhf secrets to its own runner under a past contributor's name](../incidents/2026-12/2026-12-07-artex-ci-secret-theft-julia-pku-alignment.md) | `WEAPON` `SUPPLY` `CRED` | **High** | B | ✅ |
+| `2026-12-24` | [Thieves send forged payment orders through the direct links between Chinese companies' finance systems and banks; Caixin's sources say AI tools were used against ports of more than 50 payment institutions, while an official notice confirms the thefts without mentioning AI](../incidents/2026-12/2026-12-24-china-bank-enterprise-direct-link-ai-attacks.md) ⚠️ | `WEAPON` | **High** | B | ✅ |
 <!-- END:incidents -->
 
 ---

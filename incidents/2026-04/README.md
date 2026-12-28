@@ -19,7 +19,7 @@ pie showData
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
-| `04-01` | [Three CVEs in the Claude Code GitHub Action: a PR title steals your API key](2026-04-01-claude-code-github-action.md) | `IPI` `CRED` | **High** | A | — |
+| `04-01` | [Comment and Control: a pull request title makes Anthropic's Claude Code Security Review leak its API key, and the same pattern works on Google's Gemini CLI Action and GitHub Copilot Agent](2026-04-01-claude-code-github-action.md) | `IPI` `CRED` | **High** | A | — |
 | `04-01` | [Google Vertex AI "Double Agent" permission abuse](2026-04-01-google-vertex-double-agent.md) | `INFRA` | Medium | A | — |
 | `04-06` | [OpenClaw's CVE rate: 2.2 per day](2026-04-06-openclaw-chan-chu-su-lv.md) | `INFRA` | Info | B | · |
 | `04-07` | [Flowise CVE-2025-59528 exploited in the wild](2026-04-07-flowise-ye-li-yong.md) | `INFRA` | **High** | A | ✅ |

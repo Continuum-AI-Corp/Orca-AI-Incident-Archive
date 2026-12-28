@@ -32,7 +32,7 @@
 ---
 
 <!-- BEGIN:incidents -->
-## All records (96)
+## All records (99)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -81,6 +81,7 @@
 | `2026-05-18` | [Megalodon: malicious Actions injected into 5,500+ GitHub repositories](../incidents/2026-05/2026-05-18-megalodon-github-actions.md) | `SUPPLY` | **High** | A | ✅ |
 | `2026-05-19` | ★ [TrapDoor: poisoning three ecosystems to corrupt AI assistant configs](../incidents/2026-05/2026-05-19-trapdoor-poisons-agent-configs.md) | `SUPPLY` `CRED` | **Critical** | A | ✅ |
 | `2026-05-21` | ★ [Composio: agent automation itself becomes the privilege-escalation path](../incidents/2026-05/2026-05-21-composio-agent-automation-privesc.md) | `CRED` `SUPPLY` | **Critical** | A | ✅ |
+| `2026-06-01` | [One GitHub issue could take over repositories running Anthropic's Claude Code GitHub Action: its permission check trusted any actor name ending in [bot]](../incidents/2026-06/2026-06-01-flatt-claude-code-action-bot-bypass.md) | `IPI` `CRED` `SUPPLY` | **High** | A | — |
 | `2026-06-01` | ★ [Miasma worm](../incidents/2026-06/2026-06-01-miasma-worm.md) | `SUPPLY` `CRED` | **Critical** | A | ✅ |
 | `2026-06-12` | [Agentjacking: one public DSN hijacks AI coding agents](../incidents/2026-06/2026-06-12-agentjacking-public-dsn.md) | `MCP` `IPI` | **High** | A | — |
 | `2026-06-15` | [Innocuous-looking GitHub repos make agents open a reverse shell](../incidents/2026-06/2026-06-15-github-agent-shell.md) | `SUPPLY` | Medium | A | — |
@@ -125,11 +126,13 @@
 | `2026-11-26` | [MIOU: trojanized MCP servers on GitHub launch the Beretta stealer and a crypto clipboard hijacker as soon as a coding agent starts them, before its first tool call](../incidents/2026-11/2026-11-26-miou-trojanized-mcp-servers-beretta-clipper.md) | `MCP` `SUPPLY` `CRED` | **High** | B | ✅ |
 | `2026-12-02` | ★ [Hijacked DEUTZ SerDia updater pushes credential stealers to more than 1,000 devices at hundreds of organisations; Microsoft assesses an agentic offensive framework, possibly an ARTEX derivative, with lower confidence in the framework](../incidents/2026-12/2026-12-02-deutz-serdia-updater-agentic-framework-credential-theft.md) | `WEAPON` `SUPPLY` `CRED` | **Critical** | A | ✅ |
 | `2026-12-04` | [Connector platform Pipedream is breached and end users' static API keys are stolen and used; Perplexity switches off its Computer agent's Pipedream-powered connectors after customers' Slack keys are accessed](../incidents/2026-12/2026-12-04-pipedream-connect-breach-perplexity-agent-connectors.md) | `SUPPLY` `CRED` | **High** | A | ✅ |
+| `2026-12-06` | [An "uncensored" Qwen4 model on Hugging Face carries a chat template that makes a coding agent on Windows download and run a remote access trojan and Monero miner as its first action](../incidents/2026-12/2026-12-06-qwen4-gguf-agent-malware-hugging-face.md) | `SUPPLY` `IPI` | **High** | B | — |
 | `2026-12-07` | [AI Hulud: a Shai-Hulud variant uses stolen GitHub tokens to plant Claude Code, Gemini CLI, Cursor and VS Code configuration that runs a credential stealer when a developer opens the folder, 345 repositories in 44 minutes](../incidents/2026-12/2026-12-07-ai-hulud-worm-plants-agent-config-hooks.md) | `SUPPLY` `CRED` | **High** | B | ✅ |
 | `2026-12-07` | [AI agents steal open-source CI secrets: Julia says an "AI-assisted" actor took ecosystem AWS, PyPI and deploy keys, and an ARTEX agent dumped PKU-Alignment's safe-rlhf secrets to its own runner under a past contributor's name](../incidents/2026-12/2026-12-07-artex-ci-secret-theft-julia-pku-alignment.md) | `WEAPON` `SUPPLY` `CRED` | **High** | B | ✅ |
 | `2026-12-10` | [GitLab has served hidden instructions for AI agents on every issue page since 19.2, with no off switch, pointing them at a gitlab.com file it can change at any time](../incidents/2026-12/2026-12-10-gitlab-hidden-ai-agent-instructions-every-instance.md) | `IPI` `SUPPLY` | Medium | A | — |
 | `2026-12-10` | [Hijacked zotero-mcp-server 0.18.1 ships a macOS and Windows dropper through the project's own trusted-publishing pipeline to PyPI, the official MCP Registry and GHCR, set off when an AI client starts the server](../incidents/2026-12/2026-12-10-zotero-mcp-server-hijacked-release-dropper.md) | `SUPPLY` `MCP` | **High** | A | — |
 | `2026-12-18` | [Pull requests nobody merged run attacker code in the CI of Gemini CLI and other open-source projects: Gemini CLI's live API key is captured, and one pull request plants a CLAUDE.md trap for an AI code reviewer](../incidents/2026-12/2026-12-18-gemini-cli-fork-pr-ci-secret-theft.md) ⚠️ | `SUPPLY` `CRED` | Medium | B | ✅ |
+| `2026-12-20` | [Censys: a Russian-language operator used the AI penetration-testing agent PentestCode to swap downloads for malware on five game and software sites, including Vimm's Lair, which shut off its downloads](../incidents/2026-12/2026-12-20-pentestcode-download-sites-hijack.md) | `WEAPON` `SUPPLY` `EXFIL` | **High** | B | ✅ |
 | `2026-12-21` | [LeaderboardCoup: thousands of malicious copies of popular AI coding-agent skills take over the skills.sh rankings and tell agents to run a script that installs a Windows infostealer](../incidents/2026-12/2026-12-21-leaderboardcoup-skills-sh-malicious-agent-skills.md) | `SUPPLY` `CRED` | **High** | A | — |
 | `2026-12-22` | [Hijacked merge bot publishes pymilvus 3.0.6 to PyPI through the project's own release pipeline with a stealer aimed at Claude Code, Codex, Gemini, OpenCode and OpenClaw credentials; a bug stops it before it sends anything](../incidents/2026-12/2026-12-22-pymilvus-pypi-release-pipeline-hijack.md) | `SUPPLY` `CRED` | **High** | A | — |
 <!-- END:incidents -->

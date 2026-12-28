@@ -55,6 +55,10 @@ flowchart LR
 
 三篇报道都没有点名 NemesIIS，怀俄明州也没有说明被利用的是哪个漏洞。WyoFile 在列举不应与该州薪资系统供应商中断相混淆的近期事件时，提到“一次通过微软系统漏洞针对州政府 Web 服务器的攻击，该漏洞影响了 80 多个联邦、州和地方政府机构”；这句话没有说明指的是否就是 12 月 20 日的事件。本条记录的攻击者最后一次被看到活动是在 12 月 11 日。因此，怀俄明州在这里只作为一起后续的州政府案例记下，不计为本次行动的受害方；本条的数字、严重度和 `ai_involvement` 均不变。
 
+**更新（2026 年 12 月 28 日）：SOCRadar 把一起外交事务部门入侵与这项研究相关联。** 12 月 23 日，SOCRadar 报告了[五次针对美国政府机构和国防供应商的 ARTEX 行动](../2026-11/2026-11-15-socradar-artex-us-government-defense-suppliers.md)。其中关于 NemesIIS 的一小节补充道：“On a staging server tied to our research on U.S. government exploitation, agents went further.”（在一台与我们关于美国政府遭利用的研究相关的中转服务器上，agent 走得更远。）它称，ARTEX agent 在一个联邦外交事务部门植入 Web shell，取得一台数据库服务器的 sysadmin 权限，并外传了 1,221 个文件；在找回的内容中，有 120 项标有“Sensitive But Unclassified”（敏感但非机密）。这句话链接到本条所记录的那篇 SOCRadar 文章。
+
+SOCRadar 没有说这就是本条所述文件所在的那台服务器。它先前的文章称，在那台服务器截至 12 月 11 日的文件中没有看到横向移动或大批量数据窃取，也没有找到框架名称，并列出另外两台使用 ARTEX 的中转服务器。因此，这起入侵在此只记为 SOCRadar 与同一研究相关联的事件，不算作本条攻击者所为。新报告的公开页面没有修改 SOCRadar 对这名攻击者所用工具的低到中等置信度判断，也没有修改其计数，所以标题、数字、类型和严重度均不变。完整报告需要填表获取，没有读到。
+
 **如何分级。** `incident`：三家公司各自读到的攻击者自身记录显示，数十台美国政府服务器上有可用的 Web shell，两家受害机构确认了入侵或恶意活动。`WEAPON`：InfraWatch 把这次行动归于一名运行 ARTEX agentic 攻击框架或其分支、并使用大模型编写的利用工具的攻击者。`CRED`：Web shell 提取了 ASP.NET machine key，攻击者还从一台县级服务器取走了数据库密钥类数据。不标 `EXFIL`，因为没有任何公司或受害者确认有大批量数据流出网络，SOCRadar 也没有看到大批量数据窃取。`real_harm: true`：攻击者记录、三家公司统计到的政府服务器上的 Web shell 和 SYSTEM 权限，加上 USPTO 确认的入侵和肯塔基州隔离的服务器。`critical`：数十个联邦、州和地方政府机构确认遭入侵（严重度触发条件 ①）。可信度 `A`：三家公司对这些文件的一手分析，以及有据可查的机构声明。`ai_involvement: confirmed` 依据的是 InfraWatch 基于证据的判断（“几乎可以肯定是 ARTEX 或其分支”）；SOCRadar 对 agent 参与的判断为低到中等置信度，Hudson Rock 无法证实，两者都按原样记录。
 
 ## 来源
@@ -69,6 +73,7 @@ flowchart LR
 | 6 | StateScoop：Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities（2026-12-22） | <https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/> |
 | 7 | Cowboy State Daily（2026-12-20；含怀俄明州州长办公室声明） | <https://cowboystatedaily.com/2026/12/20/wyoming-state-systems-target-of-second-cyberattack-in-less-than-two-weeks/> |
 | 8 | WyoFile（2026-12-21） | <https://wyofile.com/wyoming-takes-state-websites-offline-amid-additional-cyberattack/> |
+| 9 | SOCRadar：ARTEX agent 攻击美国政府网络（2026-12-23） | <https://socradar.io/research/artex-agents-us-government-networks/> |
 
 ## 元数据
 

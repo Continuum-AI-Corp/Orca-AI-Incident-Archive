@@ -13,11 +13,11 @@
 </p>
 
 <!-- BEGIN:badges -->
-<p align="center"><img alt="Einträge" src="https://img.shields.io/badge/Eintr%C3%A4ge-512-48545A?style=flat-square"> <img alt="Monate" src="https://img.shields.io/badge/Monate-25-48545A?style=flat-square"> <img alt="kritisch" src="https://img.shields.io/badge/kritisch-59-88091D?style=flat-square"> <img alt="mit echtem Schaden" src="https://img.shields.io/badge/mit_echtem_Schaden-218-B23B40?style=flat-square"> <img alt="Primärquellen" src="https://img.shields.io/badge/Prim%C3%A4rquellen-1454_URL-157A41?style=flat-square"> <img alt="Lizenz" src="https://img.shields.io/badge/Lizenz-CC_BY_4.0-2359A8?style=flat-square"></p>
+<p align="center"><img alt="Einträge" src="https://img.shields.io/badge/Eintr%C3%A4ge-533-48545A?style=flat-square"> <img alt="Monate" src="https://img.shields.io/badge/Monate-25-48545A?style=flat-square"> <img alt="kritisch" src="https://img.shields.io/badge/kritisch-59-88091D?style=flat-square"> <img alt="mit echtem Schaden" src="https://img.shields.io/badge/mit_echtem_Schaden-233-B23B40?style=flat-square"> <img alt="Primärquellen" src="https://img.shields.io/badge/Prim%C3%A4rquellen-1630_URL-157A41?style=flat-square"> <img alt="Lizenz" src="https://img.shields.io/badge/Lizenz-CC_BY_4.0-2359A8?style=flat-square"></p>
 <!-- END:badges -->
 
 <!-- BEGIN:thesis -->
-Die Abdeckung reicht von **2025-01** bis **2026-12-22** — 512 Einträge zu Sicherheitsvorfällen mit KI-Agenten, Monat für Monat, dazu ein Vorläufer bis zurück zu 2024-12-01. Jeder Eintrag ist eine einzelne Markdown-Datei mit YAML-Kopf, Angriffsketten-Diagramm und **mindestens einer anklickbaren Primärquelle**. Von den 512 Einträgen haben nur **218 ein bestätigtes Opfer**.
+Die Abdeckung reicht von **2025-01** bis **2026-12-27** — 533 Einträge zu Sicherheitsvorfällen mit KI-Agenten, Monat für Monat, dazu ein Vorläufer bis zurück zu 2024-12-01. Jeder Eintrag ist eine einzelne Markdown-Datei mit YAML-Kopf, Angriffsketten-Diagramm und **mindestens einer anklickbaren Primärquelle**. Von den 533 Einträgen haben nur **233 ein bestätigtes Opfer**.
 <!-- END:thesis -->
 
 Dieses Archiv dreht sich um eine Unterscheidung, die die meisten Vorfall-Listen verwischen:
@@ -75,11 +75,11 @@ Jeder Eintrag beantwortet zuerst drei Fragen — gab es ein bestätigtes Opfer (
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `8` ★1 | `6` | `6` | `6` | `7` | `11` | `10` ★2 | `15` ★2 | `10` ★1 | `15` | `13` ★3 | `14` |
 
-**2026** (390 Einträge)
+**2026** (411 Einträge)
 
 | [01](../../incidents/2026-01/README.md) | [02](../../incidents/2026-02/README.md) | [03](../../incidents/2026-03/README.md) | [04](../../incidents/2026-04/README.md) | [05](../../incidents/2026-05/README.md) | [06](../../incidents/2026-06/README.md) | [07](../../incidents/2026-07/README.md) | [08](../../incidents/2026-08/README.md) | [09](../../incidents/2026-09/README.md) | [10](../../incidents/2026-10/README.md) | [11](../../incidents/2026-11/README.md) | [12](../../incidents/2026-12/README.md) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `32` ★3 | `30` ★7 | `30` ★5 | `82` ★8 | `38` ★4 | `44` ★2 | `38` ★5 |
+| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `33` ★3 | `31` ★7 | `30` ★5 | `82` ★8 | `39` ★4 | `48` ★2 | `52` ★5 |
 
 <sub>`n` = Einträge des Monats, ★ = davon `critical`</sub>
 <!-- END:months -->
@@ -175,10 +175,10 @@ Vollständige Kriterien: [docs/scope.md](../../docs/scope.md).
 <!-- BEGIN:quality -->
 |  |  |
 |---|---|
-| Quell-Links | 1537 Links aus 1454 eindeutigen URLs |
+| Quell-Links | 1718 Links aus 1630 eindeutigen URLs |
 | Einträge ohne Quelle | **0** — keine Quelle, kein Eintrag |
-| Grad A (Primärquelle) | 432 |
-| Als umstritten markiert | 22 |
+| Grad A (Primärquelle) | 446 |
+| Als umstritten markiert | 23 |
 | Verifikationsrunden | 4 |
 <!-- END:quality -->
 
@@ -193,7 +193,7 @@ Diese vier Runden löschten zwei erfundene Einträge, korrigierten PaperCuts „
 @misc{orca_ai_incident_archive,
   title  = {Orca AI Incident Archive: An open database of real-world AI agent incidents},
   year   = {2026},
-  note   = {512 Einträge, 2025-01 bis 2026-12; 218 mit bestätigtem realen Schaden},
+  note   = {533 Einträge, 2025-01 bis 2026-12; 233 mit bestätigtem realen Schaden},
   url    = {https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive}
 }
 ```
@@ -219,4 +219,4 @@ Dieses Archiv erfasst **ausschließlich öffentlich bekannt gewordene Ereignisse
 
 ---
 
-<sub><!-- BEGIN:footer -->Erstellt am 2026-12-22 · 512 Einträge · 25 Monate<!-- END:footer --></sub> · <sub>Struktur: [SCHEMA.md](../../SCHEMA.md) · Daten: [dist/](../../dist/README.md)</sub>
+<sub><!-- BEGIN:footer -->Erstellt am 2026-12-27 · 533 Einträge · 25 Monate<!-- END:footer --></sub> · <sub>Struktur: [SCHEMA.md](../../SCHEMA.md) · Daten: [dist/](../../dist/README.md)</sub>

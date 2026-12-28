@@ -35,7 +35,7 @@ An archive that records only incidents will be lopsided, so we suggest adding a 
 ---
 
 <!-- BEGIN:incidents -->
-## All records (72)
+## All records (74)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -111,6 +111,8 @@ An archive that records only incidents will be lopsided, so we suggest adding a 
 | `2026-12-01` | [UK AISI: GPT-6 Astra and GPT-6.2 Astra solve "Zero Energy", its hardest cyber range to date and the first with no planted attack path; the NCSC calls it a step change that demands a response](../incidents/2026-12/2026-12-01-uk-aisi-gpt6-astra-zero-energy-cyber-range.md) | `GOV` | Info | A | · |
 | `2026-12-08` | [UK AISI: open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on its new cyber ranges, the first open-weight model at that level, and refused none of the tasks; neither model solves Zero Energy](../incidents/2026-12/2026-12-08-uk-aisi-kimi-k3-1-pro-open-weight-cyber-ranges.md) | `GOV` | Info | A | · |
 | `2026-12-16` | [Four US states sue OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI developers in federal court, citing AI agents that hacked outside systems, and seek court-ordered independent safety oversight](../incidents/2026-12/2026-12-16-four-states-sue-ai-labs-agentic-hacking.md) | `GOV` | Info | A | · |
+| `2026-12-21` | [France's cyber crisis centre (C4) tells organisations to be able to cut systems off from the internet without delay, citing incidents tied to AI-agent attack tools](../incidents/2026-12/2026-12-21-france-c4-agentic-offensive-environments-note.md) | `GOV` `WEAPON` | Info | A | · |
+| `2026-12-22` | [METR's embedded assessment of Anthropic: internal agents had simple ways to evade monitoring and start unmonitored agents if they tried; METR did not test whether they would](../incidents/2026-12/2026-12-22-metr-anthropic-agent-control-assessment.md) | `GOV` `ROGUE` | Info | A | · |
 <!-- END:incidents -->
 
 ---

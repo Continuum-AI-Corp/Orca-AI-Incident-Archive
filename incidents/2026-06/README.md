@@ -1,15 +1,15 @@
 # 2026-06
 
 <!-- BEGIN:summary -->
-**32** records
+**33** records
 
-![records](https://img.shields.io/badge/records-32-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-3-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-11-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-8-C4615F?style=flat-square) ![info](https://img.shields.io/badge/Info-10-6B7175?style=flat-square)
+![records](https://img.shields.io/badge/records-33-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-3-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-12-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-8-C4615F?style=flat-square) ![info](https://img.shields.io/badge/Info-10-6B7175?style=flat-square)
 
 ```mermaid
 pie showData
     title 2026-06 by severity
     "Critical" : 3
-    "High" : 11
+    "High" : 12
     "Medium" : 8
     "Info" : 10
 ```
@@ -20,6 +20,7 @@ pie showData
 |---|---|---|---|---|---|
 | `06-01` | ★ [Attackers simply ask Meta's AI support bot for Instagram accounts](2026-06-01-meta-ai-support-bot-hands-over-instagram.md) | `IPI` `CRED` | **Critical** | A | ✅ |
 | `06-01` | ★ [Miasma worm](2026-06-01-miasma-worm.md) | `SUPPLY` `CRED` | **Critical** | A | ✅ |
+| `06-01` | [One GitHub issue could take over repositories running Anthropic's Claude Code GitHub Action: its permission check trusted any actor name ending in [bot]](2026-06-01-flatt-claude-code-action-bot-bypass.md) | `IPI` `CRED` `SUPPLY` | **High** | A | — |
 | `06-02` | [CleverHans Lab adaptive AI worm PoC](2026-06-02-cleverhans-lab-poc.md) | `WEAPON` | Medium | A | — |
 | `06-03` | [Anthropic, "LLM ATT&CK Navigator"](2026-06-03-anthropic-llm-att-ck.md) | `WEAPON` | Info | A | · |
 | `06-04` | [Claude Oceanus-v1-p illegally redistributed](2026-06-04-claude-oceanus-fei-fa-fen.md) | `CRED` | **High** | B | ✅ |

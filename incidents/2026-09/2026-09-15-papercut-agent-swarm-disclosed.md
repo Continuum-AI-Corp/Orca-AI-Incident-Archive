@@ -124,6 +124,7 @@ flowchart LR
 - `2026-09-10` [Anthropic September threat intelligence report](2026-09-10-anthropic-september-threat-report.md)<br>  <sub>Anthropic September threat intelligence report</sub>
 - `2026-09-02` [Unit 42: AI agents compress two weeks of intrusion work into 10 hours](2026-09-02-unit-agent-liang-ru-qin.md)<br>  <sub>Unit 42: AI agents compress two weeks of intrusion work into 10 hours</sub>
 - `2026-08-28` [PaperCut AI agent swarm campaign begins](../2026-08/2026-08-28-papercut-agent-swarm-campaign-begins.md)<br>  <sub>PaperCut AI agent swarm campaign begins</sub>
+- `2026-12-24` [PaperCut warns that unpatched flaws in its NG and MF print servers are being exploited with what it calls "complex AI generated multi-step attacks"; Anthropic's security lab detected the activity](../2026-12/2026-12-24-papercut-ai-generated-exploit-chain-zero-days.md)<br>  <sub>A second wave against PaperCut, through flaws still unpatched in late December; no link between the attackers is established</sub>
 
 ---
 

@@ -68,6 +68,10 @@ sources:
     label: "StateScoop (2026-12-22)"
   - url: https://kansasreflector.com/2026/12/21/officials-offer-way-to-file-weekly-kansas-unemployment-claims-after-cyberattack/
     label: "Kansas Reflector (2026-12-21)"
+  - url: https://kansasreflector.com/2026/12/23/some-kansans-go-without-unemployment-payments-ahead-of-holidays-as-state-recovers-from-data-breach/
+    label: "Kansas Reflector (2026-12-23)"
+  - url: https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/
+    label: "StateScoop: Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities (2026-12-22)"
 disputed: false
 landmark: false
 scan_month: 2026-12
@@ -119,6 +123,10 @@ flowchart LR
 
 *Why `ai_involvement` changes.* Was `unverified`; now `confirmed`. The archive's test is whether a primary source confirms AI involvement. Until 21 December the attribution rested on Maryland's general statements and on unnamed states. Kansas is a named victim reporting an investigation of its own system, and StateScoop calls it the first state to confirm publicly that an AI agent was used to gain unauthorised access. The limit is that only Kansas has done so and that it has published no evidence, so the confirmation covers one incident in the wave; the warning above says this. In the same StateScoop article TJ Sayers of the Center for Internet Security describes the attackers as using "agentic offensive frameworks", but he speaks of the wave in general and adds that the attacks do not necessarily share a vulnerability or vendor. Severity stays `high`: the Kansas exposure may be large, but its size has not been stated.
 
+**Update (28 December 2026) — partial recovery, and a separate attack in Wyoming.** Kansas Reflector reported on 23 December that Kansas had reopened its phone lines and, from Saturday 19 December, an online form for missed weekly certifications, and had paid out $2.6 million to 2,930 claimants; new claims still could not be filed. About 7,000 Kansans were regularly receiving benefits as of 5 December. It names the vendor running the Kansas system as Tata Consultancy Services and writes that "Thousands of people could have had their personal information compromised". It adds that New Jersey's system was completely restored, those of Wisconsin, Pennsylvania, South Carolina, South Dakota and Missouri were partly or wholly available, and Maryland's and Texas's appeared to be unavailable. Citing the Wall Street Journal, it puts the number of states affected closer to 40 and says not all the attacks succeeded. StateScoop still gave the figure of at least 17 states on 22 December. That count covers unemployment insurance systems, while its "nearly 40" covers "state unemployment sites and other state systems".
+
+Wyoming reported a different incident: an attack on 20 December that disrupted several state websites. Officials told StateScoop that it involved AI-assisted tools and that "Preliminary forensic findings indicate the attackers used AI to probe state systems", but that they had found no connection with the attacks on unemployment systems. It is noted here for context and does not change the AI assessment above.
+
 **What is not known.** Who is behind the attacks; whether one actor or campaign is responsible for every state incident; what the AI attribution rests on, in Kansas as elsewhere, and whether it means automated account takeover, fraudulent claims at scale or intrusion into the systems themselves; how much money, if any, was paid out on fraudulent claims.
 
 **How it is graded.** `incident`: state governments and the Labor Department confirm attacks on public benefits systems, with portals taken offline and a federal criminal investigation. `WEAPON` because Maryland, Kansas and, per Route Fifty, other states attribute the attacks to adversaries using AI tools or agents. `real_harm: true` for the loss of unemployment services for claimants in several states over days and the confirmed exposure of personal data in Kansas, New Jersey, South Carolina and Connecticut. `high`, consistent with the archive's treatment of the Greek and UK DWP attacks: public-service outages across many states, but no stated large-scale data compromise and no confirmed fraudulent payouts. Confidence `A`: the Maryland governor's release, the Kansas governor's bulletin, the Labor Department's statement and the Connecticut and South Carolina agencies' own statements, with StateScoop and Nextgov/Route Fifty reporting. `ai_involvement: confirmed` since 23 December 2026, for Kansas only; see the warning and the update above. One record covers the multi-state wave, dated to the earliest documented incident.
@@ -140,6 +148,8 @@ flowchart LR
 | 11 | Kansas Office of the Governor: disaster declaration, executive order and KDOL update on AI cyberattack impacts (2026-12-21) | <https://content.govdelivery.com/accounts/KSOG/bulletins/4373616> |
 | 12 | StateScoop (2026-12-22) | <https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/> |
 | 13 | Kansas Reflector (2026-12-21) | <https://kansasreflector.com/2026/12/21/officials-offer-way-to-file-weekly-kansas-unemployment-claims-after-cyberattack/> |
+| 14 | Kansas Reflector (2026-12-23) | <https://kansasreflector.com/2026/12/23/some-kansans-go-without-unemployment-payments-ahead-of-holidays-as-state-recovers-from-data-breach/> |
+| 15 | StateScoop: Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities (2026-12-22) | <https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/> |
 
 ## Metadata
 

@@ -79,6 +79,7 @@ flowchart LR
 - `2026-09-10` [Anthropic 九月威胁情报报告](../../../2026-09/2026-09-10-anthropic-september-threat-report.md)<br>  <sub>Anthropic September threat intelligence report</sub>
 - `2026-09-02` [Unit 42：AI agent 把两周的入侵工作压到 10 小时内](../../../2026-09/2026-09-02-unit-agent-liang-ru-qin.md)<br>  <sub>Unit 42: AI agents compress two weeks of intrusion work into 10 hours</sub>
 - `2026-08-28` [PaperCut AI agent 蜂群战役启动](../../../2026-08/2026-08-28-papercut-agent-swarm-campaign-begins.md)<br>  <sub>PaperCut AI agent swarm campaign begins</sub>
+- `2026-12-24` [PaperCut 警告，其 NG 和 MF 打印服务器的未修补漏洞正遭利用，攻击手法被其称为“复杂的、由 AI 生成的多步骤攻击”；Anthropic 的安全研究实验室发现了相关活动](../../../2026-12/2026-12-24-papercut-ai-generated-exploit-chain-zero-days.md)<br>  <sub>针对 PaperCut 的第二波攻击，利用的是 12 月下旬仍未修补的漏洞；没有证据表明攻击者有关联</sub>
 
 ---
 

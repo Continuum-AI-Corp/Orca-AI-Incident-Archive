@@ -54,6 +54,10 @@ flowchart LR
 
 *为什么调整 `ai_involvement`。* 原为 `unverified`，现为 `confirmed`。本档案的标准是有没有一手来源确认 AI 参与。12 月 21 日之前，归因依据的是马里兰州的笼统表态和未点名的州。堪萨斯则是具名的受害方，通报的是对自身系统的调查，StateScoop 称它是第一个公开确认有 AI agent 被用于未授权访问的州。局限在于：只有堪萨斯作出了确认，而且没有公布证据，因此这一确认只覆盖这波攻击中的一起事件，上方警告已写明。在同一篇 StateScoop 报道中，互联网安全中心的 TJ Sayers 称攻击者使用“agentic 攻击框架”，但他说的是整波攻击，并补充说这些攻击未必共用同一漏洞或供应商。评级仍为 `high`：堪萨斯的泄露可能规模很大，但官方没有说明数量。
 
+**更新（2026 年 12 月 28 日）——部分恢复，以及怀俄明州的另一起攻击。** Kansas Reflector 12 月 23 日报道，堪萨斯州已重新开放电话热线，并自 12 月 19 日（周六）起开放了补交每周认证的在线表单，已向 2,930 名申领人发放 260 万美元；新的申领仍无法提交。截至 12 月 5 日，约有 7,000 名堪萨斯人定期领取失业救济。报道点名运营堪萨斯系统的供应商为 Tata Consultancy Services，并写道“数千人的个人信息可能已遭泄露”。报道还称，新泽西的系统已完全恢复，威斯康星、宾夕法尼亚、南卡罗来纳、南达科他和密苏里的系统部分或全部可用，马里兰和得克萨斯的系统看来仍不可用。该报援引《华尔街日报》称，受影响的州接近 40 个，且并非所有攻击都成功。StateScoop 12 月 22 日仍沿用“至少 17 个州”的说法；这一数字统计的是失业保险系统，而它所说的“近 40 个”统计的是“州级失业救济网站和其他州系统”。
+
+怀俄明州通报的是另一起事件：12 月 20 日的一次攻击导致数个州政府网站中断。官员对 StateScoop 表示，攻击使用了 AI 辅助工具，“初步取证结果显示，攻击者使用 AI 探测州系统”，但未发现它与针对失业保险系统的攻击有关联。此处仅作背景记录，不改变上文对 AI 参与的判断。
+
 **尚不清楚的。** 攻击者是谁；是否所有州的事件都出自同一攻击者或同一行动；AI 归因的依据是什么（堪萨斯也不例外），指的是自动化账户接管、大规模欺诈申领，还是对系统本身的入侵；欺诈申领是否导致了资金被冒领、金额多少。
 
 **如何定级。** `incident`：各州政府和劳工部确认公共福利系统遭到攻击，门户下线，联邦展开刑事调查。`WEAPON`：马里兰州、堪萨斯州以及据 Route Fifty 所述的其他州，把攻击归因于使用 AI 工具或 agent 的对手。`real_harm: true` 针对多个州的申领人数日无法使用失业救济服务，以及堪萨斯、新泽西、南卡罗来纳和康涅狄格已确认的个人数据泄露。评 `high`，与本档案对希腊和英国 DWP 遭袭事件的处理一致：多个州的公共服务中断，但没有官方说明的大规模数据泄露，也没有确认的欺诈性发放。`confidence: A`：马里兰州州长的新闻稿、堪萨斯州州长办公室的公告、劳工部的声明以及康涅狄格和南卡罗来纳两州机构自己的声明，并有 StateScoop 和 Nextgov/Route Fifty 报道。`ai_involvement: confirmed`（自 2026 年 12 月 23 日起，仅限堪萨斯），见上方警告和更新。本条以一条记录涵盖这波多州攻击，日期取有记录的最早一起事件。
@@ -75,6 +79,8 @@ flowchart LR
 | 11 | 堪萨斯州州长办公室：灾难状态声明、行政令及劳工部关于 AI 网络攻击影响的更新（2026-12-21） | <https://content.govdelivery.com/accounts/KSOG/bulletins/4373616> |
 | 12 | StateScoop（2026-12-22） | <https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/> |
 | 13 | Kansas Reflector（2026-12-21） | <https://kansasreflector.com/2026/12/21/officials-offer-way-to-file-weekly-kansas-unemployment-claims-after-cyberattack/> |
+| 14 | Kansas Reflector（2026-12-23） | <https://kansasreflector.com/2026/12/23/some-kansans-go-without-unemployment-payments-ahead-of-holidays-as-state-recovers-from-data-breach/> |
+| 15 | StateScoop：Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities（2026-12-22） | <https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/> |
 
 ## 元数据
 
