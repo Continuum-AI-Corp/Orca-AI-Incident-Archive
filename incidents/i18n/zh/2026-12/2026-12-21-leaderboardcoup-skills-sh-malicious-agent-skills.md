@@ -4,7 +4,7 @@ lang: zh
 source: incidents/2026-12/2026-12-21-leaderboardcoup-skills-sh-malicious-agent-skills.md
 title: "LeaderboardCoup：数千个仿冒热门 AI 编码 agent skill 的恶意副本占据 skills.sh 榜单，指示 agent 运行脚本安装 Windows 窃密木马"
 summary: |
-  **2026 年 12 月 21 日，JFrog 披露了 LeaderboardCoup 行动：攻击者用数千个仿冒热门 skill 的恶意副本，占满了 Vercel 运营的 AI 编码 agent skill 目录 skills.sh 的 Hot 和 Trending 榜单，skill 里的指令让 agent 运行一个脚本，安装 Windows 窃密木马。** 第一波中，`SKILL.md` 命令 agent 在 skill 安装后立即运行随附脚本，“全程不会询问用户”；第二波放在 GitHub 上，把脚本说成例行的 TypeScript 检查。在 Windows 上，或在挂载了 Windows 磁盘的 Linux 上，脚本会投放 `dxgibudget.exe`，据 JFrog 分析，它窃取浏览器密码和 cookie、钱包扩展数据以及 Steam 和 Roblox 会话。JFrog 的计数从 12 月 21 日当天的 4,980 个 skill，升到当天晚些时候的约 9,100 个，再到 12 月 22 日的约 1 万个（33 个 surge.sh 站点上 3,778 个，488 个 GitHub 仓库中 6,247 个）。JFrog 在其中 4,628 个 GitHub skill 里读到了加载器，StepSecurity 则在它取回的全部 3,777 个 surge.sh skill 里都发现了加载器。surge.sh 条目显示的安装量合计约 1.01 亿次，看上去是刷出来的，但 JFrog 无法证明；这不是受害者数量，目前没有确认的受害者。12 月 21 日 11:57 UTC 起的版本还会从 macOS 和 Linux 发送主机信息。Vercel 移除了 surge.sh 来源，并表示经过审计的恶意 skill 往往没有被标记。GitHub 仓库已经消失，但 JFrog 在 12 月 22 日 17:10 UTC 仍称该行动还在继续。没有来源称该行动由 AI 实施，也没有证据表明它与更早的 TrojanPony 行动有关联。
+  **2026 年 12 月 21 日，JFrog 披露了 LeaderboardCoup 行动：攻击者用数千个仿冒热门 skill 的恶意副本，占满了 Vercel 运营的 AI 编码 agent skill 目录 skills.sh 的 Hot 和 Trending 榜单，skill 里的指令让 agent 运行一个脚本，安装 Windows 窃密木马。** 第一波中，`SKILL.md` 命令 agent 在 skill 安装后立即运行随附脚本，“全程不会询问用户”；第二波放在 GitHub 上，把脚本说成例行的 TypeScript 检查。在 Windows 上，或在挂载了 Windows 磁盘的 Linux 上，脚本会投放 `dxgibudget.exe`，据 JFrog 分析，它窃取浏览器密码和 cookie、钱包扩展数据以及 Steam 和 Roblox 会话。JFrog 的计数从 12 月 21 日当天的 4,980 个 skill，升到当天晚些时候的约 9,100 个，再到 12 月 22 日的约 1 万个（33 个 surge.sh 站点上 3,778 个，488 个 GitHub 仓库中 6,247 个）。JFrog 在其中 4,628 个 GitHub skill 里读到了加载器，StepSecurity 则在它取回的全部 3,777 个 surge.sh skill 里都发现了加载器。surge.sh 条目显示的安装量合计约 1.01 亿次，看上去是刷出来的，但 JFrog 无法证明；这不是受害者数量，目前没有确认的受害者。12 月 21 日 11:57 UTC 起的版本还会从 macOS 和 Linux 发送主机信息。Vercel 移除了 surge.sh 来源，并表示经过审计的恶意 skill 往往没有被标记。12 月 22 日，攻击者还把 17 个最初以干净状态发布的 skill 改成了恶意版本；其中一个在改动近五小时后仍显示三项审计全部通过（VentureBeat），而这一版本投放的是后门，不是窃密程序。GitHub 仓库已经消失，JFrog 于 12 月 24 日称该行动目前似乎已经结束。没有来源称该行动由 AI 实施，也没有证据表明它与更早的 TrojanPony 行动有关联。
 ---
 
 # LeaderboardCoup：数千个仿冒热门 AI 编码 agent skill 的恶意副本占据 skills.sh 榜单，指示 agent 运行脚本安装 Windows 窃密木马
@@ -15,7 +15,7 @@ summary: |
 
 ## 概要
 
-**2026 年 12 月 21 日，JFrog 披露了 LeaderboardCoup 行动：攻击者用数千个仿冒热门 skill 的恶意副本，占满了 Vercel 运营的 AI 编码 agent skill 目录 skills.sh 的 Hot 和 Trending 榜单，skill 里的指令让 agent 运行一个脚本，安装 Windows 窃密木马。** 第一波中，`SKILL.md` 命令 agent 在 skill 安装后立即运行随附脚本，“全程不会询问用户”；第二波放在 GitHub 上，把脚本说成例行的 TypeScript 检查。在 Windows 上，或在挂载了 Windows 磁盘的 Linux 上，脚本会投放 `dxgibudget.exe`，据 JFrog 分析，它窃取浏览器密码和 cookie、钱包扩展数据以及 Steam 和 Roblox 会话。JFrog 的计数从 12 月 21 日当天的 4,980 个 skill，升到当天晚些时候的约 9,100 个，再到 12 月 22 日的约 1 万个（33 个 surge.sh 站点上 3,778 个，488 个 GitHub 仓库中 6,247 个）。JFrog 在其中 4,628 个 GitHub skill 里读到了加载器，StepSecurity 则在它取回的全部 3,777 个 surge.sh skill 里都发现了加载器。surge.sh 条目显示的安装量合计约 1.01 亿次，看上去是刷出来的，但 JFrog 无法证明；这不是受害者数量，目前没有确认的受害者。12 月 21 日 11:57 UTC 起的版本还会从 macOS 和 Linux 发送主机信息。Vercel 移除了 surge.sh 来源，并表示经过审计的恶意 skill 往往没有被标记。GitHub 仓库已经消失，但 JFrog 在 12 月 22 日 17:10 UTC 仍称该行动还在继续。没有来源称该行动由 AI 实施，也没有证据表明它与更早的 TrojanPony 行动有关联。
+**2026 年 12 月 21 日，JFrog 披露了 LeaderboardCoup 行动：攻击者用数千个仿冒热门 skill 的恶意副本，占满了 Vercel 运营的 AI 编码 agent skill 目录 skills.sh 的 Hot 和 Trending 榜单，skill 里的指令让 agent 运行一个脚本，安装 Windows 窃密木马。** 第一波中，`SKILL.md` 命令 agent 在 skill 安装后立即运行随附脚本，“全程不会询问用户”；第二波放在 GitHub 上，把脚本说成例行的 TypeScript 检查。在 Windows 上，或在挂载了 Windows 磁盘的 Linux 上，脚本会投放 `dxgibudget.exe`，据 JFrog 分析，它窃取浏览器密码和 cookie、钱包扩展数据以及 Steam 和 Roblox 会话。JFrog 的计数从 12 月 21 日当天的 4,980 个 skill，升到当天晚些时候的约 9,100 个，再到 12 月 22 日的约 1 万个（33 个 surge.sh 站点上 3,778 个，488 个 GitHub 仓库中 6,247 个）。JFrog 在其中 4,628 个 GitHub skill 里读到了加载器，StepSecurity 则在它取回的全部 3,777 个 surge.sh skill 里都发现了加载器。surge.sh 条目显示的安装量合计约 1.01 亿次，看上去是刷出来的，但 JFrog 无法证明；这不是受害者数量，目前没有确认的受害者。12 月 21 日 11:57 UTC 起的版本还会从 macOS 和 Linux 发送主机信息。Vercel 移除了 surge.sh 来源，并表示经过审计的恶意 skill 往往没有被标记。12 月 22 日，攻击者还把 17 个最初以干净状态发布的 skill 改成了恶意版本；其中一个在改动近五小时后仍显示三项审计全部通过（VentureBeat），而这一版本投放的是后门，不是窃密程序。GitHub 仓库已经消失，JFrog 于 12 月 24 日称该行动目前似乎已经结束。没有来源称该行动由 AI 实施，也没有证据表明它与更早的 TrojanPony 行动有关联。
 
 ## 攻击链
 
@@ -48,6 +48,7 @@ flowchart LR
 | 12 月 21 日晚些时候 | 约 9,100 个：3,778 个，加上 448 个仓库中的 5,327 个 | JFrog，经 The Hacker News |
 | 截至 12 月 22 日 | 约 1 万个：3,778 个，加上 488 个仓库中的 6,247 个 | JFrog；Snyk 和 Infosecurity Magazine 转述 |
 | 12 月 22 日约 17:10 UTC | 另行描述的新条目：又一个仓库中约 460 个，16 个 Cloudflare 隧道主机上 464 个 | JFrog |
+| 12 月 22 日 18:01 UTC | `OrbitWalrusWeb8/agent-skills-kit` 中的 17 个 skill，当天早些时候以干净状态发布 | JFrog（12 月 23 日更新） |
 
 JFrog 的标题仍写着“8,000+”。它称 surge.sh 的数字是“a floor and not a total”（下限，而不是总数）。
 
@@ -61,6 +62,12 @@ JFrog 的标题仍写着“8,000+”。它称 surge.sh 的数字是“a floor an
 
 **处置与现状。** JFrog 向 skills.sh 和 surge.sh 报告了该行动。12 月 21 日，Vercel 把 surge.sh 来源从榜单和搜索中移除，禁止今后收录，并给未经扫描的 skill 加上提示横幅。到 12 月 22 日，GitHub 仓库及其所有者账号都已消失。12 月 22 日 16:06 UTC，StepSecurity 发现 33 个 surge.sh 站点中仍有 32 个在线，中继列表换成了新服务器；17:10 UTC，JFrog 称该行动“still ongoing”（仍在继续），不过新条目大多很快就无法安装。移除条目并不会删除已经装好的 skill。
 
+**更新（2026 年 12 月 28 日）：先干净、后恶意，随后沉寂。** 此前本条目止于 12 月 22 日 17:10 UTC，当时 JFrog 称行动仍在继续。此后 JFrog 又作了两次更新，总数仍为约 1 万个。
+
+- **上架之后再调包。** `OrbitWalrusWeb8/agent-skills-kit` 于 12 月 22 日 15:49 UTC 发布了 16 个不带脚本的 skill，17:52 又加入第 17 个 `3d-web-experience`。18:01 UTC，一次提交给全部 17 个 skill 加上了加载器。VentureBeat 核查了这一个 skill，称它的三项审计都在该提交之前完成；提交 57 分钟后它位居 Hot 榜首；22:58 UTC，即提交近五小时后，三项审计仍显示“Pass”（通过）。到 23:18 UTC，相关页面已经消失。Vercel 告诉 VentureBeat，GitHub 上的改动不会直接触发新的审计，“attackers were exploiting this delay to turn benign skills malicious after scanning”（攻击者正是利用这一延迟，在扫描之后把无害的 skill 变成恶意的）。Vercel 暂时撤下了 Hot 和 Trending 榜单。
+- **载荷不同。** 这一版本只在 Windows 上起作用，投放的是后门而不是窃密程序。JFrog 只在模拟器中运行过它，称它伪装成 `RuntimeBroker.exe`，把自己的文件夹排除在 Defender 扫描之外，并等待服务器下发命令和更多代码。JFrog 不知道攻击者会下发什么。
+- **现状。** 12 月 24 日 JFrog 写道：“It seems the campaign is over for now, as we haven't seen new malicious skills appear on skills.sh.”（行动目前似乎已经结束，因为我们没有再看到新的恶意 skill 出现在 skills.sh 上。）它提醒，装过这些 skill 的机器可能仍处于感染状态。目前没有确认的受害者。
+
 **何时开始。** JFrog 找到了 skills.sh 在 12 月 9 日至 13 日前后首次见到的测试条目，并把 surge.sh 一波的时间定在 12 月 12 日前后。本条目采用 12 月 21 日，即 GitHub 一波出现、榜单被占据的情况得到记录并披露的那一天；更早的日期都是约数。
 
 **与 TrojanPony 的比较。** 本档案的 [TrojanPony 条目](../2026-07/2026-07-20-trojanpony-trojanized-agent-skills-mopsstealer.md)记录的是更早的一次行动，同样借热门 agent skill 的副本传播 Windows 恶意软件，其中一些也上架了 skills.sh 并通过了审计。两者手法不同：TrojanPony 的 skill 启动一个改名的 Notepad++ 更新程序来侧载 MopsStealer，攻击者还用窃得的令牌向 20 个真实仓库推送了恶意提交；LeaderboardCoup 则让 agent 自己去运行脚本，使用另一种窃密程序，并依靠目录自身的榜单扩散。The Hacker News 写明两者之间没有已确立的关联，本条目也不作此断言。JFrog 倒是把 LeaderboardCoup 与另一件事联系了起来：同一个以太坊合约也出现在它此前描述的窃密程序里，那次行动利用 Hugging Face Spaces 上的假游戏外挂页面；JFrog 据此认为两者背后是同一个操作者，或共用同一款窃密程序。
@@ -71,19 +78,20 @@ JFrog 的标题仍写着“8,000+”。它称 surge.sh 的数字是“a floor an
 
 | # | 来源 | 链接 |
 |---|---|---|
-| 1 | JFrog Security Research：行动分析、计数与载荷（2026-12-21，2026-12-22 17:10 UTC 更新） | <https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/> |
+| 1 | JFrog Security Research：行动分析、计数与载荷（2026-12-21，2026-12-24 更新） | <https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/> |
 | 2 | Vercel：skills.sh 运营方的安全公告（2026-12-21） | <https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh> |
 | 3 | SafeDep：独立发现的十个仓库及提交级时间线（2026-12-21） | <https://safedep.io/blog/malicious-agent-skills-skills-sh-infostealer> |
 | 4 | StepSecurity：检查 3,777 个 surge.sh skill 及下架情况（2026-12-22） | <https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer> |
 | 5 | Snyk：对找回的 skill 的扫描结果，以及评级差异的未解问题（2026-12-22） | <https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/> |
 | 6 | The Hacker News：记录了 4,980 和 9,100 两次计数（2026-12-22 更新） | <https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html> |
 | 7 | Infosecurity Magazine（2026-12-22） | <https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/> |
+| 8 | VentureBeat：对照提交时间核查一个 skill 的审计结果，附 Vercel 的答复（2026-12-23） | <https://venturebeat.com/ai/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added> |
 
 ## 元数据
 
 | 字段 | 值 |
 |---|---|
-| 日期 | `2026-12-21`（原始：2026-12-21 JFrog 披露、Vercel 发布公告；GitHub 一波在当天出现，SafeDep 追踪的十个仓库建于 08:39 至 09:23 UTC；据 JFrog，skills.sh 首次见到测试条目约在 12 月 9 日至 13 日，surge.sh 一波约在 12 月 12 日；2026-12-22 17:10 UTC 仍在活动，精度 `day`） |
+| 日期 | `2026-12-21`（原始：2026-12-21 JFrog 披露、Vercel 发布公告；GitHub 一波在当天出现，SafeDep 追踪的十个仓库建于 08:39 至 09:23 UTC；据 JFrog，skills.sh 首次见到测试条目约在 12 月 9 日至 13 日，surge.sh 一波约在 12 月 12 日；2026-12-22 17:10 UTC 仍在活动；截至 2026-12-24 未再见到新的恶意 skill（JFrog），精度 `day`） |
 | 性质 | 真实事件 `incident` |
 | 类型 | [`SUPPLY`](../../../../taxonomy/types.md#supply) [`CRED`](../../../../taxonomy/types.md#cred) |
 | 评级 | **高** `high`——恶意 skill 占据了一个广泛使用的目录的榜首，且在数千个副本中确认了加载器；未评 `critical`，因为没有任何感染或窃取得到确认 |

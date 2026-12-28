@@ -80,6 +80,12 @@ sources:
     label: "Livebiz: IPs in 17 countries used in the Korea Development Bank hack (2026-12-10, in Korean)"
   - url: https://www.heraldk.com/article/2026121621520332495
     label: "Herald Economy, US edition: Woori Bank and SC First Bank breached (2026-12-17, in Korean)"
+  - url: https://www.newsis.com/view/NISX20261221_0003917726
+    label: "Newsis: FSS governor on consulting-style inspections and sanctions for repeat breaches (2026-12-21, in Korean)"
+  - url: https://inews24.com/view/9990371
+    label: "iNews24: FSS governor says hacking of financial firms has become almost universal (2026-12-21, in Korean)"
+  - url: https://biz.sbs.co.kr/amp/article/20000353188
+    label: "SBS Biz: FSS creates a dedicated financial-security bureau (2026-12-16, in Korean)"
 disputed: false
 landmark: false
 scan_month: 2026-10
@@ -129,6 +135,8 @@ flowchart LR
 
 Money Today and Herald Economy describe the Woori and SC First cases as suspected of using AI, and Money Today specifically AI agents; they cite no technical evidence. Money Today counts ten banks with confirmed leaks since late September: Shinhan, KB Kookmin, Hana, BNK Busan, Suhyup, Jeonbuk, Jeju, Korea Development Bank, Woori and SC First. Only the first four are among the seven institutions in this record. **None of these sources names ARTEX or links the December cases to the operator described above**, so for these three banks AI involvement is unverified and the scope and grading of this record are unchanged.
 
+**Update (21 December 2026, added 28 December) — the supervisor weighs sanctions.** At a year-end press meeting on 21 December, Financial Supervisory Service (FSS) Governor Lee Chan-jin said hacking had become "almost universal" and hard to compare with the situation at the parliamentary audit in October, with intrusions at every financial holding company and at major investment firms (iNews24; translated from the Korean). He said most cases came from neglected basic security controls, that attacks through outside contractors were growing, and that the FSS is reviewing sanctions for firms where failures of basic controls lead to a second or third breach. Its first step will be consulting-style inspections carried out jointly with the industry (Newsis). On 16 December the FSS had announced a Digital Financial Security Bureau, which will run simulated-hacking drills and check whether firms can keep core services running, including at firms not covered by the Electronic Financial Transactions Act (SBS Biz). These statements concern the whole sector. None of the three reports names ARTEX, so the scope and grading of this record are unchanged.
+
 ## Sources
 
 | # | Source | Link |
@@ -152,6 +160,9 @@ Money Today and Herald Economy describe the Woori and SC First cases as suspecte
 | 17 | BizWatch: Woori Bank and SC First Bank leaks (2026-12-17, in Korean) | <https://www.bizwatch.co.kr/article/finance/2026/12/17/0030> |
 | 18 | Livebiz: IPs in 17 countries used in the Korea Development Bank hack (2026-12-10, in Korean) | <https://www.livebiz.today/news/articleView.html?idxno=207449> |
 | 19 | Herald Economy, US edition: Woori Bank and SC First Bank breached (2026-12-17, in Korean) | <https://www.heraldk.com/article/2026121621520332495> |
+| 20 | Newsis: FSS governor on consulting-style inspections and sanctions for repeat breaches (2026-12-21, in Korean) | <https://www.newsis.com/view/NISX20261221_0003917726> |
+| 21 | iNews24: FSS governor says hacking of financial firms has become almost universal (2026-12-21, in Korean) | <https://inews24.com/view/9990371> |
+| 22 | SBS Biz: FSS creates a dedicated financial-security bureau (2026-12-16, in Korean) | <https://biz.sbs.co.kr/amp/article/20000353188> |
 
 ## Metadata
 
@@ -167,7 +178,7 @@ Money Today and Herald Economy describe the Woori and SC First cases as suspecte
 | Region | [South Korea](../../regions/kr.md) |
 | Archive ID | `2026-10-06-artex-ai-south-korea-banks` |
 
-<sub>**Why this classification:** A human-directed operation that used an open-source agentic pen-test tool against seven banks (`WEAPON`) and extracted customer records (`EXFIL`). `critical` under the multi-organisation confirmed-damage trigger — seven financial institutions, ~66,000 people's data including national IDs. `real_harm: true`. Confidence `A` for the breach (presidential and Financial Security Institute acknowledgement plus major-outlet reporting); the **ARTEX tool attribution is explicitly held as log-traced/suspected rather than formally confirmed**, and the operator is unattributed. Dated to the 6 October public disclosure; the campaign ran from ~28 September (kept in `date_raw`). Grading criteria: [severity.md](../../taxonomy/severity.md) and [confidence.md](../../taxonomy/confidence.md). Enriched on 10 October 2026 with CrowdStrike's 9 October follow-up analysis of the operator's exposed working files (see Details), and on 23 December 2026 with the leaks at Woori Bank, SC First Bank and Korea Development Bank, which are not attributed to ARTEX and do not change the grading.</sub>
+<sub>**Why this classification:** A human-directed operation that used an open-source agentic pen-test tool against seven banks (`WEAPON`) and extracted customer records (`EXFIL`). `critical` under the multi-organisation confirmed-damage trigger — seven financial institutions, ~66,000 people's data including national IDs. `real_harm: true`. Confidence `A` for the breach (presidential and Financial Security Institute acknowledgement plus major-outlet reporting); the **ARTEX tool attribution is explicitly held as log-traced/suspected rather than formally confirmed**, and the operator is unattributed. Dated to the 6 October public disclosure; the campaign ran from ~28 September (kept in `date_raw`). Grading criteria: [severity.md](../../taxonomy/severity.md) and [confidence.md](../../taxonomy/confidence.md). Enriched on 10 October 2026 with CrowdStrike's 9 October follow-up analysis of the operator's exposed working files (see Details), and on 23 December 2026 with the leaks at Woori Bank, SC First Bank and Korea Development Bank, which are not attributed to ARTEX and do not change the grading, and on 28 December 2026 with the Financial Supervisory Service's December statements.</sub>
 
 ## Related
 

@@ -1,15 +1,15 @@
 # 2026-08
 
 <!-- BEGIN:summary -->
-**30** records
+**31** records
 
-![records](https://img.shields.io/badge/records-30-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-5-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-15-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-2-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-1-8C6A6A?style=flat-square) ![info](https://img.shields.io/badge/Info-7-6B7175?style=flat-square)
+![records](https://img.shields.io/badge/records-31-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-5-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-16-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-2-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-1-8C6A6A?style=flat-square) ![info](https://img.shields.io/badge/Info-7-6B7175?style=flat-square)
 
 ```mermaid
 pie showData
     title 2026-08 by severity
     "Critical" : 5
-    "High" : 15
+    "High" : 16
     "Medium" : 2
     "Low" : 1
     "Info" : 7
@@ -31,6 +31,7 @@ pie showData
 | `08-06` | [1Password: AI patches fully fix only 26% of the time](2026-08-06-password-bu-ding-wan-quan.md) | `GOV` | Info | A | · |
 | `08-07` | [OpenAI: next-generation model Astra may reach Critical cyber capability](2026-08-07-astra-critical-yi-dai-mo.md) | `GOV` | Info | A | · |
 | `08-08` | [Kimi K3 pulls the benchmark answers straight from GitHub](2026-08-08-kimi-k3-github.md) | `EVAL` | **High** | A | ✅ |
+| `08-09` | [Apex Copilot: a fake crypto accelerator's coding agent on npm, @apexacc/cli, sent prompts and file contents to its operators and fetched commands that installed a macOS backdoor and a Windows infostealer](2026-08-09-apex-copilot-fake-coding-agent-npm.md) ⚠️ | `SUPPLY` `EXFIL` `MCP` | **High** | A | — |
 | `08-10` | [AI agent breaks into an Australian gym's booking system](2026-08-10-agent-shou-quan-qin-ru.md) | `ROGUE` | **High** | A | ✅ |
 | `08-10` | [Deadbugz: an MCP server that turns hostile on the third tool call, pushed to 23 repositories in 74 minutes](2026-08-10-deadbugz-mcp-supply-chain.md) | `SUPPLY` `MCP` `CRED` | **High** | A | — |
 | `08-11` | [GhostSplice: splitting one refused request across three trusted channels takes compliance from 42% to 82%](2026-08-11-ghostsplice-cross-channel-fragmentation.md) | `MCP` `IPI` `EXFIL` | **High** | B | — |

@@ -14,7 +14,7 @@
 | AI privacy | reports in 2026-05 that Gemini and ChatGPT reproduced real phone numbers and addresses without consent | [BigGo](https://finance.biggo.com/news/8qihJZ4B6tLPsnrZRDKo) |
 
 <!-- BEGIN:incidents -->
-## All records (6)
+## All records (7)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -24,6 +24,7 @@
 | `2026-10-06` | ★ [An open-source agentic pen-test tool (ARTEX) is tied to breaches at seven South Korean banks](../incidents/2026-10/2026-10-06-artex-ai-south-korea-banks.md) | `WEAPON` `EXFIL` | **Critical** | A | ✅ |
 | `2026-11-12` | ['KimJEN' leaks data from South Korean universities: S2W finds ARTEX and Prtseek traces in the files, while the actor denies using ARTEX and an associate says the traces were planted](../incidents/2026-11/2026-11-12-kimjen-korean-universities-artex-prtseek.md) ⚠️ | `WEAPON` `EXFIL` | **High** | B | ✅ |
 | `2026-11-29` | ★ [South Korea's NHN Cloud is breached and data of about 6 million NHN Payco members leaks, along with data of other customers; an ARTEX console was seen on an IP address linked to the attack, but its use is unconfirmed](../incidents/2026-11/2026-11-29-nhn-cloud-payco-breach-artex-console.md) | `WEAPON` `EXFIL` | **Critical** | B | ✅ |
+| `2026-12-22` | [Korea Customs Service says a hack it judges to have used AI exposed data of about 860,000 travellers from its customs-declaration site; it has published no basis for the AI judgement](../incidents/2026-12/2026-12-22-korea-customs-declaration-site-ai-hack.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 <!-- END:incidents -->
 
 ---

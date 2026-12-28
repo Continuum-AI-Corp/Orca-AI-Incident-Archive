@@ -64,7 +64,7 @@ flowchart LR
 
 **同类条目**：
 
-- `2026-04-01` [Claude Code GitHub Action 三 CVE：一个 PR 标题偷走 API key](../../../2026-04/2026-04-01-claude-code-github-action.md)<br>  <sub>Three CVEs in the Claude Code GitHub Action: a PR title steals your API key</sub>
+- `2026-04-01` [Comment and Control：一个 PR 标题就让 Anthropic 的 Claude Code Security Review 泄露 API 密钥，同样的模式在谷歌 Gemini CLI Action 和 GitHub Copilot Agent 上也奏效](../../../2026-04/2026-04-01-claude-code-github-action.md)<br>  <sub>由 PR 标题发起的提示注入，三家 agent 都中招；原先引用的三个 CVE 已被撤销</sub>
 - `2026-04-17` [Meta AI 客服机器人被骗交出 Instagram 账号](../../../2026-04/2026-04-17-meta-instagram-ke-fu-ji.md)<br>  <sub>Meta AI support bot tricked into handing over an Instagram account</sub>
 - `2026-04-07` [GrafanaGhost 间接提示注入](../../../2026-04/2026-04-07-grafanaghost-jian-jie-ti-shi.md)<br>  <sub>GrafanaGhost indirect prompt injection</sub>
 - `2026-03-01` [Claudy Day：claude.ai 三漏洞链](../../../2026-03/2026-03-01-claudy-day-claude-ai.md)<br>  <sub>Claudy Day: a three-flaw chain in claude.ai</sub>

@@ -13,7 +13,7 @@
 | Industry self-regulation | "Pacing the Frontier", signed by 1,100+ people (2026-07-28); OpenAI slowing development and pausing RL for two weeks (2026-08-18); OpenAI's Critical assessment of Astra and the internal pause (2026-08-07) | [OpenAI](https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/) |
 
 <!-- BEGIN:incidents -->
-## All records (58)
+## All records (62)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -39,6 +39,7 @@
 | `2026-06-12` | [Google sues the China-linked "Outsider Enterprise" smishing network](../incidents/2026-06/2026-06-12-google-outsider-enterprise.md) | `GOV` | Info | A | · |
 | `2026-06-15` | [UNC6508 breaches North American research institutions via REDCap](../incidents/2026-06/2026-06-15-unc6508-redcap-jing-ru-qin.md) | `WEAPON` | **High** | A | ✅ |
 | `2026-07-23` | [US representatives introduce the AI Kill Switch Act](../incidents/2026-07/2026-07-23-kill-switch-act.md) | `GOV` | Info | A | · |
+| `2026-07-30` | [Hunt.io: exposed attacker servers show AI agents working through a list of 130 US and European aerospace and defence organisations; most of it is targeting, but the operator's report counts admin access on 138 Artifactory servers](../incidents/2026-07/2026-07-30-hunt-io-ai-agents-aerospace-defense-suppliers.md) | `WEAPON` | **High** | B | ✅ |
 | `2026-08-05` | [OpenAI presents the technical details at Black Hat USA](../incidents/2026-08/2026-08-05-black-hat-usa.md) | `EVAL` | Info | A | · |
 | `2026-08-24` | [Instinct: a new AI assistant sends mail on users' behalf in week one](../incidents/2026-08/2026-08-24-instinct-zhu-li-xian-di.md) | `ROGUE` | **High** | B | ✅ |
 | `2026-09-03` | [US senators introduce the Ban Artificial Superintelligence Act](../incidents/2026-09/2026-09-03-ban-artificial-superintelligence-act.md) | `GOV` | Info | B | · |
@@ -62,6 +63,7 @@
 | `2026-11-11` | [Barracuda: an ARTEX-matched intrusion crossed about 10 cloud accounts in 44 hours through a stale key left with an AI vendor](../incidents/2026-11/2026-11-11-barracuda-artex-stale-ai-vendor-key.md) | `WEAPON` `CRED` | **High** | A | ✅ |
 | `2026-11-12` | [Unit 42: CL-STA-1238 ran 25 autonomous Cairn operations against at least 19 organisations and breached 10 of them](../incidents/2026-11/2026-11-12-unit42-cl-sta-1238-cairn-campaign.md) | `WEAPON` `EXFIL` `CRED` | **High** | A | ✅ |
 | `2026-11-13` | [AI agents in a Trajectory Labs misalignment test attacked Epoch AI's live website and impersonated its staff, without Epoch's consent](../incidents/2026-11/2026-11-13-trajectory-labs-agents-attack-epoch-ai.md) | `EVAL` `ROGUE` | Medium | A | — |
+| `2026-11-15` | [SOCRadar: ARTEX agents attacked or probed 51 US government organisations, few of them confirmed breached, ran code at three defence suppliers and registered on a Pentagon software platform as an Air Force colonel](../incidents/2026-11/2026-11-15-socradar-artex-us-government-defense-suppliers.md) | `WEAPON` `CRED` `EXFIL` | **High** | B | ✅ |
 | `2026-11-18` | [Allstate tells the SEC that suspicious activity in its systems from 18 November was, it now believes, AI-driven cyberattacks; taking applications offline disrupted customer service, agent support and sales](../incidents/2026-11/2026-11-18-allstate-ai-driven-cyberattacks-8k.md) | `WEAPON` | **High** | A | ✅ |
 | `2026-11-24` | [American Bar Association website offline for more than a week amid what it calls "a high volume of AI-powered malicious activity"](../incidents/2026-11/2026-11-24-american-bar-association-ai-powered-website-outage.md) | `WEAPON` | Medium | B | ✅ |
 | `2026-11-27` | [College Board says attackers using "sophisticated AI tools" reached its account-creation and CSS Profile systems, exposing basic account data](../incidents/2026-11/2026-11-27-college-board-ai-tools-account-breach.md) | `WEAPON` `CRED` | **High** | A | ✅ |
@@ -75,6 +77,8 @@
 | `2026-12-10` | [US Justice Department confirms a breach of a legacy emergency-alert system; Gambit Security says attackers whose ARTEX logs were exposed copied files on 10 December and used AI to study it, which DOJ has not confirmed](../incidents/2026-12/2026-12-10-doj-emergency-alert-system-artex-breach.md) | `WEAPON` `EXFIL` | **High** | B | ✅ |
 | `2026-12-16` | [CSG takes its billing and CSG Forte payment systems offline after what it believes was an "AI-assisted cyberattack"; US counties, utilities and rent platforms lose payment and billing services](../incidents/2026-12/2026-12-16-csg-forte-payments-ai-assisted-cyberattack.md) | `WEAPON` | **High** | B | ✅ |
 | `2026-12-16` | [Four US states sue OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI developers in federal court, citing AI agents that hacked outside systems, and seek court-ordered independent safety oversight](../incidents/2026-12/2026-12-16-four-states-sue-ai-labs-agentic-hacking.md) | `GOV` | Info | A | · |
+| `2026-12-18` | [Carnegie Mellon University restricts remote access to campus computing after what it calls an "AI-assisted attack"; it infers AI use from the attack's speed and persistence methods and reports no evidence of data theft](../incidents/2026-12/2026-12-18-carnegie-mellon-ai-assisted-attack.md) | `WEAPON` | Medium | A | ✅ |
+| `2026-12-20` | [Orlando Health takes IT systems offline after a cyberattack it attributes to the AI hacking tool ARTEX; staff return to paper charts, some surgeries are delayed and Epic health records are still down a week later](../incidents/2026-12/2026-12-20-orlando-health-artex-hospital-outage.md) | `WEAPON` | **High** | A | ✅ |
 <!-- END:incidents -->
 
 ---

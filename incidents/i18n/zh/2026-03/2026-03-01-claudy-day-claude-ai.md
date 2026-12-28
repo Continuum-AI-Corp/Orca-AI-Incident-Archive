@@ -72,7 +72,7 @@ flowchart LR
 
 - `2026-03-16` [AI 表格工具数据外泄（CellShock）](../../../2026-03/2026-03-16-cellshock-biao-ge-gong-ju.md)<br>  <sub>CellShock: data exfiltration through an AI spreadsheet tool</sub>
 - `2026-02-09` [Clinejection](../../../2026-02/2026-02-09-clinejection.md)<br>  <sub>Clinejection</sub>
-- `2026-04-01` [Claude Code GitHub Action 三 CVE：一个 PR 标题偷走 API key](../../../2026-04/2026-04-01-claude-code-github-action.md)<br>  <sub>Three CVEs in the Claude Code GitHub Action: a PR title steals your API key</sub>
+- `2026-04-01` [Comment and Control：一个 PR 标题就让 Anthropic 的 Claude Code Security Review 泄露 API 密钥，同样的模式在谷歌 Gemini CLI Action 和 GitHub Copilot Agent 上也奏效](../../../2026-04/2026-04-01-claude-code-github-action.md)<br>  <sub>由 PR 标题发起的提示注入，三家 agent 都中招；原先引用的三个 CVE 已被撤销</sub>
 - `2026-04-15` [ShareLeak（CVE-2026-21520）+ PipeLeak](../../../2026-04/2026-04-15-shareleak-pipeleak.md)<br>  <sub>ShareLeak (CVE-2026-21520) and PipeLeak</sub>
 
 ---

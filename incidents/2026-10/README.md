@@ -1,15 +1,15 @@
 # 2026-10
 
 <!-- BEGIN:summary -->
-**38** records
+**39** records
 
-![records](https://img.shields.io/badge/records-38-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-4-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-19-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-11-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-2-8C6A6A?style=flat-square) ![info](https://img.shields.io/badge/Info-2-6B7175?style=flat-square)
+![records](https://img.shields.io/badge/records-39-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-4-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-20-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-11-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-2-8C6A6A?style=flat-square) ![info](https://img.shields.io/badge/Info-2-6B7175?style=flat-square)
 
 ```mermaid
 pie showData
     title 2026-10 by severity
     "Critical" : 4
-    "High" : 19
+    "High" : 20
     "Medium" : 11
     "Low" : 2
     "Info" : 2
@@ -57,6 +57,7 @@ pie showData
 | `10-30` | ["Black October": a coordinated wave breached at least nine AI developer platforms to harvest AI-access credentials](2026-10-30-black-october-ai-developer-platform-breaches.md) | `CRED` `INFRA` | **High** | A | ✅ |
 | `10-30` | [Chainalysis says an attacker using "offensive agentic techniques" broke into its systems and internal tools, later exposing password hashes and live tokens for all users](2026-10-30-chainalysis-offensive-agentic-techniques-breach.md) | `WEAPON` `CRED` | **High** | A | ✅ |
 | `10-30` | [SpyCloud: infostealers now harvest AI coding-tool tokens and API keys — WardenStealer and Aoki target Claude Code and Codex](2026-10-30-spycloud-ai-coding-tool-token-theft.md) | `CRED` `EXFIL` | Medium | A | — |
+| `10-31` | [Group-IB: a CyberStrikeAI agent worked for about 54 hours inside a South American lender and counted 15.6 million records; the operator took samples of customer data, but theft of the full set is not shown](2026-10-31-cybersuperman-cyberstrikeai-lender-54-hours.md) | `WEAPON` `EXFIL` `CRED` | **High** | B | ✅ |
 
 <sub>★ = `critical` · ⚠️ = disputed facts or attribution · real harm: ✅ confirmed victim / — none / · not applicable (policy and intelligence reports)</sub>
 <!-- END:summary -->

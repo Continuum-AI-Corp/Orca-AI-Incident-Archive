@@ -4,7 +4,7 @@ lang: zh
 source: incidents/2026-12/2026-12-16-csg-forte-payments-ai-assisted-cyberattack.md
 title: "CSG 因其认为是“AI 辅助网络攻击”的事件下线计费系统与 CSG Forte 支付系统，美国多个县、公用事业公司和租金平台的支付与账单服务中断"
 summary: |
-  **2026 年 12 月 18 日，美国计费与支付公司 CSG 表示，它遭到了“我们认为是一次复杂的、AI 辅助的网络攻击”，并“鉴于攻击的性质和速度”立即将系统下线。** 其支付平台 CSG Forte 已在太平洋时间 12 月 16 日深夜报告异常，并于次日确认为安全事件。12 月 19 日，Forte 状态页的 30 个组件中有 26 个处于降级状态，包括银行卡授权、ACH 处理、在线账单支付和结算；到 12 月 22 日深夜，页面上仍是这个数字。北卡罗来纳州 Buncombe 县的多个部门只能收现金或支票，Mecklenburg 县和纽约州 Southold 镇的部分支付服务中断，租金平台 Rentvine 和 Buildium 报告支付中断，DC Water 无法打印和寄送账单。CSG 于 12 月 19 日称正与 FBI 及其他联邦机构合作，并称服务从 12 月 20 日下午起分阶段恢复；12 月 22 日又表示并非所有客户都受影响。它没有说明攻击者如何进入、是谁、是否有数据被取走，也没有解释“AI 辅助”这一说法，因此 AI 参与记为 `unverified`。
+  **2026 年 12 月 18 日，美国计费与支付公司 CSG 表示，它遭到了“我们认为是一次复杂的、AI 辅助的网络攻击”，并“鉴于攻击的性质和速度”立即将系统下线。** 其支付平台 CSG Forte 已在太平洋时间 12 月 16 日深夜报告异常，并于次日确认为安全事件。12 月 19 日，Forte 状态页的 30 个组件中有 26 个处于降级状态，包括银行卡授权、ACH 处理、在线账单支付和结算；到 12 月 22 日深夜，页面上仍是这个数字，到 12 月 27 日降为 7 个。北卡罗来纳州 Buncombe 县的多个部门只能收现金或支票，Mecklenburg 县和纽约州 Southold 镇的部分支付服务中断，租金平台 Rentvine 和 Buildium 报告支付中断，DC Water 无法打印和寄送账单。CSG 于 12 月 19 日称正与 FBI 及其他联邦机构合作，并称服务从 12 月 20 日下午起分阶段恢复；12 月 27 日它仍在让客户陆续恢复上线，并称并非所有客户都受影响。它没有说明攻击者如何进入、是谁、是否有数据被取走，也没有解释“AI 辅助”这一说法，因此 AI 参与记为 `unverified`。
 ---
 
 # CSG 因其认为是“AI 辅助网络攻击”的事件下线计费系统与 CSG Forte 支付系统，美国多个县、公用事业公司和租金平台的支付与账单服务中断
@@ -18,7 +18,7 @@ summary: |
 
 ## 概要
 
-**2026 年 12 月 18 日，美国计费与支付公司 CSG 表示，它遭到了“我们认为是一次复杂的、AI 辅助的网络攻击”，并“鉴于攻击的性质和速度”立即将系统下线。** 其支付平台 CSG Forte 已在太平洋时间 12 月 16 日深夜报告异常，并于次日确认为安全事件。12 月 19 日，Forte 状态页的 30 个组件中有 26 个处于降级状态，包括银行卡授权、ACH 处理、在线账单支付和结算；到 12 月 22 日深夜，页面上仍是这个数字。北卡罗来纳州 Buncombe 县的多个部门只能收现金或支票，Mecklenburg 县和纽约州 Southold 镇的部分支付服务中断，租金平台 Rentvine 和 Buildium 报告支付中断，DC Water 无法打印和寄送账单。CSG 于 12 月 19 日称正与 FBI 及其他联邦机构合作，并称服务从 12 月 20 日下午起分阶段恢复；12 月 22 日又表示并非所有客户都受影响。它没有说明攻击者如何进入、是谁、是否有数据被取走，也没有解释“AI 辅助”这一说法，因此 AI 参与记为 `unverified`。
+**2026 年 12 月 18 日，美国计费与支付公司 CSG 表示，它遭到了“我们认为是一次复杂的、AI 辅助的网络攻击”，并“鉴于攻击的性质和速度”立即将系统下线。** 其支付平台 CSG Forte 已在太平洋时间 12 月 16 日深夜报告异常，并于次日确认为安全事件。12 月 19 日，Forte 状态页的 30 个组件中有 26 个处于降级状态，包括银行卡授权、ACH 处理、在线账单支付和结算；到 12 月 22 日深夜，页面上仍是这个数字，到 12 月 27 日降为 7 个。北卡罗来纳州 Buncombe 县的多个部门只能收现金或支票，Mecklenburg 县和纽约州 Southold 镇的部分支付服务中断，租金平台 Rentvine 和 Buildium 报告支付中断，DC Water 无法打印和寄送账单。CSG 于 12 月 19 日称正与 FBI 及其他联邦机构合作，并称服务从 12 月 20 日下午起分阶段恢复；12 月 27 日它仍在让客户陆续恢复上线，并称并非所有客户都受影响。它没有说明攻击者如何进入、是谁、是否有数据被取走，也没有解释“AI 辅助”这一说法，因此 AI 参与记为 `unverified`。
 
 ## 攻击链
 
@@ -36,13 +36,15 @@ flowchart LR
 
 ## 详情
 
-**时间线。** CSG 旗下支付平台 CSG Forte 在太平洋时间 12 月 16 日 22:25（东部时间 12 月 17 日 01:25）发布第一条通告，称获悉“一个可能影响部分服务可用性或性能的问题”。12 月 17 日下午，它表示正在“积极应对一起安全事件”，已聘请外部网络安全公司，并只会在完成安全检查后分阶段恢复服务。东部时间 12 月 18 日 18:00，母公司在自己的更新页面上发布了“AI 辅助”声明。东部时间 12 月 19 日 18:30，它补充说“正与 FBI 及其他联邦机构合作应对这次网络攻击”。12 月 20 日，它称服务已从当天下午起分阶段恢复。东部时间 12 月 22 日 17:15 的更新称恢复仍在继续，时间因客户和平台而异，并称“这起事件并未影响所有 CSG 客户”。
+**时间线。** CSG 旗下支付平台 CSG Forte 在太平洋时间 12 月 16 日 22:25（东部时间 12 月 17 日 01:25）发布第一条通告，称获悉“一个可能影响部分服务可用性或性能的问题”。12 月 17 日下午，它表示正在“积极应对一起安全事件”，已聘请外部网络安全公司，并只会在完成安全检查后分阶段恢复服务。东部时间 12 月 18 日 18:00，母公司在自己的更新页面上发布了“AI 辅助”声明。东部时间 12 月 19 日 18:30，它补充说“正与 FBI 及其他联邦机构合作应对这次网络攻击”。12 月 20 日，它称服务已从当天下午起分阶段恢复。东部时间 12 月 22 日 17:15 的更新称恢复仍在继续，时间因客户和平台而异，并称“这起事件并未影响所有 CSG 客户”。东部时间 12 月 27 日 18:45 的更新重申了这几点，预计未来一周会有更多客户恢复上线，文中既没有提到 AI，也没有提到数据。
 
 **“AI 辅助”声明。** 据 ForeThreat 引述，12 月 18 日的原文为：“CSG 近期遭到了我们认为是一次复杂的、AI 辅助的网络攻击。鉴于攻击的性质和速度，我们作出了艰难的决定，立即将系统下线，以保护我们的客户以及他们的客户的利益。”关于数据，声明称：“我们仍在评估事件的性质、范围和潜在影响，目前无法就数据可能受到的影响得出结论。”加州地方报纸 Village News 在 12 月 19 日的更新中引用了同一关键短语和同一发布时间。DysruptionHub 于 12 月 19 日收录了 CSG 的声明页面，它记载 CSG 将事件描述为“其认为的 AI 辅助网络攻击”，且没有解释如何判断 AI 参与。Cord Cutters News 的说法更强，称之为“一次 AI 驱动的网络攻击”；CSG 自己的措辞只是一种判断，用的是“辅助”。CSG 的页面只保留最新一条更新；所查的 12 月 20 日和 21 日存档副本中已没有这份声明。
 
 **哪些服务停了。** 12 月 19 日，Forte 状态页 30 个组件中有 26 个显示性能降级，包括在线账单支付、刷卡终端、银行卡授权、ACH 处理与拨款、银行卡结算、Forte Checkout、电话支付系统以及 REST 和 SOAP 服务。只有支持服务、支持电话和邮件系统以及 E2EE Service 正常。尽管 CSG 称服务自 12 月 20 日起陆续恢复，12 月 22 日深夜页面上仍是 30 个中的 26 个。12 月 21 日，Forte 告知客户，在他们完成恢复三个接口访问权限的步骤之前，所有提交的交易都会被拒绝。Forte 称自己服务约 17.5 万家商户，每年处理超过 1,950 亿美元；两家公司都没有说明有多少客户或交易受影响。
 
-**谁受了影响。** *地方政府：* 北卡罗来纳州 Buncombe 县称，包括许可证、图书馆、卫生部门和垃圾填埋场在内的多个部门只能当面收取现金和支票；Mecklenburg 县的回收中心和 Foxhole 垃圾填埋场无法刷卡；纽约州 Southold 镇暂停了在线缴纳房产税。*公用事业：* DC Water 无法打印和发送账单，并称没有迹象表明其客户数据或支付信息遭到泄露；佛罗里达州 Orange County Utilities 于 12 月 21 日表示，在线、自助机、电话和自动扣款自 12 月 17 日起一直不可用。*租金：* Rentvine 在通报故障时点名 Forte 是其支付合作方；Buildium 暂停了在线支付，但没有点名其处理商。*有线电视：* Cord Cutters News 把 Comcast、Spectrum 和 DISH 的账户与账单问题与 CSG 联系起来，但 DysruptionHub 指出，这些运营商自己的通告没有点名 Forte，并认为这一关联尚未成立。
+**哪些服务恢复了。** Forte 12 月 24 日的更新按日列出恢复情况：12 月 21 日为 REST、AGI 和 DEX 门户；12 月 22 日为账单支付、Forte Checkout、Forte.js 和批量文件；12 月 23 日为 Secure Web Pay 页面和电话支付系统。12 月 27 日，30 个组件中有 23 个正常、7 个仍处于降级状态：SOAP 网络服务、应用 API、信用卡终端、虚拟终端、在线申请、直接追收（Direct Recovery）和自定义活动文件。该事件仍未关闭，状态为“已定位”（Identified）。
+
+**谁受了影响。** *地方政府：* 北卡罗来纳州 Buncombe 县称，包括许可证、图书馆、卫生部门和垃圾填埋场在内的多个部门只能当面收取现金和支票；Mecklenburg 县的回收中心和 Foxhole 垃圾填埋场无法刷卡；纽约州 Southold 镇暂停了在线缴纳房产税。Newsweek 于 12 月 24 日援引 News 12 报道，长岛的 Huntington、North Hempstead 和 Riverhead 也无法在线缴纳房产税，而北卡罗来纳州 Henderson 县已在前一天恢复在线缴税。*公用事业：* DC Water 无法打印和发送账单，并称没有迹象表明其客户数据或支付信息遭到泄露；佛罗里达州 Orange County Utilities 于 12 月 21 日表示，在线、自助机、电话和自动扣款自 12 月 17 日起一直不可用；奥马哈的 Metropolitan Utilities District 称账单延迟是其计费供应商 CSG 遭攻击所致，没有迹象表明客户信息遭泄露，并在 1 月 18 日前暂停因欠费停供。*租金：* Rentvine 在通报故障时点名 Forte 是其支付合作方，12 月 22 日恢复银行卡和 ACH 支付，并称 12 月 17 日至 21 日之间发起的支付均已失败，必须重新提交；Buildium 暂停了在线支付，称恢复取决于“我们的 Forte 服务”，12 月 23 日恢复支付，12 月 24 日通报服务恢复正常，并称没有理由认为客户或住户数据面临风险。*有线电视：* Cord Cutters News 把 Comcast、Spectrum 和 DISH 的账户与账单问题与 CSG 联系起来，但 DysruptionHub 指出，这些运营商自己的通告没有点名 Forte，并认为这一关联尚未成立。
 
 **尚不清楚的事项。** 攻击者如何进入、是谁、是否使用了勒索软件、是否访问了数据，以及 CSG 所说的“AI 辅助”究竟指什么。Village News 援引追踪方 Prompt IT Intel 称，Falcon 勒索软件团伙曾于 11 月 25 日声称将 CSG 列入名单，并补充说没有任何信息证实它与这次中断有关；本条仅将其作为未经证实的说法记录。
 
@@ -54,7 +56,7 @@ flowchart LR
 
 | # | 来源 | 链接 |
 |---|---|---|
-| 1 | CSG：服务中断事件更新（页面只显示最新一条；所读为 2026-12-22 17:15 EST 版本） | <https://www.csgi.com/csg-service-update> |
+| 1 | CSG：服务中断事件更新（页面只显示最新一条；所读为 2026-12-22 17:15 EST 和 2026-12-27 18:45 EST 版本） | <https://www.csgi.com/csg-service-update> |
 | 2 | CSG：2026-12-19 18:30 EST 关于 FBI 介入的更新（Wayback Machine 存档） | <https://web.archive.org/web/20261220074302/https://www.csgi.com/csg-service-update> |
 | 3 | CSG Forte 状态页：“Forte Degraded Performance”（自 2026-12-16 22:25 PST 起） | <https://status.forte.net/> |
 | 4 | Village News（2026-12-19 更新；引用 12 月 18 日声明） | <https://www.villagenews.com/story/2026/12/17/news/security-incident-at-major-payment-vendor-disrupts-isp-billing-equipment-activations-and-online-portals/83438.html> |
@@ -63,12 +65,16 @@ flowchart LR
 | 7 | Cord Cutters News（2026-12-21） | <https://cordcuttersnews.com/massive-cyberattack-that-hit-comcast-dish-spectrum-is-still-causing-issues-even-as-systems-come-back-online/> |
 | 8 | DC Water：全国性账单服务中断更新（2026-12-18） | <https://www.dcwater.com/about-dc-water/media/news/dc-water-update-nationwide-billing-services-disruption> |
 | 9 | WLOS：Buncombe 县各部门（2026-12-18，2026-12-22 更新） | <https://wlos.com/news/local/buncombe-county-electronic-payment-outage-security-incident-forte-affected-departments> |
+| 10 | Rentvine 状态页（CSG Forte 中断，12 月 17 日至 23 日；2026-12-28 读取） | <https://status.rentvine.com/> |
+| 11 | Buildium 状态页（支付中断，12 月 17 日至 24 日；点名 Forte；2026-12-28 读取） | <https://status.buildium.com/> |
+| 12 | Newsweek：CSG Forte Cyberattack Leaves Bill Payments Disrupted Over Christmas（2026-12-24） | <https://newsweek.com/csg-forte-cyberattack-christmas-12868184> |
+| 13 | WOWT：M.U.D. says cyberattack on vendor causing billing problems（2026-12-22） | <https://wowt.com/2026/12/22/mud-says-billing-problems-caused-by-cyberattack-vendor> |
 
 ## 元数据
 
 | 字段 | 值 |
 |---|---|
-| 日期 | `2026-12-16`（原始：CSG Forte 首条状态通告 2026-12-16 22:25 PST，即 2026-12-17 01:25 EST；入侵本身的开始时间未披露。2026-12-17 确认为安全事件；2026-12-18 18:00 EST 发表“AI 辅助网络攻击”声明；2026-12-19 称 FBI 介入；2026-12-20 下午起服务分阶段恢复；本条读到的最新 CSG 更新为 2026-12-22 17:15 EST，精度 `day`） |
+| 日期 | `2026-12-16`（原始：CSG Forte 首条状态通告 2026-12-16 22:25 PST，即 2026-12-17 01:25 EST；入侵本身的开始时间未披露。2026-12-17 确认为安全事件；2026-12-18 18:00 EST 发表“AI 辅助网络攻击”声明；2026-12-19 称 FBI 介入；2026-12-20 下午起服务分阶段恢复；本条读到的最新 CSG 更新为 2026-12-27 18:45 EST，精度 `day`） |
 | 性质 | 真实事件 `incident` |
 | 类型 | [`WEAPON`](../../../../taxonomy/types.md#weapon) |
 | 评级 | **高** `high` |

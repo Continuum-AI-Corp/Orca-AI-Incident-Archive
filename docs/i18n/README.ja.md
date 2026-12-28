@@ -13,11 +13,11 @@
 </p>
 
 <!-- BEGIN:badges -->
-<p align="center"><img alt="件数" src="https://img.shields.io/badge/%E4%BB%B6%E6%95%B0-512-48545A?style=flat-square"> <img alt="対象月数" src="https://img.shields.io/badge/%E5%AF%BE%E8%B1%A1%E6%9C%88%E6%95%B0-25-48545A?style=flat-square"> <img alt="重大" src="https://img.shields.io/badge/%E9%87%8D%E5%A4%A7-59-88091D?style=flat-square"> <img alt="実害あり" src="https://img.shields.io/badge/%E5%AE%9F%E5%AE%B3%E3%81%82%E3%82%8A-218-B23B40?style=flat-square"> <img alt="一次情報源" src="https://img.shields.io/badge/%E4%B8%80%E6%AC%A1%E6%83%85%E5%A0%B1%E6%BA%90-1454_URL-157A41?style=flat-square"> <img alt="ライセンス" src="https://img.shields.io/badge/%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-CC_BY_4.0-2359A8?style=flat-square"></p>
+<p align="center"><img alt="件数" src="https://img.shields.io/badge/%E4%BB%B6%E6%95%B0-535-48545A?style=flat-square"> <img alt="対象月数" src="https://img.shields.io/badge/%E5%AF%BE%E8%B1%A1%E6%9C%88%E6%95%B0-25-48545A?style=flat-square"> <img alt="重大" src="https://img.shields.io/badge/%E9%87%8D%E5%A4%A7-59-88091D?style=flat-square"> <img alt="実害あり" src="https://img.shields.io/badge/%E5%AE%9F%E5%AE%B3%E3%81%82%E3%82%8A-233-B23B40?style=flat-square"> <img alt="一次情報源" src="https://img.shields.io/badge/%E4%B8%80%E6%AC%A1%E6%83%85%E5%A0%B1%E6%BA%90-1646_URL-157A41?style=flat-square"> <img alt="ライセンス" src="https://img.shields.io/badge/%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-CC_BY_4.0-2359A8?style=flat-square"></p>
 <!-- END:badges -->
 
 <!-- BEGIN:thesis -->
-収録範囲は **2025-01** から **2026-12-22** まで。AI エージェントに関わるセキュリティ事象 512 件を月単位で整理しています（ほかに 2024-12-01 まで遡れる前史 1 件）。各レコードは YAML ヘッダー、攻撃連鎖図、そして**クリックできる一次情報源を必ず 1 つ以上**持つ Markdown ファイルです。512 件のうち、確認された被害者がいるのは **218 件**だけです。
+収録範囲は **2025-01** から **2026-12-27** まで。AI エージェントに関わるセキュリティ事象 535 件を月単位で整理しています（ほかに 2024-12-01 まで遡れる前史 1 件）。各レコードは YAML ヘッダー、攻撃連鎖図、そして**クリックできる一次情報源を必ず 1 つ以上**持つ Markdown ファイルです。535 件のうち、確認された被害者がいるのは **233 件**だけです。
 <!-- END:thesis -->
 
 このアーカイブは、多くの事故リストが混同してしまう一点の区別のために存在します。
@@ -69,17 +69,17 @@
 |---|
 | `1` |
 
-**2025年**（121 件）
+**2025年**（122 件）
 
 | [01](../../incidents/2025-01/README.md) | [02](../../incidents/2025-02/README.md) | [03](../../incidents/2025-03/README.md) | [04](../../incidents/2025-04/README.md) | [05](../../incidents/2025-05/README.md) | [06](../../incidents/2025-06/README.md) | [07](../../incidents/2025-07/README.md) | [08](../../incidents/2025-08/README.md) | [09](../../incidents/2025-09/README.md) | [10](../../incidents/2025-10/README.md) | [11](../../incidents/2025-11/README.md) | [12](../../incidents/2025-12/README.md) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `8` ★1 | `6` | `6` | `6` | `7` | `11` | `10` ★2 | `15` ★2 | `10` ★1 | `15` | `13` ★3 | `14` |
+| `8` ★1 | `6` | `6` | `6` | `7` | `11` | `10` ★2 | `15` ★2 | `10` ★1 | `15` | `14` ★3 | `14` |
 
-**2026年**（390 件）
+**2026年**（412 件）
 
 | [01](../../incidents/2026-01/README.md) | [02](../../incidents/2026-02/README.md) | [03](../../incidents/2026-03/README.md) | [04](../../incidents/2026-04/README.md) | [05](../../incidents/2026-05/README.md) | [06](../../incidents/2026-06/README.md) | [07](../../incidents/2026-07/README.md) | [08](../../incidents/2026-08/README.md) | [09](../../incidents/2026-09/README.md) | [10](../../incidents/2026-10/README.md) | [11](../../incidents/2026-11/README.md) | [12](../../incidents/2026-12/README.md) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `32` ★3 | `30` ★7 | `30` ★5 | `82` ★8 | `38` ★4 | `44` ★2 | `38` ★5 |
+| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `33` ★3 | `31` ★7 | `31` ★5 | `82` ★8 | `39` ★4 | `48` ★2 | `52` ★5 |
 
 <sub>`n` = その月の件数、★ = うち `critical` の件数</sub>
 <!-- END:months -->
@@ -175,10 +175,10 @@
 <!-- BEGIN:quality -->
 |  |  |
 |---|---|
-| 情報源リンク | 1537 件 / ユニーク URL 1454 件 |
+| 情報源リンク | 1734 件 / ユニーク URL 1646 件 |
 | 情報源なしのレコード | **0** — 情報源がなければ収録しない |
-| 評価 A（一次情報源） | 432 件 |
-| 争いありとしてマーク | 22 件 |
+| 評価 A（一次情報源） | 447 件 |
+| 争いありとしてマーク | 24 件 |
 | 検証回数 | 4 回 |
 <!-- END:quality -->
 
@@ -193,7 +193,7 @@
 @misc{orca_ai_incident_archive,
   title  = {Orca AI Incident Archive: An open database of real-world AI agent incidents},
   year   = {2026},
-  note   = {512 件、2025-01〜2026-12、うち 218 件に確認された実害},
+  note   = {535 件、2025-01〜2026-12、うち 233 件に確認された実害},
   url    = {https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive}
 }
 ```
@@ -219,4 +219,4 @@
 
 ---
 
-<sub><!-- BEGIN:footer -->ビルド 2026-12-22 · 512 件 · 25 ヶ月<!-- END:footer --></sub> · <sub>構造：[SCHEMA.md](../../SCHEMA.md) · データ：[dist/](../../dist/README.md)</sub>
+<sub><!-- BEGIN:footer -->ビルド 2026-12-27 · 535 件 · 25 ヶ月<!-- END:footer --></sub> · <sub>構造：[SCHEMA.md](../../SCHEMA.md) · データ：[dist/](../../dist/README.md)</sub>

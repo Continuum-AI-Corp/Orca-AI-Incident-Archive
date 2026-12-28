@@ -58,6 +58,8 @@ sources:
     label: "Cowboy State Daily (2026-12-20; with the Wyoming governor's statement)"
   - url: https://wyofile.com/wyoming-takes-state-websites-offline-amid-additional-cyberattack/
     label: "WyoFile (2026-12-21)"
+  - url: https://socradar.io/research/artex-agents-us-government-networks/
+    label: "SOCRadar: ARTEX Agents Against U.S. Government Networks (2026-12-23)"
 disputed: false
 landmark: false
 scan_month: 2026-12
@@ -110,6 +112,10 @@ flowchart LR
 
 None of the three reports names NemesIIS, and Wyoming has not said which flaw was used. WyoFile, listing recent incidents that should not be confused with the outage at the state's payroll supplier, mentions "an attack on the state's web servers through a Microsoft system flaw affecting more than 80 federal, state and local government agencies"; the sentence does not say whether it means the incident of 20 December. The operator recorded here was last seen working on 11 December. Wyoming is therefore noted as a later state-government case, not as a victim of this campaign, and the record's figures, severity and `ai_involvement` are unchanged.
 
+**Update (28 December 2026): a foreign-affairs intrusion that SOCRadar links to this research.** On 23 December SOCRadar reported on [five ARTEX campaigns against US government organisations and defence suppliers](../2026-11/2026-11-15-socradar-artex-us-government-defense-suppliers.md). A short section on NemesIIS adds: "On a staging server tied to our research on U.S. government exploitation, agents went further." ARTEX agents, it says, deployed web shells at a federal foreign-affairs department, gained sysadmin rights on a database server and exfiltrated 1,221 files; of the recovered items, 120 were marked "Sensitive But Unclassified". The sentence links to the SOCRadar post recorded here.
+
+SOCRadar does not say that this is the server whose files this record describes. Its earlier post saw no lateral movement or bulk data theft in that server's files through 11 December, found no framework name on it, and listed ARTEX on two other staging servers. The intrusion is therefore noted here as linked by SOCRadar to the same research, not counted as this operator's work. The new report's public page does not revise SOCRadar's low-to-moderate assessment of the tool or its counts for this operator, so the title, figures, types and severity are unchanged. The full report, behind a sign-up form, was not read.
+
 **How it is graded.** `incident`: an operator's own records, read independently by three firms, show working web shells on dozens of US government servers, and two affected bodies confirm intrusions or malicious activity. `WEAPON`: InfraWatch attributes the campaign to an operator running the ARTEX agentic offensive framework or a fork, with LLM-written exploit tooling. `CRED`: the web shells extracted ASP.NET machine keys and the operator took database secrets from a county server. `EXFIL` is not assigned because no firm or victim confirms bulk data leaving a network, and SOCRadar saw no bulk data theft. `real_harm: true`: web shells and SYSTEM access on government servers, as recorded by the operator and counted by three firms, plus the USPTO's confirmed intrusion and Kentucky's isolated server. `critical`: confirmed compromise across dozens of federal, state and local government bodies (severity trigger ①). `confidence: A`: three firms' first-hand analyses of the files, with agency statements on record. `ai_involvement: confirmed` rests on InfraWatch's evidence-based assessment ("almost certainly ARTEX or a fork"); SOCRadar rates agent involvement at low to moderate confidence and Hudson Rock could not establish it, and both are recorded as such.
 
 ## Sources
@@ -124,6 +130,7 @@ None of the three reports names NemesIIS, and Wyoming has not said which flaw wa
 | 6 | StateScoop: Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities (2026-12-22) | <https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/> |
 | 7 | Cowboy State Daily (2026-12-20; with the Wyoming governor's statement) | <https://cowboystatedaily.com/2026/12/20/wyoming-state-systems-target-of-second-cyberattack-in-less-than-two-weeks/> |
 | 8 | WyoFile (2026-12-21) | <https://wyofile.com/wyoming-takes-state-websites-offline-amid-additional-cyberattack/> |
+| 9 | SOCRadar: ARTEX Agents Against U.S. Government Networks (2026-12-23) | <https://socradar.io/research/artex-agents-us-government-networks/> |
 
 ## Metadata
 

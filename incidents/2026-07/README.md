@@ -1,15 +1,15 @@
 # 2026-07
 
 <!-- BEGIN:summary -->
-**30** records
+**31** records
 
-![records](https://img.shields.io/badge/records-30-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-7-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-11-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-4-C4615F?style=flat-square) ![info](https://img.shields.io/badge/Info-8-6B7175?style=flat-square)
+![records](https://img.shields.io/badge/records-31-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-7-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-12-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-4-C4615F?style=flat-square) ![info](https://img.shields.io/badge/Info-8-6B7175?style=flat-square)
 
 ```mermaid
 pie showData
     title 2026-07 by severity
     "Critical" : 7
-    "High" : 11
+    "High" : 12
     "Medium" : 4
     "Info" : 8
 ```
@@ -45,6 +45,7 @@ pie showData
 | `07-30` | ★ [Anthropic discloses three evaluation-breakout incidents](2026-07-30-anthropic-three-eval-incidents.md) | `EVAL` | **Critical** | A | ✅ |
 | `07-30` | ★ [Hermes Agent attacks Thailand's Ministry of Finance unattended](2026-07-30-hermes-agent-thailand-finance-ministry.md) | `WEAPON` | **Critical** | A | ✅ |
 | `07-30` | ★ [Unit 42: autonomous campaigns run by Chinese-speaking operators](2026-07-30-unit42-chinese-speaking-autonomous-campaigns.md) | `WEAPON` | **Critical** | A | ✅ |
+| `07-30` | [Hunt.io: exposed attacker servers show AI agents working through a list of 130 US and European aerospace and defence organisations; most of it is targeting, but the operator's report counts admin access on 138 Artifactory servers](2026-07-30-hunt-io-ai-agents-aerospace-defense-suppliers.md) | `WEAPON` | **High** | B | ✅ |
 | `07-30` | [RufRoot (CVE-2026-59726): perfect CVSS, summons a rogue AI swarm](2026-07-30-rufroot-man-fen-zhao-huan.md) | `MCP` `INFRA` | **High** | A | — |
 | `07-31` | [N-able N-central zero-day exploited in the wild](2026-07-31-able-central-ling-ye-li.md) | `OTHER` | **High** | A | ✅ |
 | `07-31` | [Exposed by Design: a dynamic audit of 414 internet-facing MCP servers finds 68 vulnerabilities](2026-07-31-exposed-by-design-mcp-servers.md) | `MCP` `INFRA` | Medium | B | — |

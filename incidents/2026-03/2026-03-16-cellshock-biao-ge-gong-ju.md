@@ -107,7 +107,7 @@ flowchart LR
 
 - `2026-03-01` [Claudy Day: a three-flaw chain in claude.ai](2026-03-01-claudy-day-claude-ai.md)<br>  <sub>Claudy Day: a three-flaw chain in claude.ai</sub>
 - `2026-02-09` [Clinejection](../2026-02/2026-02-09-clinejection.md)<br>  <sub>Clinejection</sub>
-- `2026-04-01` [Three CVEs in the Claude Code GitHub Action: a PR title steals your API key](../2026-04/2026-04-01-claude-code-github-action.md)<br>  <sub>Three CVEs in the Claude Code GitHub Action: a PR title steals your API key</sub>
+- `2026-04-01` [Comment and Control: a pull request title makes Anthropic's Claude Code Security Review leak its API key, and the same pattern works on Google's Gemini CLI Action and GitHub Copilot Agent](../2026-04/2026-04-01-claude-code-github-action.md)<br>  <sub>Prompt injection through a pull request title, shown on three vendors' agents</sub>
 - `2026-04-15` [ShareLeak (CVE-2026-21520) and PipeLeak](../2026-04/2026-04-15-shareleak-pipeleak.md)<br>  <sub>ShareLeak (CVE-2026-21520) and PipeLeak</sub>
 
 ---
