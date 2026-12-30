@@ -1,6 +1,6 @@
 {
- "version": "2026-12-27",
- "count": 535,
+ "version": "2026-12-28",
+ "count": 546,
  "months": {
   "2024-12": 1,
   "2025-01": 8,
@@ -22,77 +22,79 @@
   "2026-05": 26,
   "2026-06": 33,
   "2026-07": 31,
-  "2026-08": 31,
+  "2026-08": 32,
   "2026-09": 82,
-  "2026-10": 39,
-  "2026-11": 48,
-  "2026-12": 52
+  "2026-10": 40,
+  "2026-11": 49,
+  "2026-12": 60
  },
  "by_severity": {
   "critical": 59,
-  "high": 249,
-  "medium": 119,
+  "high": 256,
+  "medium": 122,
   "low": 12,
-  "info": 96
+  "info": 97
  },
  "by_kind": {
-  "incident": 276,
-  "vulnerability": 70,
+  "incident": 283,
+  "vulnerability": 73,
   "research": 93,
-  "report": 20,
+  "report": 21,
   "policy": 76
  },
  "by_type": {
-  "WEAPON": 141,
-  "CRED": 117,
-  "EXFIL": 84,
+  "WEAPON": 147,
+  "CRED": 124,
+  "EXFIL": 89,
   "GOV": 74,
-  "SUPPLY": 66,
-  "IPI": 64,
-  "INFRA": 62,
-  "MCP": 41,
+  "SUPPLY": 68,
+  "IPI": 66,
+  "INFRA": 64,
+  "MCP": 42,
   "ROGUE": 41,
   "EVAL": 37,
   "SANDBOX": 33,
   "OTHER": 24
  },
  "by_confidence": {
-  "A": 447,
-  "B": 83,
+  "A": 454,
+  "B": 87,
   "C": 2,
   "D": 3
  },
  "by_region": {
-  "GLOBAL": 405,
-  "US": 62,
+  "GLOBAL": 410,
+  "US": 64,
+  "EU": 26,
   "CN": 24,
-  "EU": 24,
   "KR": 7,
   "UK": 7,
+  "TW": 7,
   "LATAM": 6,
-  "TW": 6,
   "SEA": 5,
   "JP": 5,
   "AU": 4,
   "HK": 3,
   "APAC": 3,
   "CA": 3,
+  "UZ": 2,
+  "TJ": 1,
   "GH": 1,
   "SG": 1
  },
  "real_harm": {
-  "true": 233,
-  "false": 206,
-  "null": 96
+  "true": 239,
+  "false": 210,
+  "null": 97
  },
  "ai_involvement": {
-  "confirmed": 494,
-  "unverified": 33,
+  "confirmed": 501,
+  "unverified": 37,
   "disputed": 6,
   "not-applicable": 2
  },
  "sources": {
-  "links": 1734,
-  "unique_urls": 1646
+  "links": 1821,
+  "unique_urls": 1731
  }
 }

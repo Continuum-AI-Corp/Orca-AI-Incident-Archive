@@ -1,15 +1,15 @@
 # 2026-08
 
 <!-- BEGIN:summary -->
-**31** records
+**32** records
 
-![records](https://img.shields.io/badge/records-31-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-5-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-16-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-2-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-1-8C6A6A?style=flat-square) ![info](https://img.shields.io/badge/Info-7-6B7175?style=flat-square)
+![records](https://img.shields.io/badge/records-32-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-5-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-17-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-2-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-1-8C6A6A?style=flat-square) ![info](https://img.shields.io/badge/Info-7-6B7175?style=flat-square)
 
 ```mermaid
 pie showData
     title 2026-08 by severity
     "Critical" : 5
-    "High" : 16
+    "High" : 17
     "Medium" : 2
     "Low" : 1
     "Info" : 7
@@ -20,6 +20,7 @@ pie showData
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
 | `08-01` | [Azure SRE Agent privilege escalation (CVE-2026-62830)](2026-08-01-azure-sre-agent.md) | `INFRA` `CRED` | **High** | A | — |
+| `08-01` | [A Silent Lynx operator used a Hermes Agent running on DeepSeek to spy on Central Asian governments, CloudSEK reports; its exposed server held more than 2,000 Tajik defence-related documents and records of domain-level access to Tajikistan's railway](2026-08-01-silent-lynx-hermes-agent-tajikistan.md) | `WEAPON` `EXFIL` `CRED` | **High** | B | ✅ |
 | `08-03` | [CrowdStrike 2026 threat hunting report](2026-08-03-crowdstrike-wei-xie-shou-lie.md) | `GOV` | Info | A | · |
 | `08-04` | ★ [CHAINDROP npm worm](2026-08-04-chaindrop-npm-ru-chong.md) | `SUPPLY` `CRED` | **Critical** | A | ✅ |
 | `08-04` | [Zammad: crafted text in an AI Agent field bypasses the sanitizer and runs commands on the server](2026-08-04-zammad-ai-agent-template-rce.md) | `INFRA` | Medium | A | — |

@@ -13,11 +13,11 @@
 </p>
 
 <!-- BEGIN:badges -->
-<p align="center"><img alt="records" src="https://img.shields.io/badge/records-535-48545A?style=flat-square"> <img alt="months" src="https://img.shields.io/badge/months-25-48545A?style=flat-square"> <img alt="critical" src="https://img.shields.io/badge/critical-59-88091D?style=flat-square"> <img alt="with real harm" src="https://img.shields.io/badge/with_real_harm-233-B23B40?style=flat-square"> <img alt="primary sources" src="https://img.shields.io/badge/primary_sources-1646_URL-157A41?style=flat-square"> <img alt="license" src="https://img.shields.io/badge/license-CC_BY_4.0-2359A8?style=flat-square"></p>
+<p align="center"><img alt="records" src="https://img.shields.io/badge/records-546-48545A?style=flat-square"> <img alt="months" src="https://img.shields.io/badge/months-25-48545A?style=flat-square"> <img alt="critical" src="https://img.shields.io/badge/critical-59-88091D?style=flat-square"> <img alt="with real harm" src="https://img.shields.io/badge/with_real_harm-239-B23B40?style=flat-square"> <img alt="primary sources" src="https://img.shields.io/badge/primary_sources-1731_URL-157A41?style=flat-square"> <img alt="license" src="https://img.shields.io/badge/license-CC_BY_4.0-2359A8?style=flat-square"></p>
 <!-- END:badges -->
 
 <!-- BEGIN:thesis -->
-Coverage runs from **2025-01** to **2026-12-27** — 535 records of AI agent security events arranged month by month, plus one precursor traceable to 2024-12-01. Each record is a single Markdown file with a YAML header, an attack-chain diagram and **at least one primary source you can click**. Of the 535, only **233 have a confirmed victim**.
+Coverage runs from **2025-01** to **2026-12-28** — 546 records of AI agent security events arranged month by month, plus one precursor traceable to 2024-12-01. Each record is a single Markdown file with a YAML header, an attack-chain diagram and **at least one primary source you can click**. Of the 546, only **239 have a confirmed victim**.
 <!-- END:thesis -->
 
 This archive exists for one distinction that most incident lists collapse:
@@ -75,11 +75,11 @@ Every record answers three questions before anything else — was there a confir
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `8` ★1 | `6` | `6` | `6` | `7` | `11` | `10` ★2 | `15` ★2 | `10` ★1 | `15` | `14` ★3 | `14` |
 
-**2026** (412 records)
+**2026** (423 records)
 
 | [01](incidents/2026-01/README.md) | [02](incidents/2026-02/README.md) | [03](incidents/2026-03/README.md) | [04](incidents/2026-04/README.md) | [05](incidents/2026-05/README.md) | [06](incidents/2026-06/README.md) | [07](incidents/2026-07/README.md) | [08](incidents/2026-08/README.md) | [09](incidents/2026-09/README.md) | [10](incidents/2026-10/README.md) | [11](incidents/2026-11/README.md) | [12](incidents/2026-12/README.md) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `33` ★3 | `31` ★7 | `31` ★5 | `82` ★8 | `39` ★4 | `48` ★2 | `52` ★5 |
+| `13` ★1 | `19` ★5 | `16` ★3 | `22` ★2 | `26` ★5 | `33` ★3 | `31` ★7 | `32` ★5 | `82` ★8 | `40` ★4 | `49` ★2 | `60` ★5 |
 
 <sub>`n` = records that month, ★ = of which `critical`</sub>
 <!-- END:months -->
@@ -175,10 +175,10 @@ Full criteria: [docs/scope.md](docs/scope.md).
 <!-- BEGIN:quality -->
 |  |  |
 |---|---|
-| Source links | 1734 links across 1646 unique URLs |
+| Source links | 1821 links across 1731 unique URLs |
 | Records with no source | **0** — no source, no entry |
-| Grade A (primary source) | 447 |
-| Flagged as disputed | 24 |
+| Grade A (primary source) | 454 |
+| Flagged as disputed | 25 |
 | Verification rounds | 4 |
 <!-- END:quality -->
 
@@ -193,7 +193,7 @@ Those four rounds deleted two fabricated entries, corrected PaperCut's "domain a
 @misc{orca_ai_incident_archive,
   title  = {Orca AI Incident Archive: An open database of real-world AI agent incidents},
   year   = {2026},
-  note   = {535 records, 2025-01 to 2026-12; 233 with confirmed real-world harm},
+  note   = {546 records, 2025-01 to 2026-12; 239 with confirmed real-world harm},
   url    = {https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive}
 }
 ```
@@ -219,4 +219,4 @@ This archive records **only publicly disclosed events**. It contains no undisclo
 
 ---
 
-<sub><!-- BEGIN:footer -->Built 2026-12-27 · 535 records · 25 months<!-- END:footer --></sub> · <sub>Structure: [SCHEMA.md](SCHEMA.md) · Data: [dist/](dist/README.md)</sub>
+<sub><!-- BEGIN:footer -->Built 2026-12-28 · 546 records · 25 months<!-- END:footer --></sub> · <sub>Structure: [SCHEMA.md](SCHEMA.md) · Data: [dist/](dist/README.md)</sub>

@@ -59,6 +59,8 @@ sources:
     label: "BleepingComputer: Singapore healthcare data breach impacts 1.1 million people (2026-12-24)"
   - url: https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401
     label: "CNA: Maybank Singapore hit by cyber breach (2026-12-27, updated 2026-12-28)"
+  - url: https://thenextweb.com/news/singapore-data-breaches-singapore-pools-endowus-ihh
+    label: "The Next Web: 3 Singapore data breaches emerge in one day (2026-12-29)"
 disputed: false
 landmark: false
 scan_month: 2026-12
@@ -106,6 +108,8 @@ flowchart LR
 
 **Maybank Singapore.** The bank disclosed on 27 December that about 1,160 customers were affected by an incident detected on 24 December, with S$227,000 in unauthorised transfers. CNA's report contains no AI attribution for it, and it is not counted here.
 
+**Three more disclosures, no AI attribution.** On 29 December the lottery operator Singapore Pools (about 494,000 people), the investment platform Endowus (through its security supplier Nightfall) and the hospital group IHH Healthcare disclosed breaches. The Next Web writes: "None of the three organisations has blamed AI or named an attacker." They are background, not ARTEX cases, and are not counted here.
+
 **How it is graded.** `incident`, not `report` or `policy`: although the text is an advisory, its core is an investigative finding about real breaches, as in the archive's Swiss, US and Hong Kong records. `WEAPON`: attackers deliberately used agent frameworks. `EXFIL`: the agencies link the tools to data breaches and warn about the use of the stolen personal information. `high`: data breaches at multiple organisations, confirmed by police. Not `critical`, because the share that involved AI tools is unpublished; the comparable Japanese record is graded the same way. The Swiss and US records are `medium` as aggregate statements with no stated impact; this advisory is also an aggregate statement, but it does state the impact, data breaches with personal information stolen. Confidence `A`: the police and CSA advisory is the primary source, though it does not explain the basis for naming ARTEX.
 
 ## Sources
@@ -123,6 +127,7 @@ flowchart LR
 | 9 | The Star, carrying The Straits Times: Personal information of 1.1 million people accessed in NHG Health cyberbreach (2026-12-25) | <https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/25/personal-information-of-11-million-people-accessed-in-nhg-health-cyberbreach> |
 | 10 | BleepingComputer: Singapore healthcare data breach impacts 1.1 million people (2026-12-24) | <https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/> |
 | 11 | CNA: Maybank Singapore hit by cyber breach (2026-12-27, updated 2026-12-28) | <https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401> |
+| 12 | The Next Web: 3 Singapore data breaches emerge in one day (2026-12-29) | <https://thenextweb.com/news/singapore-data-breaches-singapore-pools-endowus-ihh> |
 
 ## Metadata
 

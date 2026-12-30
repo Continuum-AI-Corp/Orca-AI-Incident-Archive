@@ -197,6 +197,8 @@ REGION_NAME = {
            "ko": "\ub124\ub35c\ub780\ub4dc", "de": "Niederlande", "fr": "Pays-Bas", "es": "Pa\u00edses Bajos"},
     "CA": {"en": "Canada", "zh": "\u52a0\u62ff\u5927", "ja": "\u30ab\u30ca\u30c0",
            "ko": "\uce90\ub098\ub2e4", "de": "Kanada", "fr": "Canada", "es": "Canad\u00e1"},
+    "UZ": {"en": "Uzbekistan", "zh": "\u4e4c\u5179\u522b\u514b\u65af\u5766", "ja": "\u30a6\u30ba\u30d9\u30ad\u30b9\u30bf\u30f3", "ko": "\uc6b0\uc988\ubca0\ud0a4\uc2a4\ud0c4", "de": "Usbekistan", "fr": "Ouzb\u00e9kistan", "es": "Uzbekist\u00e1n"},
+    "TJ": {"en": "Tajikistan", "zh": "\u5854\u5409\u514b\u65af\u5766", "ja": "\u30bf\u30b8\u30ad\u30b9\u30bf\u30f3", "ko": "\ud0c0\uc9c0\ud0a4\uc2a4\ud0c4", "de": "Tadschikistan", "fr": "Tadjikistan", "es": "Tayikist\u00e1n"},
     "GH": {"en": "Ghana", "zh": "\u52a0\u7eb3", "ja": "\u30ac\u30fc\u30ca",
            "ko": "\uac00\ub098", "de": "Ghana", "fr": "Ghana", "es": "Ghana"},
     "RU": {"en": "Russia", "zh": "\u4fc4\u7f57\u65af", "ja": "\u30ed\u30b7\u30a2",

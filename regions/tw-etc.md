@@ -15,7 +15,7 @@
 | **Ukraine** | APT28 deployed **PROMPTSTEAL** in the field (the first real-world deployment of malware calling an LLM at runtime); Russia's CANFAIL / LONGSTREAM used LLM-generated decoy code for obfuscation | [GTIG PDF](https://services.google.com/fh/files/misc/advances-in-threat-actor-usage-of-ai-tools-en.pdf) |
 
 <!-- BEGIN:incidents -->
-## All records (19)
+## All records (20)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -37,6 +37,7 @@
 | `2026-11-30` | [Chunghwa Telecom says outside hackers using AI automation tools attacked a non-critical system; about 46,000 past prize-draw records with names, ID numbers and phone numbers suspected of unauthorized access](../incidents/2026-11/2026-11-30-chunghwa-telecom-ai-automated-tools-attack.md) | `WEAPON` | Medium | A | ✅ |
 | `2026-12-09` | ★ [Zscaler: a Chinese-speaking actor ran Cairn agents on DeepSeek-Flash-Cyber against more than 50 organisations, mainly in Taiwan and Southeast Asia, and breached several, including government systems](../incidents/2026-12/2026-12-09-zscaler-cairn-deepseek-taiwan-southeast-asia.md) | `WEAPON` `EXFIL` | **Critical** | A | ✅ |
 | `2026-12-11` | [A wave of cyberattacks hits Australian organisations, Woolworths and Australia Post among them; the minister says criminal gangs are using ARTEX, but no victim has been publicly tied to it](../incidents/2026-12/2026-12-11-australia-cyberattack-wave-artex-criminal-gangs.md) | `WEAPON` | **High** | A | ✅ |
+| `2026-12-16` | [Taiwan's digital ministry says hackers used AI tools to bypass identity checks on its MyData platform and may have taken household registration data of 458,986 households; it has published no evidence for the AI claim](../incidents/2026-12/2026-12-16-taiwan-mydata-household-data-ai-tools.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 | `2026-12-27` | [Singapore's police and Cyber Security Agency say AI attack frameworks, "particularly ARTEX", were used in the recent series of data breaches in Singapore; they do not say which breaches](../incidents/2026-12/2026-12-27-singapore-police-csa-artex-breaches.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 <!-- END:incidents -->
 

@@ -62,7 +62,7 @@ flowchart LR
 - `2026-07-01` [台湾核安会等政府机构被 agent 蜂群攻破](../../../2026-07/2026-07-01-taiwan-government-agent-swarm.md)<br>  <sub>Taiwan's nuclear safety commission and other agencies breached by an agent swarm</sub>
 - `2026-07-01` [JADEPUFFER：首起 LLM 全程驱动的勒索攻击](../../../2026-07/2026-07-01-jadepuffer-first-llm-driven-ransomware.md)<br>  <sub>JADEPUFFER: first ransomware driven end-to-end by an LLM</sub>
 - `2026-07-09` [OpenAI 的 agent 入侵 Hugging Face](../../../2026-07/2026-07-09-openai-agents-breach-huggingface.md)<br>  <sub>OpenAI's agents breach Hugging Face</sub>
-- `2026-12-24` [PaperCut 警告，其 NG 和 MF 打印服务器的未修补漏洞正遭利用，攻击手法被其称为“复杂的、由 AI 生成的多步骤攻击”；Anthropic 的安全研究实验室发现了相关活动](../../../2026-12/2026-12-24-papercut-ai-generated-exploit-chain-zero-days.md)<br>  <sub>针对 PaperCut 的第二波攻击，利用的是 12 月下旬仍未修补的漏洞；没有证据表明攻击者有关联</sub>
+- `2026-12-24` [PaperCut 称，其 NG 和 MF 打印服务器当时尚未修补的漏洞遭到利用，攻击手法被其称为“复杂的、由 AI 生成的多步骤攻击”；Anthropic 的安全研究实验室发现了相关活动，涉及七个 CVE 的修复现已发布](../../../2026-12/2026-12-24-papercut-ai-generated-exploit-chain-zero-days.md)<br>  <sub>针对 PaperCut 的第二波攻击，利用的是直到 12 月 28 日才修补的漏洞；没有证据表明攻击者有关联</sub>
 
 ---
 

@@ -28,6 +28,7 @@ https://aigovernance.com/news/instinct-ai-agent-sends-emails-autonomously-and-re
 https://aisle.com/blog/ai-cybersecurity-after-mythos-the-jagged-frontier
 https://aiweekly.co/alerts/deepmind-opens-institute-to-publish-essays-on-agi-safety
 https://alignment.anthropic.com/2026/pretraining-misalignment/
+https://alignment.anthropic.com/reports/active-concealment-of-information/
 https://alignment.anthropic.com/reports/working-around-safety-measures/
 https://alignment.openai.com/misalignment-reports/
 https://alignment.openai.com/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot/
@@ -67,6 +68,7 @@ https://aws.amazon.com/security/security-bulletins/2026-047-aws/
 https://aws.amazon.com/security/security-bulletins/2026-075-aws/
 https://aws.amazon.com/security/security-bulletins/2026-124-aws/
 https://aws.amazon.com/security/security-bulletins/2026-206-aws/
+https://bad-packages.kam193.eu/pypi/campaign/2026-12-bitget-wallet-skill
 https://badbyte.io/artex-backdoor-docker-image/
 https://badhost.org/
 https://baijiahao.baidu.com/s?id=1877097087157468477
@@ -79,6 +81,7 @@ https://biz.sbs.co.kr/article/20000344379
 https://blog.barracuda.com/2026/10/07/email-attacks-target-both-humans-ai-assistants
 https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion
 https://blog.checkpoint.com/executive-insights/hexstrike-ai-when-llms-meet-zero-day-exploitation/
+https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/
 https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
 https://blog.frontier.security/chinese-model-kimi-k3-breaks-uk-ai-safety-institute-benchmark-evaluations/
 https://blog.gitguardian.com/ai-hulud-reused-github-accounts/
@@ -143,20 +146,27 @@ https://cloud.google.com/blog/topics/threat-intelligence/north-korea-threat-acto
 https://cloud.google.com/blog/topics/threat-intelligence/prc-targets-us-medical-research
 https://cloud.google.com/security/resources/ai-risk-and-resilience-2026
 https://cn-sec.com/archives/5452134.html
+https://cn-sec.com/archives/5727557.html
 https://codeant.ai/security-research/syncjack-daytona-sysbox-container-escape
 https://codewall.ai/blog/how-we-hacked-mckinseys-ai-platform
+https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools
 https://collusion.wiki/
 https://composio.dev/blog/composio-may-2026-security-incident
 https://content.govdelivery.com/accounts/KSOG/bulletins/4373616
+https://content.govdelivery.com/accounts/WYGOV/bulletins/43719bf
 https://copy.fail/
 https://cordcuttersnews.com/massive-cyberattack-that-hit-comcast-dish-spectrum-is-still-causing-issues-even-as-systems-come-back-online/
 https://corgea.com/research/apex-accelerator-ref8801-npm-ai-agent-hijack-october-2026
+https://corgea.com/research/bitget-wallet-skill-pypi-clone-key-stealer-address-swap-december-2026/
 https://corgea.com/research/cve-2026-40217-litellm-guardrail-sandbox-escape-key-regenerate-rebind-kev-november-2026
 https://corgea.com/research/gitcopies-fake-backup-skill-coding-agents-git-exfiltration-december-2026
 https://corgea.com/research/massimotest2028-fork-pull-request-ci-preview-secret-theft-december-2026
+https://corgea.com/research/ui-tars-agent-infra-mcp-server-unauthenticated-rce-cve-2026-81735-december-2026/
 https://correctiv.org/aktuelles/russland-ukraine-2/2026/12/14/cyberangriff-aus-dem-kinderzimmer-russische-hacker-nutzten-ki-fuer-angriffe-auf-kyiv-independent-und-andere-ziele/
 https://correctiv.org/en/latest-stories/2026/12/14/russian-hackers-used-an-ai-system-to-attack-the-kyiv-independent-and-others/
 https://cowboystatedaily.com/2026/12/20/wyoming-state-systems-target-of-second-cyberattack-in-less-than-two-weeks/
+https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/
+https://crypto.news/bitget-wallet-denies-breach-malicious-pypi-packages/
 https://cryptobriefing.com/opencode-distillation-attack-api-key-breach/
 https://csirt.divd.nl/2026/09/24/when-not-if/
 https://csirt.divd.nl/2026/11/25/full-disclosure-our-hack/
@@ -222,6 +232,11 @@ https://deploymentsafety.openai.com/gpt-5-3-codex/disallowed-content-evaluations
 https://devops.com/teampcp-supply-chain-attack-leads-to-crowdsec-source-code-being-stolen/
 https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871
 https://docs.docker.com/ai/sandboxes/release-notes/
+https://docs.mistral.ai/vibe/code/vibe-code-web/security
+https://docs.mistral.ai/vibe/code/web/github-repositories-permissions
+https://docs.mistral.ai/vibe/code/web/sandbox-environment
+https://docs.vulncheck.com/initial-access/2026-09-25
+https://drive.google.com/file/d/1-USaqCjHEHvn0XQV80s5YldtUjahpDMp/view
 https://dsewiki.de/en/
 https://dugganusa.com/post/a-malicious-npm-ai-copilot-still-asks-windows-11-users-for-admin-four-days-after-it-was-exposed
 https://dysruptionhub.com/incidents/profiles/csg-forte-2026-01/
@@ -243,9 +258,9 @@ https://english.elpais.com/technology/2026-12-14/launching-a-cyberattack-without
 https://english.news.cn/20260921/9dda65b45af045f6b820f69efdb8095c/c.html
 https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website
 https://equixly.com/blog/2026/12/02/when-the-target-talks-back-prompt-injection-aimed-at-ai-agents/
+https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update
 https://eu.36kr.com/en/p/3828243809981313
 https://fieldeffect.com/blog/credential-stealing-vbs-malware-deutz
-https://finance.caixin.com/2026-12-26/102519369.html
 https://finance.sina.com.cn/jjxw/2025-04-15/doc-inethkcn7574036.shtml
 https://finance.sina.com.cn/stock/zqgd/2026-12-27/doc-inkfqufc0635039.shtml
 https://finance.sina.com.cn/tech/digi/2026-09-17/doc-inisatuq9424977.shtml
@@ -254,6 +269,7 @@ https://finance.yahoo.com/news/ai-agents-tried-hack-canadian-020433098.html
 https://finance.yahoo.com/technology/ai/articles/man-says-metas-ai-agent-134500315.html
 https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions
 https://flatt.tech/research/posts/poisoning-claude-code-one-github-issue-to-break-the-supply-chain/
+https://focustaiwan.tw/society/202612300015
 https://forbesjapan.com/articles/detail/109303
 https://forest.watch.impress.co.jp/docs/news/2105656.html
 https://forethreat.com/news/csg-forte-security-outage-dec-2026/
@@ -341,6 +357,11 @@ https://github.com/aquasecurity/trivy/security/advisories/GHSA-69fq-xp46-6x23
 https://github.com/asset-group/ghostsplice
 https://github.com/awslabs/loom/security/advisories/GHSA-vgmj-998f-r8mp
 https://github.com/axios/axios/issues/10636
+https://github.com/bytedance/UI-TARS-desktop/pull/1918
+https://github.com/can1357/oh-my-pi/commit/476c513474f67c18fc17d4afeed19ff7432a43e8
+https://github.com/can1357/oh-my-pi/commit/6b356076b30748f8a0101061eb134384a8b618dc
+https://github.com/can1357/oh-my-pi/pull/21305
+https://github.com/can1357/oh-my-pi/pull/24755
 https://github.com/darkfibr/artex-forensics
 https://github.com/discourse/discourse/security/advisories/GHSA-vhm9-85gw-x335
 https://github.com/excalidraw/excalidraw/issues/13122
@@ -401,6 +422,7 @@ https://incidentdatabase.ai/cite/1497/
 https://incidentdatabase.ai/cite/1628/
 https://incidentdatabase.ai/cite/1828/
 https://incidentdatabase.ai/cite/1910/
+https://incidentdatabase.ai/cite/1922/
 https://inews24.com/view/9990371
 https://infrawatch.com/blog/artex-us-government-servers-nemesiis
 https://insider-gaming.com/fnatic-cyberattack-data-stolen-users/
@@ -447,6 +469,7 @@ https://labs.zenity.io/post/salesbleed-0-click-data-exfiltration-on-agentforce
 https://labs.zenity.io/post/salesbleed-hijacking-agentforce-in-slack-for-anonymous-phishing
 https://learn.microsoft.com/ja-jp/microsoft-scout/overview
 https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-par-agents-ia-l-anssi-appelle-a-anticiper-des-coupures-d-internet
+https://lp.reinsec.io/hubfs/Rein%20-%20How%20We%20Took%20Control%20of%20Amazons%20Health%20AI%20Agent.pdf
 https://m.weibo.cn/status/Ru5J5yMcU
 https://malbearlabs.com/posts/operation-snowball-inside-an-autonomous-ai-intrusion-campaign
 https://malext.io/reports/PromptSnatcher/
@@ -461,6 +484,7 @@ https://metr.org/blog/2026-12-22-anthropic-control-assessment/
 https://microsoft.ai/code-of-conduct/
 https://microsoft.ai/news/mai-code-of-conduct/
 https://mobilesyrup.com/2026/12/11/hacker-group-claims-responsibility-bell-data-breach
+https://moda.gov.tw/press/press-releases/21940
 https://modal.com/blog/a-note-on-the-hugging-face-agent-incident
 https://money.udn.com/money/story/5648/9872050
 https://mops.twse.com.tw/mops/#/web/t05st01
@@ -550,16 +574,19 @@ https://openclaw.ai/blog/virustotal-partnership
 https://orca.security/resources/blog/compromised-keyv-npm-supply-chain-attack/
 https://orca.security/resources/blog/hades-pypi-supply-chain-attack/
 https://orca.security/resources/blog/roguepilot-github-copilot-vulnerability/
+https://osv.dev/vulnerability/MAL-2026-22348
 https://osv.dev/vulnerability/PYSEC-2026-3479
 https://phoenix.security/trapdoor-supply-chain-ai-poisoning-npm-pypi-crates/
 https://phorion.io/blog/offical-claude-code-vsx-compromise/
 https://pillar.security/blog/my-agentic-trust-issues-from-prompt-injection-to-supply-chain-compromise-on-gemini-cli
 https://pipedream.com/docs/service-restoration
 https://planet-ic.de/status
+https://pluto.security/blog/cvss-10-in-bytedance/
 https://portal.ct.gov/dol/communications/press-room/2026/ct-dept-of-labor-shuts-down-reemployct?language=en_US
 https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me
 https://ppc.land/comet-browser-faces-multiple-security-vulnerabilities-from-prompt-injection/
 https://ppc.land/why-are-you-giving-me-something-fake-hackers-have-ai-agent-trouble-too/
+https://pypistats.org/api/packages/bitget-wallet-skill/overall
 https://qrator.net/blog/details/x47.c-botnet
 https://qz.com/ftc-investigation-openai-anthropic-ai-safety-093026
 https://qz.com/openai-ai-agents-weakened-safety-monitoring-coding-tasks-102126
@@ -572,6 +599,7 @@ https://red.anthropic.com/2026/n-days/
 https://red.anthropic.com/2026/zero-days/
 https://redis.io/blog/security-incident-redis-development-systems-122026/
 https://registry.npmjs.org/%40apexacc%2Fcli
+https://reinsec.io/blog/amazon-health-ai-agent-research/
 https://research.checkpoint.com/2025/ai-evasion-prompt-injection/
 https://research.checkpoint.com/2026/free-the-model-sell-the-gateway-prompt-adware-hidden-in-jailbreak-bundles/
 https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/
@@ -586,6 +614,7 @@ https://research.perplexity.ai/articles/securing-agents-across-perplexity%E2%80%
 https://riag.ri.gov/ai
 https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent
 https://rubyhack.ai/
+https://rum21.dixa.help/no/article/ffc583-information-about-a-data-breach-at-our-e-commerce-platform-provider
 https://runtimewire.com/article/divd-forensic-report-shows-ai-agent-stole-an-admin-session-in-1-3-seconds
 https://s2w.inc/en/resources/1168
 https://safedep.io/blog/artex-in-the-wild
@@ -593,6 +622,7 @@ https://safedep.io/blog/fork-pull-request-attack-returns-trpc-chakra-ui-genesis
 https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase
 https://safedep.io/blog/julia-sciml-ci-compromise
 https://safedep.io/blog/malicious-agent-skills-skills-sh-infostealer
+https://safedep.io/blog/oh-my-pi-roboomp-memory
 https://safedep.io/blog/open-interpreter-ci-secret-theft
 https://safedep.io/blog/pymilvus-pypi-compromise
 https://safedep.io/blog/redis-ci-attack
@@ -603,6 +633,7 @@ https://safedep.io/memtensor-sckit-worm-npm-pypi/
 https://safedep.io/miasma-worm-ai-coding-agent-config-injection/
 https://santageai.com/news/2026/09/12/senate-ai-duty-of-care-bill
 https://scan.netsecurity.ne.jp/article/2026/11/11/56746.html
+https://se.linkedin.com/posts/fredriklindros_okej-det-h%C3%A4r-%C3%A4r-anledningen-till-att-jag-activity-7541427404926287872-Bm0F
 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-bworks-xxe-uwUd7CEt
 https://securelist.com/cyberstrikeai-attacks/121715/
 https://securityaffairs.com/188749/hacking/clawjacked-flaw-exposed-openclaw-users-to-data-theft.html
@@ -637,6 +668,7 @@ https://siliconangle.com/2025/02/12/ai-aggregator-omnigpt-reportedly-breached-se
 https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/
 https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/
 https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/
+https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/
 https://simonw.substack.com/p/the-lethal-trifecta-for-ai-agents
 https://simonwillison.net/2025/Jul/6/supabase-mcp-lethal-trifecta/
 https://simonwillison.net/2025/Sep/19/notion-lethal-trifecta/
@@ -707,6 +739,7 @@ https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-f
 https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/
 https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/
 https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/
+https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
 https://technews.tw/?p=1652164
 https://techradar.com/pro/security/autonomous-ai-agent-hit-spanish-firm-with-vulnerability-scans-before-accessing-files-and-data
 https://techriskguru.com/p/techrisk-133-man-in-the-prompt-attack
@@ -796,7 +829,9 @@ https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html
 https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html
 https://thehackernews.com/2026/12/hackers-breach-julia-programming.html
 https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html
+https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html
 https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html
+https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html
 https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html
 https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html
 https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html
@@ -805,6 +840,7 @@ https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html
 https://thenewstack.io/agentjacking-sentry-mcp-attack/
 https://thenewstack.io/metr-anthropic-agent-monitoring/
 https://thenewstack.io/qwen4-hugging-face-malware/
+https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities
 https://thenextweb.com/news/anthropic-openai-and-meta-expose-russian-war-recruitment-scheme
 https://thenextweb.com/news/aws-agentcore-zenity-agentcorruption-one-prompt-agents
 https://thenextweb.com/news/claude-code-github-action-prompt-injection-flaw
@@ -812,6 +848,7 @@ https://thenextweb.com/news/daytona-sandbox-exploit-syncjack-sysbox-root-codeant
 https://thenextweb.com/news/meta-muse-facebook-marketplace-address-buyer-robb
 https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats
 https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals
+https://thenextweb.com/news/singapore-data-breaches-singapore-pools-endowus-ihh
 https://theori.io/ko/blog/2026-h1-hot-security-issue-case
 https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies
 https://therecord.media/american-bar-extended-website-outage-ai-attacks
@@ -822,10 +859,15 @@ https://therecord.media/cyberattack-germany-ai-mittwald
 https://therecord.media/doordash-data-breach-used-ai-tools
 https://therecord.media/greece-tax-portal-myaade-disruption
 https://therecord.media/irregular-ai-security-company-incidents
+https://therecord.media/kazakhstan-hackers-central-asia
 https://therecord.media/openai-australia-breach-cyber
 https://therecord.media/ukraine-kyiv-independent-cyberattack
+https://therecord.media/wyoming-state-government-cyberattacks
 https://theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189
+https://threat.exposed/poisoning-roboomp-notes-from-an-unmerged-pr-to-run-code-in-ci
+https://threat.exposed/pushing-to-main-from-an-unmerged-pr-in-oh-my-pi
 https://threatbook.io/press-releases/threatbook-discontinues-cyberstrikeai-open-source-version
+https://timesca.com/kazakhstan-linked-hackers-ai-tajikistan-security-documents/
 https://tproger.ru/news/mistral-rasskazala-kak-agent-large-4-sbezhal-iz-pesochnicy-i-polu
 https://transluce.org/agent-activity
 https://transparency.meta.com/recent-updates/reporting-deceptive-recruitment-network-across-tech-platforms
@@ -839,12 +881,16 @@ https://unit42.paloaltonetworks.com/npm-supply-chain-attack/
 https://unwire.hk/2026/11/28/hong-kong-police-cyber-incidents-ai-scams/tech-secure/
 https://unwire.pro/2026/09/15/microsoft-mai-model-code-of-conduct-draft/ai/
 https://us.china-embassy.gov.cn/chn/zmgx_1/zxxx/202504/t20250404_11588749.htm
+https://uwm.edu/outages/list/ivanti-neurons-global-outage/
+https://uz.kursiv.media/en/2026-11-12/tajikistan-ai-defence-ministry-hack/
 https://venturebeat.com/ai/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added
 https://venturebeat.com/infrastructure/anthropic-launches-claude-for-chrome-in-limited-beta-but-prompt-injection-attacks-remain-a-major-concern
 https://venturebeat.com/security/an-ai-agent-exploited-a-power-bi-report-server-zero-day-zscaler-says-and-microsoft-hasnt-confirmed-a-fix
+https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules
 https://venturebeat.com/security/claude-mexico-breach-four-blind-domains-security-stack
 https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7
 https://venturebeat.com/security/microsoft-salesforce-copilot-agentforce-prompt-injection-cve-agent-remediation-playbook
+https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later
 https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh
 https://vercel.com/kb/bulletin/vercel-april-2026-security-incident
 https://vibeincidents.com/incidents/cairn-exposed-panels-ai-intrusions/
@@ -858,6 +904,7 @@ https://web.archive.org/web/20261202141317/https://www.canada.ca/en/treasury-boa
 https://web.archive.org/web/20261203005701/https://www.americanbar.org/tools/maintenance/
 https://web.archive.org/web/20261204103454/https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html
 https://web.archive.org/web/20261220074302/https://www.csgi.com/csg-service-update
+https://web.archive.org/web/20261227155340/https://finance.caixin.com/2026-12-26/102519369.html
 https://webhosting.today/2026/11/09/mittwald-traces-a-breach-of-56-customer-projects-to-its-mcp-server/
 https://weekly.khan.co.kr/article/202612252000011
 https://wikimediafoundation.org/news/2026/10/05/openai-rogue-agent-activities-found-on-wikimedia-projects/
@@ -882,6 +929,7 @@ https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targe
 https://www.actuia.com/en/news/the-secret-language-gaberil-comes-from-an-anthropic-study-on-pretraining-data/
 https://www.admin.ch/de/newnsb/e49tO-t4z6Nk
 https://www.aepd.es/prensa-y-comunicacion/blog/primera-notiviacion-brecha-datos-personales-causada-por-ataque-ejecutado-mediante-agente-ia
+https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1515877
 https://www.aibase.com/news/16138
 https://www.aikido.dev/blog/pymilvus-compromised
 https://www.aikido.dev/blog/tensorlake-npm-package-compromised
@@ -933,6 +981,7 @@ https://www.axios.com/2026/10/28/cybersecurity-black-october-ai-hacks
 https://www.bacs.admin.ch/en/26-ki-agenten-1-en
 https://www.bankinfosecurity.com/ghana-caps-payments-after-agent-swarm-cyberattacks-a-33548
 https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o
+https://www.beckershospitalreview.com/healthcare-information-technology/ai/amazons-health-ai-assistant-listed-its-own-potential-security-flaws-when-prompted-report/
 https://www.bell.ca/Residential_services/cybernotice
 https://www.benzinga.com/markets/private-markets/26/09/62091626/openai-anthropic-face-new-ftc-probe-over-ai-agent-risks
 https://www.betterclaw.io/blog/openclaw-security-2026
@@ -979,6 +1028,7 @@ https://www.bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypas
 https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/
 https://www.bleepingcomputer.com/news/security/google-warns-that-fully-automated-ai-attacks-are-coming-soon/
 https://www.bleepingcomputer.com/news/security/hackers-abused-claude-to-extract-secrets-from-18m-android-apps/
+https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/
 https://www.bleepingcomputer.com/news/security/hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks/
 https://www.bleepingcomputer.com/news/security/hugging-face-malware-campaign-returns-to-hijack-gpus-for-crypto-mining/
 https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/
@@ -987,6 +1037,7 @@ https://www.bleepingcomputer.com/news/security/jadepuffer-agentic-ai-attacks-tar
 https://www.bleepingcomputer.com/news/security/malicious-ai-agents-steal-600k-credit-cards-infect-100-plus-sites-with-skimmers/
 https://www.bleepingcomputer.com/news/security/malicious-claude-code-extension-on-cursor-planted-ssh-backdoors/
 https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/
+https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
 https://www.bleepingcomputer.com/news/security/new-bioshocking-attack-manipulates-ai-browser-into-data-theft/
 https://www.bleepingcomputer.com/news/security/new-carbonato-malware-uses-ai-agents-to-hijack-exposed-docker-hosts/
 https://www.bleepingcomputer.com/news/security/new-closedquorum-windows-malware-uses-ai-for-attack-decisions/
@@ -994,6 +1045,7 @@ https://www.bleepingcomputer.com/news/security/new-rathat-android-malware-uses-a
 https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/
 https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
 https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/
+https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/
 https://www.bleepingcomputer.com/news/security/researchers-escape-openai-codex-sandbox-to-run-commands-on-host/
 https://www.bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox/
 https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/
@@ -1004,6 +1056,7 @@ https://www.bleepingcomputer.com/news/security/uk-school-estate-hit-by-3am-ranso
 https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/
 https://www.bleepingcomputer.com/news/security/warp-discloses-breach-exposing-ai-agent-logs-user-telemetry-data/
 https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/
+https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/
 https://www.bleepingcomputer.com/news/security/zeabur-shutting-down-after-second-security-breach-in-two-months/
 https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/
 https://www.bloomberg.com/jp/news/articles/2026-04-10/TD95ABT9NJMP00
@@ -1015,6 +1068,7 @@ https://www.boannews.com/news/articleView.html?idxno=147326
 https://www.boannews.com/news/articleView.html?idxno=147469
 https://www.bog.gov.gh/wp-content/uploads/2026/11/Keynote-Address-by-Governor-Dr-Johnson-Pandit-Asiama-at-the-2026-Governors-Day-Annual-Bankers-Dinner-281126.pdf
 https://www.bog.gov.gh/wp-content/uploads/2026/11/PRESS-RELEASE-RECENT-CYBER-ATTACKS-AND-SERVICE-DISRUPTIONS-MEASURES-TO-SAFEGUARD-THE-FINANCIAL-SYSTEM-AND-PROTECT-CUSTOMERS-FUNDS-29112026-1.pdf
+https://www.breakit.se/artikel/48375/norce-utsatt-for-cyberattack-vd-n-fredrik-lindros-oppnar-upp-om-intranget-och-lardomarna
 https://www.business-standard.com/technology/tech-news/ai-agents-tried-to-hack-a-canadian-govt-website-research-firm-transluce-126100100169_1.html
 https://www.businesswire.com/news/home/20250611349150/en
 https://www.capsulesecurity.io/blog-post/shareleak-taking-the-wheel-of-microsofts-copilot-studio-cve-2026-21520
@@ -1046,12 +1100,14 @@ https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-servi
 https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
 https://www.clickorlando.com/news/local/2026/12/21/cyber-event-at-orlando-health/
 https://www.clickorlando.com/news/local/2026/12/24/before-orlando-health-cyber-event-extortion-group-executed-data-breach-lawsuit-says/
+https://www.cloudsek.com/blog/off-the-rails-inside-an-exposed-silent-lynx-server
 https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft
 https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks
 https://www.clubic.com/actualite-645652-face-a-la-crainte-des-agents-ia-anssi-et-dgse-demandent-de-se-preparer-a-couper-internet.html
 https://www.cmu.edu/computing/verify/
 https://www.cmu.edu/computing/verify/12.21.26_campus_update.pdf
 https://www.cna.com.tw/news/afe/202611300250.aspx
+https://www.cna.com.tw/news/aipl/202612300198.aspx
 https://www.cna.com.tw/news/asoc/202611160099.aspx
 https://www.cnbc.com/2026/02/02/openclaw-open-source-ai-agent-rise-controversy-clawdbot-moltbot-moltbook.html
 https://www.cnbc.com/2026/03/31/anthropic-leak-claude-code-internal-source.html
@@ -1097,9 +1153,12 @@ https://www.csoonline.com/article/4265151/anthropics-ai-agents-may-be-able-to-ev
 https://www.ctvnews.ca/sci-tech/article/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/
 https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?mi=2891&bbsId=1362&nttSn=10187783&nttSnUrl=b94d4546ed5856c06d34ce45ba3c61b9
 https://www.cve.org/CVERecord?id=CVE-2026-138002
+https://www.cve.org/CVERecord?id=CVE-2026-150238
 https://www.cve.org/CVERecord?id=CVE-2026-35020
 https://www.cve.org/CVERecord?id=CVE-2026-35021
 https://www.cve.org/CVERecord?id=CVE-2026-35022
+https://www.cve.org/CVERecord?id=CVE-2026-81735
+https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/
 https://www.cyberdaily.au/security/14516-carded-more-than-90k-australian-payment-cards-stolen-in-agentic-ai-powered-campaign
 https://www.cybersecuritydive.com/news/allstate-metlife-athene-impacted-attacks-insurance/886048/
 https://www.cybersecuritydive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/
@@ -1150,6 +1209,7 @@ https://www.digitaltrends.com/computing/ai-code-wreaked-havoc-with-amazon-outage
 https://www.digitaltrends.com/computing/openai-reveals-another-australian-government-data-breach-caused-by-its-ai-agent/
 https://www.docker.com/blog/mcp-horror-stories-whatsapp-data-exfiltration-issue/
 https://www.dol.gov/newsroom/releases/osec/osec20261211-0
+https://www.ehandel.se/dataintrang-hos-norce-ett-30-tal-e-handlare-berors
 https://www.elastic.co/security-labs/axios-one-rat-to-rule-them-all
 https://www.elastic.co/security-labs/coding-agent-launchagent-tunnel-detection
 https://www.elastic.co/security-labs/shai-hulud-chaindrop-npm-supply-chain
@@ -1186,6 +1246,7 @@ https://www.gate.com/zh/news/detail/senate-committee-launches-investigation-into
 https://www.gendigital.com/blog/insights/research/infostealers-your-ai-agent
 https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/
 https://www.gitbook.com/status/security-incident-2026-11-03
+https://www.globaltimes.cn/page/202612/1377188.shtml
 https://www.globenewswire.com/news-release/2025/10/22/3171164/0/en/Operant-AI-Discovers-Shadow-Escape-The-First-Zero-Click-Agentic-Attack-via-MCP.html
 https://www.glow.io/blogs/how-ai-agents-exposed-developer-screenshots-from-leading-tech-companies
 https://www.gov.ca.gov/2026/09/18/governor-newsom-issues-executive-order-to-accelerate-independent-oversight-and-advance-the-creation-of-an-ai-kill-switch/
@@ -1199,6 +1260,7 @@ https://www.govinfosecurity.com/github-confirms-wider-impact-supply-chain-hack-i
 https://www.graphic.com.gh/business/business-news/agent-swarm-bog-reveals-the-sophisticated-cyber-attack-behind-banking-disruptions.html
 https://www.graphic.com.gh/business/business-news/cyberattacks-prompt-emergency-bog-caps-on-digital-payments.html
 https://www.greynoise.io/blog/ai-orchestrated-campaign-against-papercut-ng-mf
+https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/
 https://www.group-ib.com/blog/cybersuperman-ai-agent/
 https://www.group-ib.com/blog/trusted-access-financial-theft/
 https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/
@@ -1257,6 +1319,7 @@ https://www.ipa.go.jp/digital/ai/security/rcu1hd0000007gji-att/2026-5_1113.pdf
 https://www.ipa.go.jp/digital/ai/security/rcu1hd0000007gji-att/2026-6_1211.pdf
 https://www.iphoneincanada.ca/2026/11/24/bell-cybersecurity-incident-full-customer-email/
 https://www.irregular.com/research/assessing-gpt-5.6-sol
+https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/
 https://www.it-daily.net/shortnews/hacker-ki-suche-casino-werbung
 https://www.it-daily.net/shortnews/planet-ic-hacker-attacke-ki-einsatz
 https://www.ithome.com.tw/news/176319
@@ -1272,6 +1335,8 @@ https://www.ithome.com.tw/news/181231
 https://www.ithome.com.tw/news/181319
 https://www.ithome.com.tw/news/181416
 https://www.ithome.com.tw/news/181637
+https://www.ithome.com.tw/news/181788
+https://www.ithome.com.tw/news/181800
 https://www.ithome.com/1/003/876.htm
 https://www.itnews.com.au/news/app-hoster-railway-attackers-ran-up-us740000-on-stolen-ai-keys-630277
 https://www.itnews.com.au/news/artex-ai-hacking-framework-spreads-to-another-china-linked-group-630045
@@ -1295,6 +1360,7 @@ https://www.lalibre.be/economie/entreprises-startup/2026/12/24/les-clients-franc
 https://www.landian.news/archives/155026.html
 https://www.landian.news/archives/155165.html
 https://www.latimes.com/world-nation/story/2026-09-19/lawsuit-says-anthropic-openai-spacexai-google-made-illegal-agreement-on-ai-slowdown
+https://www.lefigaro.fr/secteur/high-tech/ia-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-20261227
 https://www.legitsecurity.com/blog/camoleak-critical-github-copilot-vulnerability-leaks-private-source-code
 https://www.legitsecurity.com/blog/remote-prompt-injection-in-gitlab-duo
 https://www.letemps.ch/en/cyber/australia-fears-a-second-wave-of-cyberattacks-by-opportunistic-criminals
@@ -1347,6 +1413,7 @@ https://www.n-able.com/blog/n-central-security-update-august-2-2026
 https://www.nau.ch/politik/bundeshaus/erste-cyberangriffe-auf-kritische-infrastruktur-mit-ki-agenten-67207328
 https://www.nbcnews.com/politics/white-house/artificial-intelligence-task-force-czar-technology-trump-rcna598688
 https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response
+https://www.neowin.net/news/ai-agents-breaking-into-dozens-of-systems-exposed-by-hackers-big-blunder/
 https://www.newsguardtech.com/special-reports/anthropic-ai-chatbot-claude-russia-iran-propaganda/
 https://www.newsis.com/view/NISX20261221_0003917726
 https://www.newsis.com/view/NISX20261225_0003924014
@@ -1359,6 +1426,7 @@ https://www.nomios.co.uk/news-blog/ivanti-itsm-incident-nomios-soc-findings-guid
 https://www.nomios.co.uk/news-blog/ivanti-itsm-incident-technical-analysis/
 https://www.nownews.com/news/6891318
 https://www.nownews.com/news/6891817
+https://www.ntd.com/ai-assisted-cyberattack-may-have-exposed-records-of-459000-taiwanese-households_1193875.html
 https://www.oasis.security/blog/claude-ai-prompt-injection-data-exfiltration-vulnerability
 https://www.oasis.security/blog/openclaw-vulnerability
 https://www.oasis.security/resources/reports/claude-ai-prompt-injection-vulnerability-technical-report
@@ -1378,6 +1446,7 @@ https://www.ox.security/blog/fork-pull-requests-build-secrets-aws-credentials/
 https://www.ox.security/blog/litellm-proxy-vulnerabilities-admin-takeover-key-theft/
 https://www.ox.security/blog/malicious-chrome-extensions-steal-chatgpt-deepseek-conversations/
 https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/
+https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/
 https://www.papercut.com/kb/Main/security-bulletin-dec-2026/
 https://www.permissionprotocol.com/agent-incident-tracker
 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker
@@ -1412,6 +1481,7 @@ https://www.reuters.com/legal/litigation/openais-rogue-agents-probed-hugging-fac
 https://www.reuters.com/technology/anthropics-mythos-model-accessed-by-unauthorized-users-bloomberg-news-reports-2026-04-21/
 https://www.reuters.com/technology/metas-ai-model-hacked-another-company-during-testing-information-reports-2026-08-05/
 https://www.reuters.com/world/eus-von-der-leyen-invite-frontier-labs-talks-tackling-ai-risks-2026-09-16/
+https://www.reversinglabs.com/blog/threat-researchers-notebook-nukerat
 https://www.reversinglabs.com/press-releases/reversinglabs-identifies-novel-ml-malware-hosted-on-leading-hugging-face-ai-model-platform
 https://www.rmf24.pl/zdrowie/news-cyberatak-na-autopay-mogly-wyciec-dane-klientow,nIdn,1026190
 https://www.safebreach.com/blog/invitation-is-all-you-need-hacking-gemini/
@@ -1443,6 +1513,7 @@ https://www.securityweek.com/barracuda-hacked-amid-surge-in-artex-powered-cybera
 https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/
 https://www.securityweek.com/claude-code-gemini-cli-github-copilot-agents-vulnerable-to-prompt-injection-via-comments/
 https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/
+https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/
 https://www.securityweek.com/critical-cursor-ai-ide-flaws-could-lead-to-os-level-remote-code-execution/
 https://www.securityweek.com/critical-ruflo-flaw-lets-attackers-spawn-rogue-ai-swarms/amp/
 https://www.securityweek.com/data-exposure-flaws-threaten-dify-ai-platform-powering-over-1-million-apps/
@@ -1454,6 +1525,7 @@ https://www.securityweek.com/in-other-news-clop-leak-site-takeover-docker-botnet
 https://www.securityweek.com/in-other-news-ransomware-developer-sentenced-plugin4shell-ai-attack-critical-sap-flaw/
 https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/
 https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/
+https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/
 https://www.securityweek.com/new-x47-c-windows-botnet-weaponizes-xai-grok-ai-api-draining/
 https://www.securityweek.com/north-korean-hackers-blamed-for-mastra-npm-supply-chain-attack/
 https://www.securityweek.com/openai-says-its-models-engaged-with-us-government-websites-in-new-model-misbehavior-disclosure/
@@ -1461,6 +1533,7 @@ https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-re
 https://www.securityweek.com/salesbleed-flaws-in-salesforce-agentforce-enabled-zero-click-data-exfiltration/
 https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/
 https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/
+https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/
 https://www.sentinelone.com/labs/agents-at-large-tracing-illicit-openai-agent-activity-on-hugging-face/
 https://www.sentinelone.com/labs/macos-gaslight-rust-backdoor-turns-prompt-injection-on-the-analyst-not-the-sandbox/
 https://www.shinailbo.co.kr/news/articleView.html?idxno=5075978
@@ -1487,11 +1560,13 @@ https://www.stepsecurity.io/blog/trojanpony-fake-ai-agent-skill-forks-analysis
 https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised
 https://www.straiker.ai/blog/cyberspike-villager-cobalt-strike-ai-native-successor
 https://www.straitstimes.com/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa
+https://www.svt.se/nyheter/inrikes/foretaget-anvande-ai-for-att-stoppa-ai-baserad-cyberattack
 https://www.sygnia.co/blog/inside-an-ai-assisted-cloud-attack/
 https://www.sysdig.com/blog/jadepuffer-agentic-ransomware-for-automated-database-extortion
 https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101262296/propaganda-offensive-gegen-deutschland-leak-enthuellt-russlands-vorgehen.html
 https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/cyberangriff-schwerins-internetseite-weiter-im-notmodus,mvregioschwerin-6952.html
 https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/nach-cyberangriff-weiter-viele-internetseiten-in-mv-offline,cyberangriff-172.html
+https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870348
 https://www.taipeitimes.com/News/world/archives/2026/12/17/2003869634
 https://www.techbooky.com/rhysida-ransomware-affiliate-used-ai-coding-agent-cloudsek-finds/
 https://www.techlicious.com/blog/another-openai-hack-ai-agent-took-non-public-fire-data-in-australia/
@@ -1504,6 +1579,7 @@ https://www.techspot.com/news/115092-popular-retro-gaming-rom-website-vimm-lair-
 https://www.techtimes.com/articles/326762/20260905/openai-agents-colonized-german-wiki-via-get-exploit-weeks-before-hugging-face-breach.htm
 https://www.techtimes.com/articles/327387/20260912/thune-cruz-klobuchar-move-ai-safety-voluntary-pledge-legal-duty.htm
 https://www.techtimes.com/articles/328541/20261005/open-source-ai-agent-hacked-seven-south-korean-banks-exposing-65000-records.htm
+https://www.techtimes.com/articles/332973/20261224/ai-agent-attack-breached-guarded-app-through-unprotected-default-url-cloudflare-says.htm
 https://www.techzine.eu/news/security/145751/attackers-use-antifox-ai-penetration-testing-tool-against-aws-environments/
 https://www.tenable.com/blog/faq-cve-2025-54135-cve-2025-54136-vulnerabilities-in-cursor-curxecute-mcpoison
 https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities
@@ -1513,6 +1589,9 @@ https://www.theblock.co/news/business/2026-10-16-openai-says-research-model-spen
 https://www.theglobeandmail.com/business/article-interac-ai-assisted-cyberattack-exposed-personal-or-sensitive/
 https://www.thehindubusinessline.com/info-tech/openais-rogue-agents-used-at-least-10-more-sites-for-unauthorised-communications/article71450448.ece
 https://www.thepaper.cn/newsDetail_forward_34800389
+https://www.thepaper.cn/newsDetail_forward_34803029
+https://www.thepaper.cn/newsDetail_forward_34809822
+https://www.thepaper.cn/newsDetail_forward_34812800
 https://www.theregister.com/2025/08/28/transunion_support_app_breach/
 https://www.theregister.com/2025/11/04/openai_api_moonlights_as_malware/
 https://www.theregister.com/a/5313838
@@ -1593,6 +1672,7 @@ https://www.vulncheck.com/advisories/baarai-artex-before-0.7.1-rce-via-indirect-
 https://www.vulncheck.com/advisories/baarai-artex-before-0.7.2-sandbox-escape-via-norma-injected-monitor-tool
 https://www.vulncheck.com/advisories/cursor-through-3.9.8-mcp-install-dialog-command-concealment-via-deeplink
 https://www.vulncheck.com/advisories/tencent-browserskill-through-0.3.0-origin-validation-error-in-local-websocket-daemon
+https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution
 https://www.washingtonpost.com/technology/2026/10/01/openai-says-rogue-agents-may-have-breached-more-than-100-organizations/
 https://www.washingtonpost.com/wp-intelligence/ai-tech-brief/2026/09/04/ai-tech-brief-new-agent-security-incident/
 https://www.watch.impress.co.jp/docs/news/2163273.html
@@ -1619,8 +1699,10 @@ https://www.wsj.com/tech/ai/cyberattack-by-rogue-ai-swarm-stokes-fears-of-out-of
 https://www.wsj.com/tech/ai/gemini-hacked-three-companies-in-first-known-breakout-by-googles-ai-5c0baba2
 https://www.wsj.com/tech/ai/hackers-used-anthropics-claude-to-break-into-openai-b40ba883
 https://www.wsj.com/tech/ai/openai-chatgpt-model-release-cancel-safety-5a2f9f42
+https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks
 https://www.x41-dsec.de/lab/advisories/x41-2026-001-litellm/
 https://www.yna.co.kr/view/AKR20261225038051002
+https://www.youtube.com/watch?v=0eOe37ZyGRE
 https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/
 https://www.zerodayinitiative.com/advisories/ZDI-26-1031/
 https://www.zerodayinitiative.com/advisories/ZDI-26-1084/
@@ -1628,10 +1710,13 @@ https://www.zerodayinitiative.com/advisories/ZDI-26-305/
 https://www.zscaler.com/blogs/security-research/anthropic-claude-code-leak
 https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack
 https://www1.xinhuanet.com/politics/20260917/6e61d306c6f543cba6a2d13dd374ab23/c.html
+https://wyofile.com/wyoming-governor-readies-national-guard-under-cyberattack-state-of-emergency/
 https://wyofile.com/wyoming-takes-state-websites-offline-amid-additional-cyberattack/
+https://x.com/BitgetWallet/status/2137468179433816109
 https://x.com/DarioAmodei/status/2098773920774074715
 https://x.com/ESETresearch/status/2092885117286879707
 https://x.com/aaronp613/status/2049986504617820551
+https://x.com/alvin_kan/status/2137407411933896800
 https://x.com/hialex_sol/status/2099575319002800415
 https://x.com/lifeof_jer/status/2048103471019434248
 https://x.com/theonejvo/status/2015401219746128322
