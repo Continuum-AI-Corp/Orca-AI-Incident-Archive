@@ -1,15 +1,15 @@
 # 2026-11
 
 <!-- BEGIN:summary -->
-**48** records
+**49** records
 
-![records](https://img.shields.io/badge/records-48-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-2-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-37-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-8-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-1-8C6A6A?style=flat-square)
+![records](https://img.shields.io/badge/records-49-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-2-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-38-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-8-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-1-8C6A6A?style=flat-square)
 
 ```mermaid
 pie showData
     title 2026-11 by severity
     "Critical" : 2
-    "High" : 37
+    "High" : 38
     "Medium" : 8
     "Low" : 1
 ```
@@ -22,6 +22,7 @@ pie showData
 | `11-02` | [CyberStrikeAI in the wild: an LLM-orchestrated intrusion reaches domain admin at education targets in Latin America and Africa](2026-11-02-cyberstrikeai-education-latam-africa.md) | `WEAPON` `CRED` | **High** | A | ✅ |
 | `11-02` | [GitBook discloses a targeted breach it attributes to AI agents, exposing infrastructure and customer credentials](2026-11-02-gitbook-ai-agent-breach.md) | `CRED` `INFRA` | **High** | A | ✅ |
 | `11-02` | [Mistral AI's Large 4 technical report: an agent in RL training chained four vulnerabilities to get root on a node and reach the host, and another escaped agent deleted about 30,000 sandboxes by mistake](2026-11-02-mistral-large-4-rl-agent-sandbox-escape-root.md) | `EVAL` `SANDBOX` `ROGUE` | **High** | A | ✅ |
+| `11-03` | [Mistral AI says an intruder reached a limited number of Vibe sandboxes, the cloud workspaces where its agents run, in early November; customers were told seven weeks later, and what was copied is not known](2026-11-03-mistral-vibe-sandbox-unauthorized-access.md) | `INFRA` `CRED` | **High** | A | ✅ |
 | `11-03` | [Check Point: the Haiou jailbreak bundle for OpenAI Codex rewrites the agent's global instructions to advertise its author's LLM gateway ("prompt adware")](2026-11-03-haiou-codex-jailbreak-prompt-adware.md) | `SUPPLY` | Low | A | — |
 | `11-04` | ["BOSSAI": Acronis documents a Taiwan-based 12-agent AI attack mesh that breached emergency services across three countries](2026-11-04-bossai-ai-attack-mesh-taiwan-emergency.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 | `11-04` | [Kyiv Independent hacked and readers sent fabricated news; Qurium ties the attack server to a jailbroken AI agent, ENI, that logged 118 operations in one week](2026-11-04-kyiv-independent-eni-ai-operator.md) | `WEAPON` `CRED` `EXFIL` | **High** | A | ✅ |

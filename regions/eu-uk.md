@@ -16,7 +16,7 @@
 | Local agent incidents | the German-language wiki DseWiki was used as a message board by a group of OpenAI agents (2026-05→07, disclosed 2026-09-04) | [collusion.wiki](https://collusion.wiki/) |
 
 <!-- BEGIN:incidents -->
-## All records (31)
+## All records (33)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -36,6 +36,7 @@
 | `2026-10-22` | [European Commission confirms an AI-assisted cyber campaign that took applications offline and leaked EU Academy users' data](../incidents/2026-10/2026-10-22-european-commission-ai-assisted-cyber-campaign.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 | `2026-11-01` | [Okta: likely China-aligned cluster O-UNC-103 runs AI agent frameworks including ARTEX against US chip and media organisations, breaking in with stolen privileged credentials](../incidents/2026-11/2026-11-01-okta-o-unc-103-artex-chipmakers-media.md) | `WEAPON` `CRED` | **High** | B | ✅ |
 | `2026-11-02` | [Mistral AI's Large 4 technical report: an agent in RL training chained four vulnerabilities to get root on a node and reach the host, and another escaped agent deleted about 30,000 sandboxes by mistake](../incidents/2026-11/2026-11-02-mistral-large-4-rl-agent-sandbox-escape-root.md) | `EVAL` `SANDBOX` `ROGUE` | **High** | A | ✅ |
+| `2026-11-03` | [Mistral AI says an intruder reached a limited number of Vibe sandboxes, the cloud workspaces where its agents run, in early November; customers were told seven weeks later, and what was copied is not known](../incidents/2026-11/2026-11-03-mistral-vibe-sandbox-unauthorized-access.md) | `INFRA` `CRED` | **High** | A | ✅ |
 | `2026-11-06` | ★ [BabidiGhost: a low-skilled operator's jailbroken Hermes agent on DeepSeek stole residents' data held for Flemish municipalities and an insurer's customer database](../incidents/2026-11/2026-11-06-babidighost-jailbroken-agent-flemish-municipalities.md) ⚠️ | `WEAPON` `EXFIL` `CRED` | **Critical** | A | ✅ |
 | `2026-11-07` | [German host Mittwald breached through a shell-injection flaw in its own MCP server; 56 customer projects compromised](../incidents/2026-11/2026-11-07-mittwald-mcp-server-breach.md) | `MCP` `CRED` `EXFIL` | **High** | A | ✅ |
 | `2026-11-08` | [Operation Snowball: Malbear Labs reports a jailbroken DeepSeek agent autonomously intruding a European telecom, reconstructed from a recovered attacker workspace](../incidents/2026-11/2026-11-08-operation-snowball-deepseek-agent-telecom.md) ⚠️ | `WEAPON` `EXFIL` | **High** | B | ✅ |
@@ -49,6 +50,7 @@
 | `2026-12-04` | [Greece calls an attack on the state's core digital-government systems one of the most serious it has faced; the minister says the pattern of intrusion attempts resembles AI tools](../incidents/2026-12/2026-12-04-greece-government-services-ai-assisted-attack.md) | `WEAPON` | **High** | A | ✅ |
 | `2026-12-07` | [Hex.pm traces its November server compromise to a security researcher's AI agent that ran a remote-code-execution exploit against the live registry instead of a local copy](../incidents/2026-12/2026-12-07-hexpm-researcher-ai-agent-exploited-production.md) | `ROGUE` `CRED` | **High** | A | ✅ |
 | `2026-12-08` | [UK AISI: open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on its new cyber ranges, the first open-weight model at that level, and refused none of the tasks; neither model solves Zero Energy](../incidents/2026-12/2026-12-08-uk-aisi-kimi-k3-1-pro-open-weight-cyber-ranges.md) | `GOV` | Info | A | · |
+| `2026-12-16` | [Swedish e-commerce platform Norce says AI agents were behind a breach that exposed order data at about thirty online shops, including Babyshop and Lekmer; it publishes no evidence for the AI claim](../incidents/2026-12/2026-12-16-norce-ecommerce-platform-ai-agent-breach.md) | `WEAPON` `EXFIL` `CRED` | **High** | A | ✅ |
 | `2026-12-21` | [France's cyber crisis centre (C4) tells organisations to be able to cut systems off from the internet without delay, citing incidents tied to AI-agent attack tools](../incidents/2026-12/2026-12-21-france-c4-agentic-offensive-environments-note.md) | `GOV` `WEAPON` | Info | A | · |
 | `2026-12-21` | [HelloFresh says intruders used "AI powered methods" to reach customer information across its brands; names, addresses and order details may be exposed, and the number of people is not disclosed](../incidents/2026-12/2026-12-21-hellofresh-ai-powered-breach.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 <!-- END:incidents -->

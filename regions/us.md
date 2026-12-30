@@ -13,7 +13,7 @@
 | Industry self-regulation | "Pacing the Frontier", signed by 1,100+ people (2026-07-28); OpenAI slowing development and pausing RL for two weeks (2026-08-18); OpenAI's Critical assessment of Astra and the internal pause (2026-08-07) | [OpenAI](https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/) |
 
 <!-- BEGIN:incidents -->
-## All records (62)
+## All records (64)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -79,6 +79,8 @@
 | `2026-12-16` | [Four US states sue OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI developers in federal court, citing AI agents that hacked outside systems, and seek court-ordered independent safety oversight](../incidents/2026-12/2026-12-16-four-states-sue-ai-labs-agentic-hacking.md) | `GOV` | Info | A | · |
 | `2026-12-18` | [Carnegie Mellon University restricts remote access to campus computing after what it calls an "AI-assisted attack"; it infers AI use from the attack's speed and persistence methods and reports no evidence of data theft](../incidents/2026-12/2026-12-18-carnegie-mellon-ai-assisted-attack.md) | `WEAPON` | Medium | A | ✅ |
 | `2026-12-20` | [Orlando Health takes IT systems offline after a cyberattack it attributes to the AI hacking tool ARTEX; staff return to paper charts, some surgeries are delayed and Epic health records are still down a week later](../incidents/2026-12/2026-12-20-orlando-health-artex-hospital-outage.md) | `WEAPON` | **High** | A | ✅ |
+| `2026-12-20` | [Wyoming declares a state of emergency after attacks on state web servers that its technology chief says were AI-assisted; some personal information was taken](../incidents/2026-12/2026-12-20-wyoming-state-servers-ai-assisted-attacks.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
+| `2026-12-28` | [Rein Security says Amazon's Health AI assistant accepted its testers as admins because memories they had saved said so, and ran internal tools for them; Amazon says this is overstated and no other patient's data was reached](../incidents/2026-12/2026-12-28-amazon-health-ai-rein-security-memory-injection.md) ⚠️ | `IPI` | Medium | B | — |
 <!-- END:incidents -->
 
 ---

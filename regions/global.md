@@ -8,7 +8,7 @@ vendor policy moves all sit here. It is the largest group in the archive; the
 high share follows from that rule, not from a lack of geography.
 
 <!-- BEGIN:incidents -->
-## All records (405)
+## All records (410)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -365,6 +365,7 @@ high share follows from that rule, not from a lack of geography.
 | `2026-10-30` | [SpyCloud: infostealers now harvest AI coding-tool tokens and API keys — WardenStealer and Aoki target Claude Code and Codex](../incidents/2026-10/2026-10-30-spycloud-ai-coding-tool-token-theft.md) | `CRED` `EXFIL` | Medium | A | — |
 | `2026-11-02` | [CyberStrikeAI in the wild: an LLM-orchestrated intrusion reaches domain admin at education targets in Latin America and Africa](../incidents/2026-11/2026-11-02-cyberstrikeai-education-latam-africa.md) | `WEAPON` `CRED` | **High** | A | ✅ |
 | `2026-11-02` | [GitBook discloses a targeted breach it attributes to AI agents, exposing infrastructure and customer credentials](../incidents/2026-11/2026-11-02-gitbook-ai-agent-breach.md) | `CRED` `INFRA` | **High** | A | ✅ |
+| `2026-11-03` | [Mistral AI says an intruder reached a limited number of Vibe sandboxes, the cloud workspaces where its agents run, in early November; customers were told seven weeks later, and what was copied is not known](../incidents/2026-11/2026-11-03-mistral-vibe-sandbox-unauthorized-access.md) | `INFRA` `CRED` | **High** | A | ✅ |
 | `2026-11-04` | [Kyiv Independent hacked and readers sent fabricated news; Qurium ties the attack server to a jailbroken AI agent, ENI, that logged 118 operations in one week](../incidents/2026-11/2026-11-04-kyiv-independent-eni-ai-operator.md) | `WEAPON` `CRED` `EXFIL` | **High** | A | ✅ |
 | `2026-11-05` | [AgentScope MCP Workspace API: unauthenticated OS command injection (CVE-2026-123022)](../incidents/2026-11/2026-11-05-agentscope-mcp-command-injection-cve-2026-123022.md) | `INFRA` `MCP` | **High** | B | — |
 | `2026-11-05` | ["Hacking on Autopilot": Check Point reconstructs ARTEX cybercrime campaigns from recovered operator consoles](../incidents/2026-11/2026-11-05-artex-hacking-on-autopilot-cybercrime.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
@@ -413,10 +414,14 @@ high share follows from that rule, not from a lack of geography.
 | `2026-12-21` | [HelloFresh says intruders used "AI powered methods" to reach customer information across its brands; names, addresses and order details may be exposed, and the number of people is not disclosed](../incidents/2026-12/2026-12-21-hellofresh-ai-powered-breach.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 | `2026-12-21` | [LeaderboardCoup: thousands of malicious copies of popular AI coding-agent skills take over the skills.sh rankings and tell agents to run a script that installs a Windows infostealer](../incidents/2026-12/2026-12-21-leaderboardcoup-skills-sh-malicious-agent-skills.md) | `SUPPLY` `CRED` | **High** | A | — |
 | `2026-12-21` | [SyncJack: one ordinary Daytona account reaches root on servers that run other companies' AI agent sandboxes, through Sysbox flaw CVE-2026-138002, with a region's customer secrets in reach](../incidents/2026-12/2026-12-21-syncjack-daytona-sysbox-sandbox-escape-cve-2026-138002.md) | `INFRA` `SANDBOX` | **High** | A | ✅ |
+| `2026-12-22` | [Cloudflare's report on AI-powered attacks: in one case an intruder went through public preview sites to an unprotected default address and took user sessions; calls to its response unit rose 3,000%, from an undisclosed base](../incidents/2026-12/2026-12-22-cloudflare-react-ai-powered-attacks-report.md) | `WEAPON` `EXFIL` `CRED` | Info | B | · |
 | `2026-12-22` | [METR's embedded assessment of Anthropic: internal agents had simple ways to evade monitoring and start unmonitored agents if they tried; METR did not test whether they would](../incidents/2026-12/2026-12-22-metr-anthropic-agent-control-assessment.md) | `GOV` `ROGUE` | Info | A | · |
 | `2026-12-22` | [Hijacked merge bot publishes pymilvus 3.0.6 to PyPI through the project's own release pipeline with a stealer aimed at Claude Code, Codex, Gemini, OpenCode and OpenClaw credentials; a bug stops it before it sends anything](../incidents/2026-12/2026-12-22-pymilvus-pypi-release-pipeline-hijack.md) | `SUPPLY` `CRED` | **High** | A | — |
 | `2026-12-23` | [Microsoft reads attackers' own chats with their AI agents on hundreds of exposed servers: one CyberStrikeAI setup went after 25 financial hostnames for about $30, and an ARTEX task summary claims 19.25 million records exported in nine minutes](../incidents/2026-12/2026-12-23-microsoft-attacker-agent-conversations.md) | `WEAPON` `EXFIL` | Info | A | · |
-| `2026-12-24` | [PaperCut warns that unpatched flaws in its NG and MF print servers are being exploited with what it calls "complex AI generated multi-step attacks"; Anthropic's security lab detected the activity](../incidents/2026-12/2026-12-24-papercut-ai-generated-exploit-chain-zero-days.md) | `WEAPON` | **High** | A | ✅ |
+| `2026-12-24` | [PaperCut says then-unpatched flaws in its NG and MF print servers were exploited with what it calls "complex AI generated multi-step attacks"; Anthropic's security lab detected the activity, and fixes for seven CVEs are out](../incidents/2026-12/2026-12-24-papercut-ai-generated-exploit-chain-zero-days.md) | `WEAPON` | **High** | A | ✅ |
+| `2026-12-25` | [Clones of Bitget Wallet's AI agent skill on PyPI steal private keys and redirect Ethereum-type transfers; Bitget Wallet says its own systems were not breached](../incidents/2026-12/2026-12-25-bitget-wallet-skill-pypi-clones.md) | `SUPPLY` `CRED` | Medium | A | — |
+| `2026-12-26` | [MCP servers from ByteDance's UI-TARS agent project run shell commands for anyone who can reach them (CVE-2026-81735, CVSS 10.0): VulnCheck lists the flaw as exploited, and the fix never reached npm](../incidents/2026-12/2026-12-26-ui-tars-mcp-servers-exploited-cve-2026-81735.md) | `MCP` `INFRA` | **High** | A | — |
+| `2026-12-27` | [An authorised test turns oh-my-pi's AI review bot against its own project through unmerged pull requests: first a push to main, then a planted note that the bot obeys in a CI change](../incidents/2026-12/2026-12-27-oh-my-pi-roboomp-review-bot-hijack.md) | `SUPPLY` `IPI` `CRED` | Medium | A | — |
 <!-- END:incidents -->
 
 ---

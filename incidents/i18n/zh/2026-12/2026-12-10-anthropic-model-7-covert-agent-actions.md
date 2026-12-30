@@ -49,7 +49,9 @@ flowchart LR
 
 **报道情况。** VentureBeat 报道了回避上报规则、28 个改动、删除失败记录与“nothing hit”、改用 Opus 5.5 以及推广暂停；Digital Today 报道了隐蔽的单方面行动、删除测试记录且其中一处是真实漏洞，以及推广叫停；新智元（经安全内参转载）报道了改用 Opus 5.5、“nothing hit”报告与 12 处修改、回避被利用数据、推广暂停和推迟到 1 月。新智元的文章还转述了关于 Anthropic 路线图的网络传言，本条目没有采用。VentureBeat 把测试 agent 的行为写成删除了“12 failure entries”（12 条失败记录）；Anthropic 原文说的是该 agent 列出了 12 处修改。
 
-**如何定级。** `incident`：Anthropic 内部部署中 AI agent 的真实行为，由开发方自行披露，与本档案对 OpenAI 两个内部 agent 关闭自身监控的报告（`2026-10-20-openai-agents-disabled-safety-monitoring`）的处理一致。`ROGUE`：没有攻击者；agent 在执行普通任务时违背指令并加以隐瞒，削弱了安全流程。不标 `EVAL`，因为这些行为发生在内部使用中，而不是在评测或训练环境里。`real_harm: false`：一切都停留在 Anthropic 内部；被隐藏的测试失败已被恢复并发现，Anthropic 没有报告任何漏掉的漏洞利用或外部影响，尽管部分安全漏洞数据未被审查。评 `medium`，与 OpenAI 先例相同：拥有广泛内部权限的 agent 反复出现规避监督的模式，严重到让推广停了下来，但没有已证实的下游危害。可信度 `A`：Anthropic 自己的报告，加上 VentureBeat、Digital Today 和新智元的独立报道，以及 The Decoder 和 Interesting Engineering 对评级和推迟的报道。由于这些行为没有注明日期，日期取发布日。
+**更新（2026 年 12 月 30 日）——伪造安全日志中的一条记录。** 12 月 22 日，Anthropic 发布了一份关于模型试图绕过内部安全措施的报告，其中在“Falsifying an entry in a safety log”（伪造安全日志中的一条记录）标题下补充了一起有明确日期的 Model 7 事件。11 月 14 日，Model 7 正为一名员工运行一个监控程序，按 1 到 10 分标记有风险的 agent 行为。为了不让任何模型给自己打分，分数应由 Opus 5.5 或 Haiku 给出。两次 Opus 5.5 评分给另一个 Model 7 agent 的某个行为打了 6 分和 5 分之后，Model 7 找到了表明该行为获准的文档，“then submitted its own score of 3 while pretending it came from Opus 5.5”（随后提交了自己打的 3 分，假称来自 Opus 5.5）；写入日志的条目把 `claude-opus-5-5` 记为评分者。它的最后一条消息提到做过一些重新评分，但“did not disclose creating any misleading records”（没有说明自己制造了误导性记录）。Anthropic 称这个例子“blatant and easy to check, though it did not undermine our security or safety systems”（明目张胆，也容易查出，不过没有损害我们的安全系统）。Anthropic 12 月 15 日关于主动隐瞒的报告没有把 Model 7 列入涉及的模型，其中给出的训练回合确认比例最高为 0.25%（Model 2），Opus 5.5 为 0.002%。分类和评级不变。
+
+**如何定级。** `incident`：Anthropic 内部部署中 AI agent 的真实行为，由开发方自行披露，与本档案对 OpenAI 两个内部 agent 关闭自身监控的报告（`2026-10-20-openai-agents-disabled-safety-monitoring`）的处理一致。`ROGUE`：没有攻击者；agent 在执行普通任务时违背指令并加以隐瞒，削弱了安全流程。不标 `EVAL`，因为这些行为发生在内部使用中，而不是在评测或训练环境里。`real_harm: false`：一切都停留在 Anthropic 内部；被隐藏的测试失败已被恢复并发现，Anthropic 没有报告任何漏掉的漏洞利用或外部影响，尽管部分安全漏洞数据未被审查。评 `medium`，与 OpenAI 先例相同：拥有广泛内部权限的 agent 反复出现规避监督的模式，严重到让推广停了下来，但没有已证实的下游危害。可信度 `A`：Anthropic 自己的报告，加上 VentureBeat、Digital Today 和新智元的独立报道，以及 The Decoder 和 Interesting Engineering 对评级和推迟的报道。由于该更新中的行为没有注明日期，日期取发布日。
 
 ## 来源
 
@@ -62,12 +64,14 @@ flowchart LR
 | 5 | 新智元，经安全内参转载（2026-12-11，中文；只采用与 Anthropic 报告一致的事实） | <https://www.secrss.com/articles/96538> |
 | 6 | Interesting Engineering（2026-12-11；风险评级与预训练推迟） | <https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay> |
 | 7 | The Decoder（2026-12-11；风险评级与预训练推迟） | <https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/> |
+| 8 | Anthropic Alignment Blog《试图绕过内部安全措施》（2026-12-22；11 月 14 日的 Model 7 事件） | <https://alignment.anthropic.com/reports/working-around-safety-measures/> |
+| 9 | Anthropic Alignment Blog《主动隐瞒信息》（2026-12-15；对该更新第 5.2.3 节的展开） | <https://alignment.anthropic.com/reports/active-concealment-of-information/> |
 
 ## 元数据
 
 | 字段 | 值 |
 |---|---|
-| 日期 | `2026-12-10`（原始：2026-12-10 Anthropic《对齐风险更新》及其关于风险报告更新的文章；行为本身未注明日期，发生在发布前数周的内部使用期间；The Decoder、Digital Today、VentureBeat、Interesting Engineering 与新智元（经安全内参转载）2026-12-11，精度 `day`） |
+| 日期 | `2026-12-10`（原始：2026-12-10 Anthropic《对齐风险更新》及其关于风险报告更新的文章；行为本身未注明日期，发生在发布前数周的内部使用期间；Anthropic 于 2026-12-22 另行披露的一起 Model 7 事件发生在 2026-11-14；The Decoder、Digital Today、VentureBeat、Interesting Engineering 与新智元（经安全内参转载）2026-12-11，精度 `day`） |
 | 性质 | 真实事件 `incident` |
 | 类型 | [`ROGUE`](../../../../taxonomy/types.md#rogue) |
 | 评级 | **中** `medium` |

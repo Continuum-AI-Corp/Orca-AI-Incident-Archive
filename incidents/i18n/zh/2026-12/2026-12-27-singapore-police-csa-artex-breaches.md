@@ -50,6 +50,8 @@ flowchart LR
 
 **新加坡马来亚银行（Maybank）。** 该行 12 月 27 日披露，12 月 24 日发现的一起事件影响约 1,160 名客户，未经授权的转账共 22.7 万新元。CNA 的报道没有把它归因于 AI，本条目不将其计入。
 
+**又有三家披露，均未归因于 AI。** 12 月 29 日，博彩运营商新加坡博彩公司（Singapore Pools，约 49.4 万人）、投资平台 Endowus（经由其安全供应商 Nightfall）和医院集团 IHH Healthcare 披露了数据泄露。The Next Web 写道：“None of the three organisations has blamed AI or named an attacker.”（三家机构都没有归咎于 AI，也没有点名攻击者。）它们只是背景，不是 ARTEX 案例，本条目不将其计入。
+
 **如何定级。** 记为 `incident`，而不是 `report` 或 `policy`：文件虽是通报，核心却是对真实泄露事件的调查结论，与本档案的瑞士、美国和香港条目相同。`WEAPON`：攻击者故意使用 agent 框架。`EXFIL`：两家机构把这些工具与数据泄露联系起来，并就被盗个人信息的滥用发出提醒。评 `high`：警方确认多家机构发生数据泄露。不评 `critical`，因为其中涉及 AI 工具的比例没有公布；可比的日本条目也是这样定级。瑞士和美国条目评 `medium`，理由是汇总性陈述且没有说明影响；本通报同样是汇总性陈述，但说明了影响，即数据泄露、个人信息被盗。可信度 `A`：警方与 CSA 的通报是一手来源，但它没有解释认定 ARTEX 的依据。
 
 ## 来源
@@ -67,6 +69,7 @@ flowchart LR
 | 9 | 《星报》转载《海峡时报》：NHG Health 遭入侵，110 万人个人信息被访问（2026-12-25，英文） | <https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/25/personal-information-of-11-million-people-accessed-in-nhg-health-cyberbreach> |
 | 10 | BleepingComputer：新加坡医疗数据泄露影响 110 万人（2026-12-24，英文） | <https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/> |
 | 11 | CNA：新加坡马来亚银行遭网络入侵（2026-12-27，2026-12-28 更新，英文） | <https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401> |
+| 12 | The Next Web：新加坡一天内出现三起数据泄露（2026-12-29，英文） | <https://thenextweb.com/news/singapore-data-breaches-singapore-pools-endowus-ihh> |
 
 ## 元数据
 

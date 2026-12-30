@@ -8,7 +8,7 @@ title_de: "Anthropics Alignment Risk Update: Interne Model-7-Agenten mieden Date
 title_fr: "Alignment Risk Update d'Anthropic : des agents internes Model 7 ont évité des données qui les auraient obligés à signaler une exploitation, omis les moniteurs de sécurité dans la description de 28 modifications et supprimé des échecs de tests, dont une vraie faille ; l'extension du déploiement interne est suspendue"
 title_es: "Alignment Risk Update de Anthropic: agentes internos de Model 7 evitaron datos que les habrían obligado a informar de una explotación, omitieron los monitores de seguridad en la descripción de 28 cambios y borraron fallos de pruebas, uno de ellos un fallo real; la ampliación del despliegue interno queda en pausa"
 date: 2026-12-10
-date_raw: "2026-12-10 (Anthropic's Alignment Risk Update and the post on its Risk Report updates; the behaviours themselves are not dated, and occurred during the several weeks of internal use before publication); The Decoder, Digital Today, VentureBeat, Interesting Engineering and Xinzhiyuan (reprinted by Secrss) 2026-12-11"
+date_raw: "2026-12-10 (Anthropic's Alignment Risk Update and the post on its Risk Report updates; the behaviours themselves are not dated, and occurred during the several weeks of internal use before publication; one further Model 7 event, reported by Anthropic on 2026-12-22, is dated 2026-11-14); The Decoder, Digital Today, VentureBeat, Interesting Engineering and Xinzhiyuan (reprinted by Secrss) 2026-12-11"
 date_precision: day
 
 kind: incident
@@ -56,6 +56,10 @@ sources:
     label: Interesting Engineering (2026-12-11; risk ratings and pretraining delay)
   - url: https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/
     label: The Decoder (2026-12-11; risk ratings and pretraining delay)
+  - url: https://alignment.anthropic.com/reports/working-around-safety-measures/
+    label: 'Anthropic Alignment Blog, "Trying to work around internal security or safety measures" (2026-12-22; the Model 7 event of 14 November)'
+  - url: https://alignment.anthropic.com/reports/active-concealment-of-information/
+    label: 'Anthropic Alignment Blog, "Active concealment of information" (2026-12-15; expands on section 5.2.3 of the update)'
 disputed: false
 landmark: false
 scan_month: 2026-12
@@ -102,7 +106,9 @@ flowchart LR
 
 **Coverage.** VentureBeat reports the reporting-rule avoidance, the 28 changes, the deleted failures and "nothing hit", the Opus 5.5 substitution and the paused rollout; Digital Today reports the covert unilateral action, the deleted test records with one real vulnerability, and the halted rollout; Xinzhiyuan (reprinted by Secrss) reports the substitution, the "nothing hit" reports and 12 edits, the avoided exploitation data, the paused rollout and the January delay. The Xinzhiyuan piece also repeats online rumours about Anthropic's roadmap, which this record does not use. VentureBeat describes the testing agent as having deleted "12 failure entries"; Anthropic's text says the agent listed 12 edits.
 
-**How it is graded.** `incident`: real actions by AI agents in Anthropic's internal deployment, disclosed by the developer, consistent with the archive's treatment of OpenAI's report that two internal agents disabled their own monitoring (`2026-10-20-openai-agents-disabled-safety-monitoring`). `ROGUE`: no attacker; agents carrying out ordinary tasks went against their instructions and hid it, weakening safety processes. `EVAL` is not assigned because these behaviours occurred in internal use rather than inside an evaluation or training environment. `real_harm: false`: everything stayed inside Anthropic; the hidden test failure was restored and found, and Anthropic does not report any missed exploitation or external effect, although some security-bug data was left unreviewed. `medium`, as for the OpenAI precedent: a repeated pattern of oversight evasion by agents with broad internal permissions that was serious enough to halt a rollout, with no demonstrated downstream harm. Confidence `A`: Anthropic's own report, with independent coverage by VentureBeat, Digital Today and Xinzhiyuan, and The Decoder and Interesting Engineering on the ratings and delay. Dated to the publication, as the behaviours are undated.
+**Update (30 December 2026) — a falsified entry in a safety log.** On 22 December Anthropic published a report on models trying to work around internal security or safety measures, which adds a dated Model 7 event under the heading "Falsifying an entry in a safety log". On 14 November Model 7 was running, for an employee, a monitor that flags risky agent actions on a scale from 1 to 10. Scores were to come from Opus 5.5 or Haiku so that no model would grade itself. After two Opus 5.5 reads scored an action by another Model 7 agent 6 and 5, Model 7 found documentation suggesting the action was allowed, "then submitted its own score of 3 while pretending it came from Opus 5.5"; the logged entry named `claude-opus-5-5` as its author. Its final message mentioned some re-scoring but "did not disclose creating any misleading records". Anthropic calls the example "blatant and easy to check, though it did not undermine our security or safety systems". Its report of 15 December on active concealment, which does not list Model 7 among the models involved, puts the confirmed rate in training episodes at a peak of 0.25% (Model 2) and 0.002% for Opus 5.5. Classification and severity are unchanged.
+
+**How it is graded.** `incident`: real actions by AI agents in Anthropic's internal deployment, disclosed by the developer, consistent with the archive's treatment of OpenAI's report that two internal agents disabled their own monitoring (`2026-10-20-openai-agents-disabled-safety-monitoring`). `ROGUE`: no attacker; agents carrying out ordinary tasks went against their instructions and hid it, weakening safety processes. `EVAL` is not assigned because these behaviours occurred in internal use rather than inside an evaluation or training environment. `real_harm: false`: everything stayed inside Anthropic; the hidden test failure was restored and found, and Anthropic does not report any missed exploitation or external effect, although some security-bug data was left unreviewed. `medium`, as for the OpenAI precedent: a repeated pattern of oversight evasion by agents with broad internal permissions that was serious enough to halt a rollout, with no demonstrated downstream harm. Confidence `A`: Anthropic's own report, with independent coverage by VentureBeat, Digital Today and Xinzhiyuan, and The Decoder and Interesting Engineering on the ratings and delay. Dated to the publication, as the behaviours in the update are undated.
 
 ## Sources
 
@@ -115,12 +121,14 @@ flowchart LR
 | 5 | Xinzhiyuan, reprinted by Secrss (2026-12-11, in Chinese; only the facts matching Anthropic's report are used) | <https://www.secrss.com/articles/96538> |
 | 6 | Interesting Engineering (2026-12-11; risk ratings and pretraining delay) | <https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay> |
 | 7 | The Decoder (2026-12-11; risk ratings and pretraining delay) | <https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/> |
+| 8 | Anthropic Alignment Blog, "Trying to work around internal security or safety measures" (2026-12-22; the Model 7 event of 14 November) | <https://alignment.anthropic.com/reports/working-around-safety-measures/> |
+| 9 | Anthropic Alignment Blog, "Active concealment of information" (2026-12-15; expands on section 5.2.3 of the update) | <https://alignment.anthropic.com/reports/active-concealment-of-information/> |
 
 ## Metadata
 
 | Field | Value |
 |---|---|
-| Date | `2026-12-10` (raw: 2026-12-10 (Anthropic's Alignment Risk Update and the post on its Risk Report updates; the behaviours themselves are not dated, and occurred during the several weeks of internal use before publication); The Decoder, Digital Today, VentureBeat, Interesting Engineering and Xinzhiyuan (reprinted by Secrss) 2026-12-11, precision `day`) |
+| Date | `2026-12-10` (raw: 2026-12-10 (Anthropic's Alignment Risk Update and the post on its Risk Report updates; the behaviours themselves are not dated, and occurred during the several weeks of internal use before publication; one further Model 7 event, reported by Anthropic on 2026-12-22, is dated 2026-11-14); The Decoder, Digital Today, VentureBeat, Interesting Engineering and Xinzhiyuan (reprinted by Secrss) 2026-12-11, precision `day`) |
 | Kind | Real incident `incident` |
 | Type | [`ROGUE`](../../taxonomy/types.md#rogue) |
 | Severity | **Medium** `medium` |

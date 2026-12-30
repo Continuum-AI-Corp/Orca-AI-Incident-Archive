@@ -53,7 +53,7 @@ flowchart LR
 
 **更新（2026 年 12 月 23 日）——怀俄明州：州政府 Web 服务器下线，与本次行动没有已知关联。** 州长 Mark Gordon 办公室称，怀俄明州于 12 月 20 日（周日）凌晨“在一组州政府 Web 服务器上发现未授权活动”，并出于预防将其下线；州长网站和州务卿办公室的若干服务无法访问，该办公室称“没有迹象表明个人信息被取走”（Cowboy State Daily）。有关 AI 的说法来自一家媒体援引的一名官员：StateScoop 12 月 22 日报道称，怀俄明州企业技术服务局（ETS）传播主管 Anna Jacknitsky 表示，初步取证结果表明攻击者用 AI 探测了州政府系统。该局局长 Jeff Clines 只是笼统地说，漏洞“在被发现后数小时内就遭到利用”。没有公布任何框架、攻击者或指标。
 
-三篇报道都没有点名 NemesIIS，怀俄明州也没有说明被利用的是哪个漏洞。WyoFile 在列举不应与该州薪资系统供应商中断相混淆的近期事件时，提到“一次通过微软系统漏洞针对州政府 Web 服务器的攻击，该漏洞影响了 80 多个联邦、州和地方政府机构”；这句话没有说明指的是否就是 12 月 20 日的事件。本条记录的攻击者最后一次被看到活动是在 12 月 11 日。因此，怀俄明州在这里只作为一起后续的州政府案例记下，不计为本次行动的受害方；本条的数字、严重度和 `ai_involvement` 均不变。
+三篇报道都没有点名 NemesIIS，怀俄明州也没有说明被利用的是哪个漏洞。WyoFile 在列举不应与该州薪资系统供应商中断相混淆的近期事件时，提到“一次通过微软系统漏洞针对州政府 Web 服务器的攻击，该漏洞影响了 80 多个联邦、州和地方政府机构”；这句话没有说明指的是否就是 12 月 20 日的事件。本条记录的攻击者最后一次被看到活动是在 12 月 11 日。因此，怀俄明州在这里只作为一起后续的州政府案例记下，不计为本次行动的受害方；本条的数字、严重度和 `ai_involvement` 均不变。怀俄明州此后的表态另有[单独记录](2026-12-20-wyoming-state-servers-ai-assisted-attacks.md)，其中包括个人信息被取走，以及该州首席信息官把 12 月 9 日的另一起事件称为 NemesIIS 攻击，但没有点名攻击者。
 
 **更新（2026 年 12 月 28 日）：SOCRadar 把一起外交事务部门入侵与这项研究相关联。** 12 月 23 日，SOCRadar 报告了[五次针对美国政府机构和国防供应商的 ARTEX 行动](../2026-11/2026-11-15-socradar-artex-us-government-defense-suppliers.md)。其中关于 NemesIIS 的一小节补充道：“On a staging server tied to our research on U.S. government exploitation, agents went further.”（在一台与我们关于美国政府遭利用的研究相关的中转服务器上，agent 走得更远。）它称，ARTEX agent 在一个联邦外交事务部门植入 Web shell，取得一台数据库服务器的 sysadmin 权限，并外传了 1,221 个文件；在找回的内容中，有 120 项标有“Sensitive But Unclassified”（敏感但非机密）。这句话链接到本条所记录的那篇 SOCRadar 文章。
 
@@ -100,7 +100,8 @@ SOCRadar 没有说这就是本条所述文件所在的那台服务器。它先�
 - `2026-12-09` [NemesIIS（CVE-2026-142748）：微软和四家安全公司报告，ARTEX AI agent 参与了对一个 ASP.NET 严重漏洞的大规模利用，在入侵后搜寻 machine key 和云端密钥](2026-12-09-nemesiis-artex-agents-aspnet-mass-exploitation.md)<br>  <sub>本次行动所属的整波利用浪潮</sub>
 - `2026-12-10` [美国司法部确认一套旧版紧急通知系统遭入侵；Gambit Security 称，ARTEX 日志外泄的攻击者于 12 月 10 日复制了文件并用 AI 研究该系统，司法部未确认这一点](2026-12-10-doj-emergency-alert-system-artex-breach.md)<br>  <sub>同一周另一起美国联邦机构遭入侵事件，同样是通过暴露的 ARTEX 日志发现的；没有公开说法把它和这名攻击者联系起来</sub>
 - `2026-11-30` [CISA 称已应对多起攻击者使用 agentic 攻击框架针对美国联邦机构、州与地方政府及关键基础设施的事件](../2026-11/2026-11-30-cisa-agentic-offensive-frameworks-us-incidents.md)<br>  <sub>九天前美国政府就同类框架针对同类目标发出的警告</sub>
-- `2026-10-29` [CrowdStrike：中国关联团伙 VAPOR PANDA 用 ARTEX agent 在 11 天内攻击 200 多家机构，9 家确认进入后渗透阶段](../2026-10/2026-10-29-vapor-panda-artex-global-espionage-campaign.md)<br>  <sub>更早的一次多机构 ARTEX 行动，归属于一个具名的中国关联团伙</sub>
+- `2026-10-29` [CrowdStrike：中国关联团伙 VAPOR PANDA 用 ARTEX agent 在 11 天内攻击 200 多家机构，9 家确认进入后渗透阶段；到 12 月，被瞄准的机构增至近 60 个国家和地区的约 290 家](../2026-10/2026-10-29-vapor-panda-artex-global-espionage-campaign.md)<br>  <sub>更早的一次多机构 ARTEX 行动，归属于一个具名的中国关联团伙</sub>
+- `2026-12-20` [怀俄明州因州政府 Web 服务器遭攻击宣布进入紧急状态：该州技术主管称攻击有 AI 辅助，部分个人信息被取走](2026-12-20-wyoming-state-servers-ai-assisted-attacks.md)<br>  <sub>此后针对一个州 Web 服务器的攻击；州方只把 12 月 9 日的事件称为 NemesIIS，没有点名攻击者</sub>
 
 ---
 

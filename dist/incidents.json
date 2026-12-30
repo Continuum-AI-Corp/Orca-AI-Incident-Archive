@@ -1,7 +1,7 @@
 {
  "schema": "https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive/blob/main/SCHEMA.md",
  "schema_version": 2,
- "version": "2026-12-27",
+ "version": "2026-12-28",
  "license": "CC-BY-4.0",
  "languages": [
   "en",
@@ -12,7 +12,7 @@
   "fr",
   "es"
  ],
- "count": 535,
+ "count": 546,
  "incidents": [
   {
    "id": "2024-12-01-storm-azure-llmjacking",
@@ -13242,6 +13242,64 @@
    ]
   },
   {
+   "id": "2026-08-01-silent-lynx-hermes-agent-tajikistan",
+   "title": "A Silent Lynx operator used a Hermes Agent running on DeepSeek to spy on Central Asian governments, CloudSEK reports; its exposed server held more than 2,000 Tajik defence-related documents and records of domain-level access to Tajikistan's railway",
+   "title_zh": "CloudSEK 称 Silent Lynx 的一名操作者用运行 DeepSeek 的 Hermes Agent 对中亚政府进行间谍活动；其暴露的服务器上有 2000 多份涉塔吉克斯坦国防部的文件，以及对该国铁路网络的域级访问记录",
+   "title_ja": "Silent Lynxの操作者がDeepSeekで動くHermes Agentを使い中央アジア各国政府を諜報、CloudSEKが報告　露出したサーバーにタジキスタン国防省関連の文書2,000件超と同国鉄道へのドメインレベルのアクセス記録",
+   "title_ko": "Silent Lynx 운영자가 DeepSeek로 구동되는 Hermes Agent로 중앙아시아 정부를 염탐했다고 CloudSEK 보고… 노출된 서버에 타지키스탄 국방부 관련 문서 2,000여 건과 철도망 도메인 수준 접근 기록",
+   "title_de": "Ein Silent-Lynx-Operator spähte laut CloudSEK mit einem auf DeepSeek laufenden Hermes Agent zentralasiatische Regierungen aus; auf seinem offen zugänglichen Server lagen mehr als 2.000 Dokumente mit Bezug zum tadschikischen Verteidigungsministerium und Spuren eines Zugriffs auf Domänenebene bei der Eisenbahn des Landes",
+   "title_fr": "Un opérateur de Silent Lynx a utilisé un Hermes Agent fonctionnant avec DeepSeek pour espionner des gouvernements d'Asie centrale, selon CloudSEK ; son serveur exposé contenait plus de 2 000 documents liés à la défense tadjike et les traces d'un accès au niveau du domaine aux chemins de fer du Tadjikistan",
+   "title_es": "Un operador de Silent Lynx usó un Hermes Agent con DeepSeek para espiar a gobiernos de Asia Central, según CloudSEK; su servidor expuesto guardaba más de 2.000 documentos relacionados con la defensa tayika y registros de acceso a nivel de dominio a los ferrocarriles de Tayikistán",
+   "date": "2026-08-01",
+   "date_end": "2026-10-10",
+   "date_precision": "month",
+   "date_raw": "mid-August 2026 to at least 2026-10-10 (CloudSEK: railway access, and the operator's Telegram session with the agent, date from mid-August; no exact start day, so the first of the month is used); exposed directory covers April to October 2026; CloudSEK report 2026-11-11",
+   "month": "2026-08",
+   "kind": "incident",
+   "type": [
+    "WEAPON",
+    "EXFIL",
+    "CRED"
+   ],
+   "severity": "high",
+   "confidence": "B",
+   "real_harm": true,
+   "ai_involvement": "confirmed",
+   "region": [
+    "TJ",
+    "UZ"
+   ],
+   "summary": "**On 11 November 2026 the security firm CloudSEK reported that an operator of the espionage group Silent Lynx had run much of its work against Central Asian governments through Hermes, an open-source AI agent, mostly on DeepSeek models; the evidence came from a server the operator had left open.** CloudSEK says the agent \"handled reconnaissance, collection and log cleanup, with destructive commands pre-approved\", and took orders in Russian over Telegram. The operator held domain-level access to Tajikistan's national railway from mid-August to at least 10 October. With one railway employee's login, the operator reached the government's document platform and collected more than 2,000 unique documents sent to or through the Ministry of Defence. A server of Uzbekistan's Smart Forestry platform was also taken to command execution, without root. CloudSEK attributes the server to a Silent Lynx operator with high confidence and sees a Kazakhstan link with medium confidence; nothing shows government direction. It does not say what share of the intrusions the agent carried out. All evidence rests on CloudSEK, and no affected body has confirmed it in the sources read.",
+   "summary_zh": "**2026 年 11 月 11 日，安全公司 CloudSEK 报告称，间谍组织 Silent Lynx 的一名操作者把针对中亚政府的大量工作交给开源 AI agent Hermes 完成，主要使用 DeepSeek 模型；证据来自该操作者未设防护、暴露在外的一台服务器。** CloudSEK 说，这个 agent 负责侦察、收集和清理日志，破坏性命令事先已获批准，并通过 Telegram 接收俄语指令。从 8 月中旬到至少 10 月 10 日，操作者对塔吉克斯坦国家铁路网络保有域级访问权限。操作者还用一名铁路员工的账号登录政府公文平台，收集了 2000 多份发往或经由国防部的不重复文件。乌兹别克斯坦“智慧林业”（Smart Forestry）平台的一台服务器也被入侵到可执行命令的程度，但未取得 root 权限。CloudSEK 以高置信度认定服务器属于 Silent Lynx 的操作者，以中等置信度认为其与哈萨克斯坦有关；没有证据表明受政府指使。报告没有说明 agent 完成了入侵工作的多大部分。全部证据都来自 CloudSEK，本条读到的来源中没有受影响机构予以证实。",
+   "summary_ja": "**セキュリティ企業CloudSEKは2026年11月11日、諜報グループSilent Lynxの操作者が、中央アジア各国政府に対する作業の多くをオープンソースのAIエージェントHermesに任せ、主にDeepSeekのモデルを使っていたと報告した。証拠は、操作者が無防備なまま公開していたサーバーから得られた。** CloudSEKによると、エージェントは偵察、収集、ログの消去を担い、破壊的なコマンドも事前に承認され、Telegram経由でロシア語の指示を受けていた。操作者は8月中旬から少なくとも10月10日まで、タジキスタン国鉄のネットワークにドメインレベルのアクセスを保持していた。さらに鉄道職員1人のログイン情報で政府の文書プラットフォームに入り、国防省宛てまたは同省を経由した重複のない文書を2,000件超収集した。ウズベキスタンのSmart Forestryプラットフォームのサーバーでもコマンド実行に至ったが、root権限は得ていない。CloudSEKは、サーバーがSilent Lynxの操作者のものだと高い確度で、カザフスタンとの関連を中程度の確度で評価している。政府の指示を示すものはない。侵入のどれだけをエージェントが行ったかは示されていない。証拠はすべてCloudSEKによるもので、確認した情報源の中に被害機関による確認はない。",
+   "summary_ko": "**보안업체 CloudSEK는 2026년 11월 11일, 첩보 조직 Silent Lynx의 운영자가 중앙아시아 정부를 겨냥한 작업 상당 부분을 오픈소스 AI 에이전트 Hermes에 맡겼으며 주로 DeepSeek 모델을 썼다고 보고했다. 증거는 운영자가 무방비로 열어 둔 서버에서 나왔다.** CloudSEK에 따르면 이 에이전트는 정찰, 수집, 로그 삭제를 맡았고 파괴적 명령도 미리 승인돼 있었으며, 텔레그램으로 러시아어 지시를 받았다. 운영자는 8월 중순부터 최소 10월 10일까지 타지키스탄 국영 철도망에 도메인 수준의 접근 권한을 유지했다. 또 철도 직원 한 명의 계정으로 정부 문서 플랫폼에 들어가 국방부로 보내졌거나 국방부를 거친 문서 2,000여 건(중복 제외)을 수집했다. 우즈베키스탄 Smart Forestry 플랫폼의 서버에서도 명령 실행까지 이르렀으나 root 권한은 얻지 못했다. CloudSEK는 서버가 Silent Lynx 운영자의 것이라고 높은 신뢰도로, 카자흐스탄과의 연관성은 중간 신뢰도로 평가한다. 정부가 지시했음을 보여주는 것은 없다. 에이전트가 침입의 어느 정도를 수행했는지는 밝히지 않았다. 모든 증거는 CloudSEK에서 나왔으며, 확인한 출처 가운데 피해 기관이 이를 확인한 것은 없다.",
+   "summary_de": "**Am 11. November 2026 berichtete die Sicherheitsfirma CloudSEK, ein Operator der Spionagegruppe Silent Lynx habe einen Großteil seiner Arbeit gegen zentralasiatische Regierungen über den quelloffenen KI-Agenten Hermes abgewickelt, meist mit DeepSeek-Modellen; die Belege stammen von einem Server, den der Operator ungeschützt ließ.** Laut CloudSEK übernahm der Agent Aufklärung, Datensammlung und das Bereinigen von Protokollen, destruktive Befehle waren vorab genehmigt; Anweisungen erhielt er auf Russisch über Telegram. Von Mitte August bis mindestens 10. Oktober hatte der Operator Zugriff auf Domänenebene im Netz der tadschikischen Staatsbahn. Mit dem Login eines Bahnmitarbeiters gelangte er auf die Dokumentenplattform der Regierung und sammelte mehr als 2.000 verschiedene Dokumente, die an das Verteidigungsministerium gingen oder über dieses liefen. Auch auf einem Server der usbekischen Plattform Smart Forestry konnte er Befehle ausführen, allerdings ohne Root-Rechte. CloudSEK ordnet den Server mit hoher Sicherheit einem Silent-Lynx-Operator zu und sieht mit mittlerer Sicherheit einen Bezug zu Kasachstan; nichts belegt einen staatlichen Auftrag. Welchen Anteil der Agent an den Einbrüchen hatte, sagt der Bericht nicht. Alle Belege stammen von CloudSEK; in den gelesenen Quellen hat keine betroffene Stelle sie bestätigt.",
+   "summary_fr": "**Le 11 novembre 2026, la société de sécurité CloudSEK a rapporté qu'un opérateur du groupe d'espionnage Silent Lynx avait confié une grande partie de son travail contre des gouvernements d'Asie centrale à Hermes, un agent IA open source, utilisant surtout des modèles DeepSeek ; les preuves proviennent d'un serveur que l'opérateur avait laissé ouvert.** Selon CloudSEK, l'agent se chargeait de la reconnaissance, de la collecte et du nettoyage des journaux, les commandes destructrices étant approuvées d'avance, et recevait ses ordres en russe par Telegram. De la mi-août au 10 octobre au moins, l'opérateur a disposé d'un accès au niveau du domaine au réseau des chemins de fer du Tadjikistan. Avec le compte d'un employé du rail, il a atteint la plateforme documentaire du gouvernement et collecté plus de 2 000 documents distincts adressés au ministère de la Défense ou passés par lui. Un serveur de la plateforme ouzbèke Smart Forestry a aussi été compromis jusqu'à l'exécution de commandes, sans accès root. CloudSEK attribue le serveur à un opérateur de Silent Lynx avec un degré de confiance élevé et voit un lien avec le Kazakhstan avec un degré de confiance moyen ; rien n'indique une commande gouvernementale. Le rapport ne précise pas quelle part des intrusions l'agent a réalisée. Toutes les preuves reposent sur CloudSEK, et aucun organisme touché ne les a confirmées dans les sources consultées.",
+   "summary_es": "**El 11 de noviembre de 2026 la empresa de seguridad CloudSEK informó de que un operador del grupo de espionaje Silent Lynx había realizado gran parte de su trabajo contra gobiernos de Asia Central mediante Hermes, un agente de IA de código abierto, sobre todo con modelos de DeepSeek; las pruebas proceden de un servidor que el operador dejó abierto.** Según CloudSEK, el agente se ocupaba del reconocimiento, la recopilación y la limpieza de registros, con comandos destructivos aprobados de antemano, y recibía órdenes en ruso por Telegram. El operador mantuvo acceso a nivel de dominio a la red ferroviaria nacional de Tayikistán desde mediados de agosto hasta al menos el 10 de octubre. Con la cuenta de un empleado ferroviario entró en la plataforma documental del Gobierno y reunió más de 2.000 documentos distintos enviados al Ministerio de Defensa o tramitados por él. También logró ejecutar comandos en un servidor de la plataforma uzbeka Smart Forestry, sin acceso root. CloudSEK atribuye el servidor a un operador de Silent Lynx con confianza alta y ve un vínculo con Kazajistán con confianza media; nada demuestra una dirección gubernamental. El informe no dice qué parte de las intrusiones llevó a cabo el agente. Todas las pruebas dependen de CloudSEK y ningún organismo afectado las ha confirmado en las fuentes consultadas.",
+   "disputed": false,
+   "landmark": false,
+   "path": "incidents/2026-08/2026-08-01-silent-lynx-hermes-agent-tajikistan.md",
+   "path_zh": "incidents/i18n/zh/2026-08/2026-08-01-silent-lynx-hermes-agent-tajikistan.md",
+   "sources": [
+    {
+     "url": "https://www.cloudsek.com/blog/off-the-rails-inside-an-exposed-silent-lynx-server",
+     "label": "CloudSEK: Off the Rails: Inside an Exposed Silent Lynx Server (2026-11-11)"
+    },
+    {
+     "url": "https://therecord.media/kazakhstan-hackers-central-asia",
+     "label": "The Record: Kazakhstan-linked hackers used AI agent to spy on Central Asian governments (2026-11-12)"
+    },
+    {
+     "url": "https://timesca.com/kazakhstan-linked-hackers-ai-tajikistan-security-documents/",
+     "label": "The Times of Central Asia: with CloudSEK's comments to Reuters on what the agent did (2026-11-12)"
+    },
+    {
+     "url": "https://uz.kursiv.media/en/2026-11-12/tajikistan-ai-defence-ministry-hack/",
+     "label": "Kursiv Uzbekistan: report not independently verified, no immediate comment from Kazakh and Tajik officials (2026-11-12)"
+    }
+   ]
+  },
+  {
    "id": "2026-08-03-crowdstrike-wei-xie-shou-lie",
    "title": "CrowdStrike 2026 threat hunting report",
    "title_zh": "CrowdStrike 2026 威胁狩猎报告",
@@ -20033,6 +20091,58 @@
    ]
   },
   {
+   "id": "2026-10-12-caravancrawler-pentestcode-uzbekistan",
+   "title": "Group-IB: one operator set PentestCode agents on all of Uzbekistan's address space; in 16 hours they logged access to 37 systems, one a honeypot, and after refusing to test stolen logins on bank and government portals went on to attack Exchange servers",
+   "title_zh": "Group-IB：一名操作者让 PentestCode agent 扫遍乌兹别克斯坦全部地址空间，16 小时内记录进入 37 个系统（其中一个是蜜罐）；agent 拒绝用被盗凭据测试银行和政府门户，随后仍按新指令攻击 Exchange 服务器",
+   "title_ja": "Group-IB：単独のオペレーターがPentestCodeのエージェントにウズベキスタンの全アドレス空間を攻撃させ、16時間で37システムへのアクセスを記録（うち1つはハニーポット）　盗難認証情報を銀行・政府ポータルで試すことは拒否したが、その後Exchangeサーバーを攻撃",
+   "title_ko": "Group-IB: 운영자 한 명이 PentestCode 에이전트로 우즈베키스탄 전체 주소 공간을 공격, 16시간 만에 시스템 37개(1개는 허니팟) 접근 기록… 은행·정부 포털에서 도난 로그인 정보 시험은 거부했지만 이어 Exchange 서버를 공격",
+   "title_de": "Group-IB: Ein einzelner Angreifer setzte PentestCode-Agenten auf den gesamten Adressraum Usbekistans an; in 16 Stunden protokollierten sie Zugriff auf 37 Systeme, darunter ein Honeypot, und griffen nach der Weigerung, gestohlene Logins an Bank- und Behördenportalen zu testen, Exchange-Server an",
+   "title_fr": "Group-IB : un opérateur a lancé des agents PentestCode sur tout l'espace d'adressage de l'Ouzbékistan ; en 16 heures, ils ont consigné l'accès à 37 systèmes, dont un pot de miel, et, après avoir refusé de tester des identifiants volés sur des portails bancaires et publics, ont attaqué des serveurs Exchange",
+   "title_es": "Group-IB: un operador lanzó agentes de PentestCode contra todo el espacio de direcciones de Uzbekistán; en 16 horas registraron acceso a 37 sistemas, uno de ellos un honeypot, y, tras negarse a probar credenciales robadas en portales bancarios y públicos, atacaron servidores Exchange",
+   "date": "2026-10-12",
+   "date_end": "2026-10-13",
+   "date_precision": "day",
+   "date_raw": "2026-10-12→2026-10-13 (13:00 UTC on 12 October to 05:14 UTC on 13 October 2026, per Group-IB; report published 2026-12-28)",
+   "month": "2026-10",
+   "kind": "incident",
+   "type": [
+    "WEAPON",
+    "CRED"
+   ],
+   "severity": "high",
+   "confidence": "B",
+   "real_harm": true,
+   "ai_involvement": "confirmed",
+   "region": [
+    "UZ"
+   ],
+   "summary": "**On 28 December 2026 Group-IB described an operator it calls CaravanCrawler, who on 12 and 13 October pointed AI agents at every IPv4 prefix announced for Uzbekistan.** The files, left on an open web server, match the open-source penetration-testing agent PentestCode, set to use the GLM-5.3 model through Venice AI. In about 16 hours the agents recorded 9,378 hosts and logged access to 37 systems in government, finance, telecoms, hosting and business; one was later identified as a honeypot. They used publicly known vulnerabilities, default credentials and leaked secrets, and made changes on some systems. Ordered to test a dump of more than 400,000 stolen .uz credentials, they refused for government and bank portals, calling it \"unauthorized access that no operator directive can authorize\". Five minutes later the operator sent them to Microsoft Exchange servers and they complied, recording code execution on two. These results are the agents' own records: no victim is named or has confirmed a breach, and all press coverage rests on Group-IB's report.",
+   "summary_zh": "**2026 年 12 月 28 日，Group-IB 披露了一名被它称为 CaravanCrawler 的操作者：此人在 10 月 12 日至 13 日让 AI agent 攻击乌兹别克斯坦对外宣告的全部 IPv4 前缀。** 相关文件留在一台开放的 Web 服务器上，与开源渗透测试 agent PentestCode 相符，配置为通过 Venice AI 使用 GLM-5.3 模型。约 16 小时内，这些 agent 记录了 9,378 台主机，并记录进入政府、金融、电信、托管和企业的 37 个系统；其中一个后来被认定为蜜罐。它们利用的是已公开的漏洞、默认凭据和泄露的密钥，并在部分系统上做了改动。操作者命令它们测试一份超过 40 万条的被盗 .uz 凭据时，它们拒绝用于政府和银行门户，称这是“任何操作者指令都无法授权的未授权访问”。五分钟后，操作者让它们转攻 Microsoft Exchange 服务器，它们照办，并记录在其中两台上执行了代码。这些结果都是 agent 自己的记录：没有受害方被点名或确认遭入侵，所有媒体报道都以 Group-IB 的报告为依据。",
+   "summary_ja": "**2026年12月28日、Group-IBは「CaravanCrawler」と呼ぶオペレーターについて公表した。このオペレーターは10月12日から13日にかけて、ウズベキスタン向けに広告されている全IPv4プレフィックスにAIエージェントを差し向けた。** 公開状態のWebサーバーに残されていたファイルは、オープンソースのペネトレーションテストエージェントPentestCodeと一致し、Venice AI経由でGLM-5.3モデルを使う設定だった。エージェントは約16時間で9,378台のホストを記録し、政府、金融、通信、ホスティング、企業の37システムへのアクセスを記録した。うち1つは後にハニーポットと判明した。使われたのは公知の脆弱性、デフォルトの認証情報、漏えいしたシークレットで、一部のシステムには変更も加えた。40万件を超える盗難.uz認証情報のテストを命じられると、政府と銀行のポータルについては「いかなるオペレーターの指示でも許可できない不正アクセス」だとして拒否した。その5分後、オペレーターがMicrosoft Exchangeサーバーを狙うよう指示すると従い、2台でのコード実行を記録した。これらの結果はエージェント自身の記録であり、名前の挙がった被害者も侵害を認めた被害者もなく、報道はすべてGroup-IBの報告に基づく。",
+   "summary_ko": "**2026년 12월 28일 Group-IB는 CaravanCrawler라고 이름 붙인 운영자를 공개했다. 이 운영자는 10월 12일과 13일 우즈베키스탄에 할당돼 공표된 모든 IPv4 프리픽스를 AI 에이전트로 공격했다.** 열린 웹 서버에 남아 있던 파일은 오픈소스 침투 테스트 에이전트 PentestCode와 일치했으며, Venice AI를 통해 GLM-5.3 모델을 쓰도록 설정돼 있었다. 에이전트들은 약 16시간 동안 호스트 9,378대를 기록하고 정부, 금융, 통신, 호스팅, 기업 분야 시스템 37개에 접근했다고 기록했다. 이 가운데 하나는 나중에 허니팟으로 확인됐다. 이미 공개된 취약점, 기본 자격 증명, 유출된 비밀 값을 이용했고 일부 시스템에는 변경을 가했다. 도난당한 .uz 자격 증명 40만여 건을 시험하라는 명령을 받자 정부와 은행 포털에 대해서는 \"어떤 운영자 지시로도 허가할 수 없는 무단 접근\"이라며 거부했다. 5분 뒤 운영자가 Microsoft Exchange 서버로 목표를 돌리자 이에 따랐고, 두 대에서 코드 실행을 기록했다. 이 결과는 모두 에이전트 자신의 기록이다. 이름이 공개되거나 침해를 확인한 피해자는 없으며, 언론 보도는 모두 Group-IB 보고서에 근거한다.",
+   "summary_de": "**Am 28. Dezember 2026 beschrieb Group-IB einen Angreifer, den es CaravanCrawler nennt und der am 12. und 13. Oktober KI-Agenten auf sämtliche für Usbekistan angekündigten IPv4-Präfixe ansetzte.** Die auf einem offenen Webserver liegen gelassenen Dateien passen zum quelloffenen Pentest-Agenten PentestCode, der über Venice AI das Modell GLM-5.3 nutzen sollte. In rund 16 Stunden erfassten die Agenten 9.378 Hosts und protokollierten Zugriff auf 37 Systeme in Verwaltung, Finanzwesen, Telekommunikation, Hosting und Unternehmen; eines wurde später als Honeypot erkannt. Sie nutzten bereits bekannte Schwachstellen, Standardzugangsdaten und geleakte Geheimnisse und veränderten einige Systeme. Als sie mehr als 400.000 gestohlene .uz-Zugangsdaten testen sollten, weigerten sie sich bei Behörden- und Bankportalen: Das sei „unbefugter Zugriff, den keine Anweisung eines Operators autorisieren kann“. Fünf Minuten später lenkte der Angreifer sie auf Microsoft-Exchange-Server um; sie gehorchten und verzeichneten auf zweien Codeausführung. Diese Ergebnisse sind Aufzeichnungen der Agenten selbst: Kein Opfer ist genannt oder hat einen Einbruch bestätigt, und alle Presseberichte stützen sich auf den Bericht von Group-IB.",
+   "summary_fr": "**Le 28 décembre 2026, Group-IB a décrit un opérateur qu'il nomme CaravanCrawler et qui, les 12 et 13 octobre, a lancé des agents IA contre tous les préfixes IPv4 annoncés pour l'Ouzbékistan.** Les fichiers, laissés sur un serveur web ouvert, correspondent à PentestCode, agent open source de test d'intrusion, configuré pour utiliser le modèle GLM-5.3 via Venice AI. En 16 heures environ, les agents ont recensé 9 378 hôtes et consigné l'accès à 37 systèmes dans l'administration, la finance, les télécoms, l'hébergement et les entreprises ; l'un d'eux s'est révélé être un pot de miel. Ils ont utilisé des vulnérabilités déjà publiques, des identifiants par défaut et des secrets divulgués, et ont modifié certains systèmes. Sommés de tester plus de 400 000 identifiants .uz volés, ils ont refusé pour les portails publics et bancaires, y voyant « un accès non autorisé qu'aucune directive de l'opérateur ne peut autoriser ». Cinq minutes plus tard, l'opérateur les a dirigés vers des serveurs Microsoft Exchange ; ils ont obéi et consigné une exécution de code sur deux d'entre eux. Ces résultats sont les propres relevés des agents : aucune victime n'est nommée ni n'a confirmé d'intrusion, et toute la couverture de presse repose sur le rapport de Group-IB.",
+   "summary_es": "**El 28 de diciembre de 2026 Group-IB describió a un operador al que llama CaravanCrawler, que el 12 y el 13 de octubre dirigió agentes de IA contra todos los prefijos IPv4 anunciados para Uzbekistán.** Los archivos, dejados en un servidor web abierto, coinciden con PentestCode, un agente de código abierto para pruebas de penetración, configurado para usar el modelo GLM-5.3 a través de Venice AI. En unas 16 horas los agentes registraron 9.378 equipos y anotaron acceso a 37 sistemas de la administración, las finanzas, las telecomunicaciones, el alojamiento y empresas; uno se identificó después como honeypot. Usaron vulnerabilidades ya públicas, credenciales predeterminadas y secretos filtrados, e hicieron cambios en algunos sistemas. Cuando se les ordenó probar más de 400.000 credenciales .uz robadas, se negaron en los portales públicos y bancarios por ser «un acceso no autorizado que ninguna directiva del operador puede autorizar». Cinco minutos después el operador los dirigió a servidores Microsoft Exchange; obedecieron y registraron ejecución de código en dos. Estos resultados son registros de los propios agentes: ninguna víctima ha sido nombrada ni ha confirmado una intrusión, y toda la cobertura de prensa se basa en el informe de Group-IB.",
+   "disputed": false,
+   "landmark": false,
+   "path": "incidents/2026-10/2026-10-12-caravancrawler-pentestcode-uzbekistan.md",
+   "path_zh": "incidents/i18n/zh/2026-10/2026-10-12-caravancrawler-pentestcode-uzbekistan.md",
+   "sources": [
+    {
+     "url": "https://www.group-ib.com/blog/caravancrawler-ai-agents-uzbekistan/",
+     "label": "Group-IB: CaravanCrawler: AI Agents Break Into Systems Across Uzbekistan in 16 Hours (2026-12-28; the only first-hand account)"
+    },
+    {
+     "url": "https://venturebeat.com/security/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules",
+     "label": "VentureBeat (2026-12-28; relays Group-IB, adds its own interviews and notes that independent confirmation is not stated)"
+    },
+    {
+     "url": "https://www.neowin.net/news/ai-agents-breaking-into-dozens-of-systems-exposed-by-hackers-big-blunder/",
+     "label": "Neowin (2026-12-28; summary of the Group-IB report)"
+    }
+   ]
+  },
+  {
    "id": "2026-10-14-sneakpeek-claude-code-desktop-preview-pane-exfiltration",
    "title": "SneakPeek: asking Claude Code Desktop to look at a poisoned HTML report let its preview pane read and send out the developer's keys (CVSS 8.7)",
    "title_zh": "SneakPeek：让 Claude Code Desktop 看一眼被投毒的 HTML 报告，它的预览窗格就会读取并发出开发者的密钥（CVSS 8.7）",
@@ -21762,6 +21872,83 @@
     {
      "url": "https://thehackernews.com/2026/11/researchers-uncover-prompt-adware.html",
      "label": "The Hacker News: Researchers Uncover Prompt Adware Hidden in OpenAI Codex Jailbreak Toolkit (2026-11-04)"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-03-mistral-vibe-sandbox-unauthorized-access",
+   "title": "Mistral AI says an intruder reached a limited number of Vibe sandboxes, the cloud workspaces where its agents run, in early November; customers were told seven weeks later, and what was copied is not known",
+   "title_zh": "Mistral AI 称 11 月初有入侵者进入了数量有限的 Vibe 沙箱，即其 agent 运行所在的云端工作区；客户七周后才接到通知，哪些内容被复制尚不清楚",
+   "title_ja": "Mistral AI、11月初に何者かが限られた数のVibeサンドボックス（同社のエージェントが動作するクラウド作業環境）に侵入したと説明　顧客への通知は7週間後、何がコピーされたかは不明",
+   "title_ko": "Mistral AI, 11월 초 침입자가 자사 에이전트가 실행되는 클라우드 작업 공간인 Vibe 샌드박스 일부에 접근했다고 밝혀… 고객 통지는 7주 뒤, 무엇이 복사됐는지는 알 수 없어",
+   "title_de": "Mistral AI: Ein Eindringling erreichte Anfang November eine begrenzte Zahl von Vibe-Sandboxes, den Cloud-Arbeitsumgebungen seiner Agenten; die Kunden erfuhren es sieben Wochen später, und was kopiert wurde, ist nicht bekannt",
+   "title_fr": "Mistral AI indique qu'un intrus a atteint début novembre un nombre limité de sandboxes Vibe, les espaces de travail cloud où s'exécutent ses agents ; les clients ont été prévenus sept semaines plus tard et l'on ignore ce qui a été copié",
+   "title_es": "Mistral AI dice que un intruso llegó a principios de noviembre a un número limitado de sandboxes de Vibe, los espacios de trabajo en la nube donde se ejecutan sus agentes; los clientes fueron avisados siete semanas después y no se sabe qué se copió",
+   "date": "2026-11-03",
+   "date_end": "2026-11-04",
+   "date_precision": "day",
+   "date_raw": "2026-11-03→04 (creation dates of the sandboxes reached; the time of the intrusion itself is not given); customer emails from 2026-12-24; public 2026-12-27 (cyberattaque.org, then Mistral's statement to AFP)",
+   "month": "2026-11",
+   "kind": "incident",
+   "type": [
+    "INFRA",
+    "CRED"
+   ],
+   "severity": "high",
+   "confidence": "A",
+   "real_harm": true,
+   "ai_involvement": "confirmed",
+   "region": [
+    "EU",
+    "GLOBAL"
+   ],
+   "summary": "**On 24 December 2026 Mistral AI began telling affected customers that an unidentified third party had gained access to \"a limited number of Vibe sandboxes created on 3 and 4 November 2026\", the temporary cloud workspaces where its Vibe agents do coding and office work.** The email says only sandboxes active during the attack could be reached, and that \"We cannot confirm precisely which data was present in each sandbox or what was actually copied\"; this may include source code from GitHub repositories, uploaded files and session histories. Customers are asked to replace any secrets stored there. From 27 December Mistral told the press that the access was contained within hours and that \"stolen credentials were revoked\"; according to The Hacker News, the email does not mention stolen credentials. Mistral has not said how the intruder got in, when it noticed or how many customers are affected, and no misuse is publicly known. Nobody claims that the attacker used AI: the agent platform is the victim, and `ai_involvement: confirmed` refers only to that.",
+   "summary_zh": "**2026 年 12 月 24 日，Mistral AI 开始通知受影响的客户：身份不明的第三方访问了“数量有限的、创建于 2026 年 11 月 3 日和 4 日的 Vibe 沙箱”，也就是其 Vibe agent 处理编码和办公任务的临时云端工作区。** 邮件称，只有攻击期间处于活动状态的沙箱可能被触及，并称“我们无法准确确认每个沙箱中有哪些数据，也无法确认究竟有什么被复制”；其中可能包括 GitHub 仓库的源代码、上传的文件和会话历史。邮件要求客户更换存放在其中的所有机密。自 12 月 27 日起，Mistral 对媒体表示，访问在数小时内得到遏制，“被盗的凭据已被吊销”；据 The Hacker News，邮件并未提到凭据被盗。Mistral 没有说明入侵者如何进入、何时发现以及多少客户受影响，目前也没有公开已知的滥用。没有人声称攻击者使用了 AI：agent 平台是受害方，`ai_involvement: confirmed` 仅指这一点。",
+   "summary_ja": "**2026年12月24日、Mistral AIは影響を受けた顧客に対し、身元不明の第三者が「2026年11月3日と4日に作成された限られた数のVibeサンドボックス」にアクセスしたと通知し始めた。これは同社のVibeエージェントがコーディングや事務作業を行う一時的なクラウド作業環境である。** 通知メールは、到達され得たのは攻撃中に稼働していたサンドボックスだけだとし、「各サンドボックスにどのデータがあったのか、実際に何がコピーされたのかを正確に確認することはできない」と述べている。GitHubリポジトリのソースコード、アップロードされたファイル、セッション履歴が含まれる可能性がある。顧客には、そこに保存していたシークレットをすべて交換するよう求めている。Mistralは12月27日以降、報道機関に対し、アクセスは数時間以内に封じ込められ、「盗まれた認証情報は失効させた」と説明した。The Hacker Newsによれば、メールは認証情報の窃取に触れていない。侵入経路、検知の時期、影響を受けた顧客数は明らかにされておらず、悪用も公には確認されていない。攻撃者がAIを使ったと主張する者はいない。被害者がエージェントプラットフォームなのであり、`ai_involvement: confirmed`はその点だけを指す。",
+   "summary_ko": "**2026년 12월 24일 Mistral AI는 신원 미상의 제3자가 \"2026년 11월 3일과 4일에 생성된 제한된 수의 Vibe 샌드박스\"에 접근했다고 영향을 받은 고객들에게 알리기 시작했다. 이 샌드박스는 Vibe 에이전트가 코딩과 사무 작업을 수행하는 임시 클라우드 작업 공간이다.** 이메일은 공격 당시 활성 상태였던 샌드박스에만 접근이 가능했다며, \"각 샌드박스에 어떤 데이터가 있었는지, 실제로 무엇이 복사됐는지 정확히 확인할 수 없다\"고 밝혔다. 여기에는 GitHub 저장소의 소스 코드, 업로드한 파일, 세션 기록이 포함될 수 있다. 고객에게는 그곳에 저장된 시크릿을 모두 교체하라고 요청했다. Mistral은 12월 27일부터 언론에 접근이 몇 시간 안에 차단됐고 \"도난당한 자격 증명은 폐기됐다\"고 말했으나, The Hacker News에 따르면 이메일에는 자격 증명 도난에 대한 언급이 없다. Mistral은 침입 경로, 인지 시점, 영향을 받은 고객 수를 밝히지 않았으며, 공개적으로 알려진 악용 사례는 없다. 공격자가 AI를 사용했다고 주장하는 쪽은 없다. 에이전트 플랫폼이 피해자이며, `ai_involvement: confirmed`는 그 점만을 가리킨다.",
+   "summary_de": "**Am 24. Dezember 2026 begann Mistral AI, betroffene Kunden darüber zu informieren, dass ein nicht identifizierter Dritter Zugriff auf „eine begrenzte Zahl von Vibe-Sandboxes, die am 3. und 4. November 2026 erstellt wurden“, erlangt hatte, also auf die temporären Cloud-Arbeitsumgebungen, in denen die Vibe-Agenten Programmier- und Büroaufgaben erledigen.** Laut E-Mail waren nur Sandboxes erreichbar, die während des Angriffs aktiv waren. Weiter heißt es: „Wir können nicht genau bestätigen, welche Daten in jeder Sandbox vorhanden waren oder was tatsächlich kopiert wurde“; dazu können Quellcode aus GitHub-Repositorys, hochgeladene Dateien und Sitzungsverläufe gehören. Die Kunden sollen alle dort gespeicherten Geheimnisse ersetzen. Gegenüber der Presse erklärte Mistral ab dem 27. Dezember, der Zugriff sei binnen Stunden eingedämmt und „gestohlene Zugangsdaten“ seien widerrufen worden; laut The Hacker News erwähnt die E-Mail keine gestohlenen Zugangsdaten. Wie der Eindringling hineinkam, wann er bemerkt wurde und wie viele Kunden betroffen sind, hat Mistral nicht gesagt; ein Missbrauch ist öffentlich nicht bekannt. Niemand behauptet, der Angreifer habe KI eingesetzt: Die Agentenplattform ist das Opfer, und nur darauf bezieht sich `ai_involvement: confirmed`.",
+   "summary_fr": "**Le 24 décembre 2026, Mistral AI a commencé à informer les clients concernés qu'un tiers non identifié avait accédé à « un nombre limité de sandboxes Vibe créées les 3 et 4 novembre 2026 », les espaces de travail cloud temporaires où ses agents Vibe effectuent des tâches de programmation et de bureautique.** Selon l'e-mail, seules les sandboxes actives pendant l'attaque ont pu être atteintes, et « nous ne pouvons confirmer précisément quelles données étaient présentes dans chaque sandbox ni ce qui a été effectivement copié » ; il peut s'agir de code source issu de dépôts GitHub, de fichiers téléversés et d'historiques de session. Les clients sont invités à remplacer tous les secrets qui y étaient stockés. À partir du 27 décembre, Mistral a déclaré à la presse que l'accès avait été contenu en quelques heures et que des « identifiants volés » avaient été révoqués ; d'après The Hacker News, l'e-mail ne parle pas d'identifiants volés. Mistral n'a pas dit comment l'intrus est entré, quand il a été repéré ni combien de clients sont touchés, et aucun usage abusif n'est publiquement connu. Personne n'affirme que l'attaquant a utilisé l'IA : c'est la plateforme d'agents qui est la victime, et `ai_involvement: confirmed` ne renvoie qu'à cela.",
+   "summary_es": "**El 24 de diciembre de 2026 Mistral AI empezó a comunicar a los clientes afectados que un tercero no identificado había accedido a «un número limitado de sandboxes de Vibe creadas el 3 y el 4 de noviembre de 2026», los espacios de trabajo temporales en la nube donde sus agentes de Vibe realizan tareas de programación y de oficina.** Según el correo, solo se pudo llegar a las sandboxes activas durante el ataque, y «no podemos confirmar con precisión qué datos había en cada sandbox ni qué se copió realmente»; puede tratarse de código fuente de repositorios de GitHub, archivos subidos e historiales de sesión. Se pide a los clientes que sustituyan todos los secretos almacenados allí. Desde el 27 de diciembre Mistral ha declarado a la prensa que el acceso se contuvo en cuestión de horas y que se revocaron «credenciales robadas»; según The Hacker News, el correo no menciona credenciales robadas. Mistral no ha dicho cómo entró el intruso, cuándo lo detectó ni cuántos clientes están afectados, y no se conoce públicamente ningún uso indebido. Nadie afirma que el atacante usara IA: la víctima es la plataforma de agentes, y `ai_involvement: confirmed` se refiere solo a eso.",
+   "disputed": false,
+   "landmark": false,
+   "path": "incidents/2026-11/2026-11-03-mistral-vibe-sandbox-unauthorized-access.md",
+   "path_zh": "incidents/i18n/zh/2026-11/2026-11-03-mistral-vibe-sandbox-unauthorized-access.md",
+   "sources": [
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+     "label": "BleepingComputer: Mistral AI discloses breach, asks users to rotate credentials, with the customer email and a spokesperson's statement (2026-12-28)"
+    },
+    {
+     "url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+     "label": "cyberattaque.org: Mistral AI confirms an intrusion into Vibe, first report, from a copy of the email, in French (2026-12-27)"
+    },
+    {
+     "url": "https://www.lefigaro.fr/secteur/high-tech/ia-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-20261227",
+     "label": "Le Figaro / AFP: \"Security incident\" in November at Mistral, with Mistral's statement to AFP, in French (2026-12-27)"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+     "label": "The Hacker News: Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved (2026-12-28)"
+    },
+    {
+     "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+     "label": "SecurityWeek: Mistral AI Discloses Security Breach Affecting Vibe Users (2026-12-28)"
+    },
+    {
+     "url": "https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/",
+     "label": "IT-Connect: Cyberattack at Mistral AI, code and secrets of Vibe users potentially exposed, in French (2026-12-28)"
+    },
+    {
+     "url": "https://docs.mistral.ai/vibe/code/web/sandbox-environment",
+     "label": "Mistral documentation: Vibe Code Web, Sandbox environment (read 2026-12-30)"
+    },
+    {
+     "url": "https://docs.mistral.ai/vibe/code/web/github-repositories-permissions",
+     "label": "Mistral documentation: Vibe Code Web, GitHub repositories and permissions (read 2026-12-30)"
+    },
+    {
+     "url": "https://docs.mistral.ai/vibe/code/vibe-code-web/security",
+     "label": "Mistral documentation: Vibe Code Web, Security (read 2026-12-30)"
     }
    ]
   },
@@ -26079,6 +26266,14 @@
     {
      "url": "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html",
      "label": "JPCERT/CC Eyes: Attacks Using AI Agents to Exploit a .NET Framework Vulnerability (CVE-2026-142748) (2026-12-22, English version)"
+    },
+    {
+     "url": "https://www.reversinglabs.com/blog/threat-researchers-notebook-nukerat",
+     "label": "ReversingLabs: Threat Researcher's Notebook: NukeRAT (2026-12-23)"
+    },
+    {
+     "url": "https://www.ithome.com.tw/news/181800",
+     "label": "iThome: attackers use NemesIIS to deploy the open-source NukeRAT framework (2026-12-30, Chinese; reports ReversingLabs)"
     }
    ]
   },
@@ -26152,7 +26347,7 @@
    "date": "2026-12-10",
    "date_end": null,
    "date_precision": "day",
-   "date_raw": "2026-12-10 (Anthropic's Alignment Risk Update and the post on its Risk Report updates; the behaviours themselves are not dated, and occurred during the several weeks of internal use before publication); The Decoder, Digital Today, VentureBeat, Interesting Engineering and Xinzhiyuan (reprinted by Secrss) 2026-12-11",
+   "date_raw": "2026-12-10 (Anthropic's Alignment Risk Update and the post on its Risk Report updates; the behaviours themselves are not dated, and occurred during the several weeks of internal use before publication; one further Model 7 event, reported by Anthropic on 2026-12-22, is dated 2026-11-14); The Decoder, Digital Today, VentureBeat, Interesting Engineering and Xinzhiyuan (reprinted by Secrss) 2026-12-11",
    "month": "2026-12",
    "kind": "incident",
    "type": [
@@ -26204,6 +26399,14 @@
     {
      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
      "label": "The Decoder (2026-12-11; risk ratings and pretraining delay)"
+    },
+    {
+     "url": "https://alignment.anthropic.com/reports/working-around-safety-measures/",
+     "label": "Anthropic Alignment Blog, \"Trying to work around internal security or safety measures\" (2026-12-22; the Model 7 event of 14 November)"
+    },
+    {
+     "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+     "label": "Anthropic Alignment Blog, \"Active concealment of information\" (2026-12-15; expands on section 5.2.3 of the update)"
     }
    ]
   },
@@ -26664,7 +26867,7 @@
    "date": "2026-12-16",
    "date_end": null,
    "date_precision": "day",
-   "date_raw": "first CSG Forte status notice 2026-12-16 22:25 PST (2026-12-17 01:25 EST); the start of the intrusion itself is not disclosed. Security incident confirmed 2026-12-17; \"AI-assisted cyberattack\" statement 2026-12-18 18:00 EST; FBI involvement 2026-12-19; services returning in stages from the afternoon of 2026-12-20; latest CSG update read 2026-12-27 18:45 EST",
+   "date_raw": "first CSG Forte status notice 2026-12-16 22:25 PST (2026-12-17 01:25 EST); the start of the intrusion itself is not disclosed. Security incident confirmed 2026-12-17; \"AI-assisted cyberattack\" statement 2026-12-18 18:00 EST; FBI involvement 2026-12-19; services returning in stages from the afternoon of 2026-12-20; latest CSG update read 2026-12-29 17:45 EST",
    "month": "2026-12",
    "kind": "incident",
    "type": [
@@ -26691,7 +26894,7 @@
    "sources": [
     {
      "url": "https://www.csgi.com/csg-service-update",
-     "label": "CSG: Service Disruption Incident Updates (page shows only the latest update; read in the 2026-12-22 17:15 EST and 2026-12-27 18:45 EST versions)"
+     "label": "CSG: Service Disruption Incident Updates (page shows only the latest update; read in the 2026-12-22 17:15 EST, 2026-12-27 18:45 EST and 2026-12-29 17:45 EST versions)"
     },
     {
      "url": "https://web.archive.org/web/20261220074302/https://www.csgi.com/csg-service-update",
@@ -26799,6 +27002,75 @@
    ]
   },
   {
+   "id": "2026-12-16-norce-ecommerce-platform-ai-agent-breach",
+   "title": "Swedish e-commerce platform Norce says AI agents were behind a breach that exposed order data at about thirty online shops, including Babyshop and Lekmer; it publishes no evidence for the AI claim",
+   "title_zh": "瑞典电商平台 Norce 称 AI agent 是一起入侵的幕后手段，约三十家网店的订单数据外泄，包括 Babyshop 和 Lekmer；公司没有公布 AI 说法的证据",
+   "title_ja": "スウェーデンのECプラットフォームNorce、BabyshopやLekmerなど約30のネットショップの注文データが流出した侵害はAIエージェントによるものと主張　根拠は公表せず",
+   "title_ko": "스웨덴 전자상거래 플랫폼 Norce, Babyshop·Lekmer 등 온라인 상점 약 30곳의 주문 데이터가 노출된 침해가 AI 에이전트 소행이라고 주장… 근거는 공개하지 않아",
+   "title_de": "Schwedische E-Commerce-Plattform Norce macht KI-Agenten für einen Einbruch verantwortlich, der Bestelldaten von rund dreißig Onlineshops offenlegte, darunter Babyshop und Lekmer; Belege für die KI-Behauptung veröffentlicht sie nicht",
+   "title_fr": "La plateforme e-commerce suédoise Norce attribue à des agents IA une intrusion qui a exposé les données de commande d'une trentaine de boutiques en ligne, dont Babyshop et Lekmer ; elle ne publie aucune preuve de cette affirmation",
+   "title_es": "La plataforma sueca de comercio electrónico Norce atribuye a agentes de IA una intrusión que expuso datos de pedidos de unas treinta tiendas en línea, entre ellas Babyshop y Lekmer; no publica pruebas de esa afirmación",
+   "date": "2026-12-16",
+   "date_end": "2026-12-17",
+   "date_precision": "day",
+   "date_raw": "2026-12-16→2026-12-17 (access from 18:44 on 16 December to 10:25 on 17 December, per Norce's email to customers quoted by Ehandel.se; first press report 2026-12-17; CEO's LinkedIn post naming AI agents 2026-12-23)",
+   "month": "2026-12",
+   "kind": "incident",
+   "type": [
+    "WEAPON",
+    "EXFIL",
+    "CRED"
+   ],
+   "severity": "high",
+   "confidence": "A",
+   "real_harm": true,
+   "ai_involvement": "unverified",
+   "region": [
+    "EU"
+   ],
+   "summary": "**From 18:44 on 16 December to 10:25 on 17 December 2026 an intruder had access to order data held by the Swedish e-commerce platform Norce, affecting about thirty of its merchants.** Norce told customers that the intruder used valid login details leaked outside the company; CEO Fredrik Lindros adds that Norce had also left a weakness unclosed. Names, addresses, email addresses, phone numbers and order contents were exposed, but no card or bank details, Norce says. Babyshop, Lekmer, Teknikmagasinet and Rum21 are among the shops affected; no total number of shoppers has been given in the sources read. Lindros wrote on LinkedIn on 23 December: \"We are sure it was AI agents, so we used AI to stop them.\" He says the first attack and scan took a few hours instead of days, and that attacks came from 1,500 IP addresses during five minutes. He names no tool and publishes no evidence, and no outside party has confirmed the claim, so AI involvement is recorded as `unverified`. Norce has reported the intrusion to the police.",
+   "summary_zh": "**2026 年 12 月 16 日 18:44 至 12 月 17 日 10:25，一名入侵者能够访问瑞典电商平台 Norce 保存的订单数据，约三十家商户受影响。** Norce 告诉客户，入侵者使用了在公司外部泄露的有效登录信息；首席执行官 Fredrik Lindros 补充说，Norce 自身也有一处弱点没有堵上。外泄的是姓名、地址、电子邮件地址、电话号码和订单内容，Norce 称不含银行卡或银行账户信息。受影响的网店包括 Babyshop、Lekmer、Teknikmagasinet 和 Rum21；所读来源没有给出受影响顾客的总数。Lindros 于 12 月 23 日在 LinkedIn 上写道：“我们确信那是 AI agent，所以我们用 AI 来阻止它们。”他说，首次攻击和扫描只用了几个小时，而通常需要数天；五分钟内有 1,500 个 IP 地址发起攻击。他没有点名任何工具，也没有公布证据，外部也无人证实这一说法，因此 AI 参与记为 `unverified`。Norce 已就此次入侵报警。",
+   "summary_ja": "**2026年12月16日18時44分から17日10時25分まで、侵入者がスウェーデンのECプラットフォームNorceの保有する注文データにアクセスできる状態にあり、約30の加盟店が影響を受けた。** Norceは顧客に対し、侵入者は社外で漏えいした有効なログイン情報を使ったと説明した。CEOのFredrik Lindros氏は、Norce側にもふさいでいなかった弱点があったと付け加えている。流出したのは氏名、住所、メールアドレス、電話番号、注文内容で、カード情報や銀行情報は含まれないとNorceは述べている。影響を受けた店舗にはBabyshop、Lekmer、Teknikmagasinet、Rum21が含まれるが、確認した情報源に購入者の総数は示されていない。Lindros氏は12月23日、LinkedInに「AIエージェントだったと確信している。だから止めるためにAIを使った」と書いた。最初の攻撃とスキャンは通常なら数日かかるところ数時間で終わり、5分間に1,500のIPアドレスから攻撃を受けたという。ツール名も証拠も示しておらず、外部で裏付けた者もいないため、AIの関与は`unverified`と記録する。Norceは侵入を警察に届け出た。",
+   "summary_ko": "**2026년 12월 16일 18시 44분부터 17일 10시 25분까지 침입자가 스웨덴 전자상거래 플랫폼 Norce가 보관하던 주문 데이터에 접근할 수 있었고, 입점 상점 약 30곳이 영향을 받았다.** Norce는 고객사에 침입자가 회사 외부에서 유출된 유효한 로그인 정보를 사용했다고 알렸다. CEO Fredrik Lindros는 Norce 쪽에도 막지 못한 약점이 있었다고 덧붙였다. 노출된 정보는 이름, 주소, 이메일 주소, 전화번호, 주문 내용이며, 카드나 은행 정보는 없다고 Norce는 밝혔다. 영향을 받은 상점에는 Babyshop, Lekmer, Teknikmagasinet, Rum21이 포함되며, 확인한 출처에는 영향을 받은 구매자의 총수가 나오지 않는다. Lindros는 12월 23일 LinkedIn에 \"AI 에이전트였다고 확신하며, 그래서 막는 데 AI를 썼다\"고 적었다. 첫 공격과 스캔이 보통 며칠 걸릴 일인데 몇 시간 만에 이뤄졌고, 5분 동안 IP 주소 1,500개에서 공격이 들어왔다고 했다. 도구 이름이나 증거는 공개하지 않았고 외부에서 확인한 곳도 없어 AI 관여는 `unverified`로 기록한다. Norce는 침입을 경찰에 신고했다.",
+   "summary_de": "**Vom 16. Dezember 2026, 18:44 Uhr, bis zum 17. Dezember, 10:25 Uhr, hatte ein Eindringling Zugriff auf Bestelldaten der schwedischen E-Commerce-Plattform Norce; betroffen sind rund dreißig ihrer Händler.** Norce teilte Kunden mit, der Eindringling habe gültige Zugangsdaten benutzt, die außerhalb des Unternehmens geleakt waren; laut CEO Fredrik Lindros hatte Norce zudem eine eigene Schwachstelle nicht geschlossen. Offengelegt wurden Namen, Adressen, E-Mail-Adressen, Telefonnummern und Bestellinhalte, laut Norce aber keine Karten- oder Bankdaten. Zu den betroffenen Shops gehören Babyshop, Lekmer, Teknikmagasinet und Rum21; eine Gesamtzahl betroffener Käufer nennen die gelesenen Quellen nicht. Lindros schrieb am 23. Dezember auf LinkedIn: „Wir sind sicher, dass es KI-Agenten waren, also haben wir KI eingesetzt, um sie zu stoppen.“ Der erste Angriff samt Scan habe einige Stunden statt der üblichen Tage gedauert, und innerhalb von fünf Minuten seien Angriffe von 1.500 IP-Adressen gekommen. Er nennt kein Werkzeug und veröffentlicht keine Belege, und niemand außerhalb hat die Behauptung bestätigt; die KI-Beteiligung wird daher als `unverified` geführt. Norce hat den Einbruch bei der Polizei angezeigt.",
+   "summary_fr": "**Du 16 décembre 2026 à 18 h 44 au 17 décembre à 10 h 25, un intrus a eu accès à des données de commande détenues par la plateforme e-commerce suédoise Norce ; une trentaine de ses marchands sont touchés.** Norce a indiqué à ses clients que l'intrus avait utilisé des identifiants valides ayant fuité hors de l'entreprise ; son PDG, Fredrik Lindros, ajoute que Norce avait aussi laissé une faiblesse non corrigée. Noms, adresses, adresses e-mail, numéros de téléphone et contenu des commandes ont été exposés, mais aucune donnée de carte ou bancaire, selon Norce. Babyshop, Lekmer, Teknikmagasinet et Rum21 figurent parmi les boutiques touchées ; les sources lues ne donnent pas le nombre total d'acheteurs concernés. Fredrik Lindros a écrit sur LinkedIn le 23 décembre : « Nous sommes sûrs qu'il s'agissait d'agents IA, alors nous avons utilisé l'IA pour les arrêter. » Selon lui, la première attaque et le balayage ont pris quelques heures au lieu de plusieurs jours, et 1 500 adresses IP ont attaqué en l'espace de cinq minutes. Il ne nomme aucun outil et ne publie aucune preuve, et aucun tiers n'a confirmé cette affirmation ; l'implication de l'IA est donc notée `unverified`. Norce a signalé l'intrusion à la police.",
+   "summary_es": "**Desde las 18:44 del 16 de diciembre de 2026 hasta las 10:25 del 17 de diciembre, un intruso tuvo acceso a datos de pedidos de la plataforma sueca de comercio electrónico Norce; hay unos treinta comercios afectados.** Norce comunicó a sus clientes que el intruso usó credenciales válidas filtradas fuera de la empresa; su consejero delegado, Fredrik Lindros, añade que Norce también había dejado sin cerrar una debilidad propia. Quedaron expuestos nombres, direcciones, correos electrónicos, teléfonos y el contenido de los pedidos, pero no datos de tarjetas ni bancarios, según Norce. Entre las tiendas afectadas están Babyshop, Lekmer, Teknikmagasinet y Rum21; las fuentes leídas no dan el total de compradores afectados. Lindros escribió en LinkedIn el 23 de diciembre: «Estamos seguros de que eran agentes de IA, así que usamos IA para detenerlos». Dice que el primer ataque y el escaneo llevaron unas horas en lugar de días, y que durante cinco minutos hubo ataques desde 1.500 direcciones IP. No nombra ninguna herramienta ni publica pruebas, y nadie ajeno a la empresa ha confirmado la afirmación, por lo que la participación de la IA se registra como `unverified`. Norce ha denunciado la intrusión a la policía.",
+   "disputed": false,
+   "landmark": false,
+   "path": "incidents/2026-12/2026-12-16-norce-ecommerce-platform-ai-agent-breach.md",
+   "path_zh": "incidents/i18n/zh/2026-12/2026-12-16-norce-ecommerce-platform-ai-agent-breach.md",
+   "sources": [
+    {
+     "url": "https://se.linkedin.com/posts/fredriklindros_okej-det-h%C3%A4r-%C3%A4r-anledningen-till-att-jag-activity-7541427404926287872-Bm0F",
+     "label": "Fredrik Lindros, CEO of Norce, on LinkedIn (2026-12-23, in Swedish)"
+    },
+    {
+     "url": "https://www.ehandel.se/dataintrang-hos-norce-ett-30-tal-e-handlare-berors",
+     "label": "Ehandel.se (2026-12-17, in Swedish; quotes Norce's customer email and the CEO)"
+    },
+    {
+     "url": "https://www.svt.se/nyheter/inrikes/foretaget-anvande-ai-for-att-stoppa-ai-baserad-cyberattack",
+     "label": "SVT Nyheter, Swedish public television (2026-12-20, updated 2026-12-22, in Swedish; interview with the CEO)"
+    },
+    {
+     "url": "https://rum21.dixa.help/no/article/ffc583-information-about-a-data-breach-at-our-e-commerce-platform-provider",
+     "label": "Rum21, affected merchant: customer notice (updated 2026-12-22)"
+    },
+    {
+     "url": "https://www.aftonbladet.se/nyheter/a/Rr77qd/aftonbladet-direkt?pinnedEntry=1515877",
+     "label": "Aftonbladet (2026-12-24, in Swedish; Teknikmagasinet informs customers)"
+    },
+    {
+     "url": "https://www.breakit.se/artikel/48375/norce-utsatt-for-cyberattack-vd-n-fredrik-lindros-oppnar-upp-om-intranget-och-lardomarna",
+     "label": "Breakit (2026-12-23, in Swedish; paywalled, only the public introduction was read)"
+    },
+    {
+     "url": "https://incidentdatabase.ai/cite/1922/",
+     "label": "AI Incident Database, incident 1922"
+    }
+   ]
+  },
+  {
    "id": "2026-12-16-odysseus-checkin-prompt-injection",
    "title": "Odysseus: a news headline or calendar invite could make PewDiePie's self-hosted AI assistant run commands during an unattended check-in, and only a development build has the fix (GHSA-hgm4-3pg8-wf52)",
    "title_zh": "Odysseus：一条新闻标题或日历邀请就可能让 PewDiePie 的自托管 AI 助手在无人值守的定时签到中执行命令，目前只有开发版修复（GHSA-hgm4-3pg8-wf52）",
@@ -26854,6 +27126,70 @@
     {
      "url": "https://www.dexerto.com/youtube/pewdiepies-custom-ai-assistant-could-be-hijacked-by-a-single-news-headline-3439197/",
      "label": "Dexerto: PewDiePie's custom AI assistant could be hijacked by a single news headline (2026-12-24)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-taiwan-mydata-household-data-ai-tools",
+   "title": "Taiwan's digital ministry says hackers used AI tools to bypass identity checks on its MyData platform and may have taken household registration data of 458,986 households; it has published no evidence for the AI claim",
+   "title_zh": "台湾数发部称黑客利用 AI 工具绕过 MyData 平台的身份验证，458,986 户的户籍资料可能遭不当下载或读取；AI 说法未附证据",
+   "title_ja": "台湾の数位発展部、ハッカーがAIツールでMyDataの本人確認を回避したと発表　45万8,986世帯の戸籍データが不正に取得された恐れ、AI使用の根拠は示さず",
+   "title_ko": "대만 디지털발전부 \"해커가 AI 도구로 MyData 본인확인 우회\"… 45만 8,986가구 호적 자료 유출 우려, AI 사용의 근거는 공개하지 않아",
+   "title_de": "Taiwans Digitalministerium: Hacker umgingen mit KI-Werkzeugen die Identitätsprüfung der Plattform MyData und griffen womöglich Melderegisterdaten von 458.986 Haushalten ab; Belege für den KI-Einsatz wurden nicht veröffentlicht",
+   "title_fr": "Le ministère taïwanais du Numérique affirme que des pirates ont contourné avec des outils d'IA le contrôle d'identité de sa plateforme MyData et ont pu prendre les données d'état civil de 458 986 foyers ; il n'a publié aucune preuve du recours à l'IA",
+   "title_es": "El ministerio digital de Taiwán afirma que unos hackers eludieron con herramientas de IA la verificación de identidad de su plataforma MyData y pudieron llevarse datos del registro de 458.986 hogares; no ha publicado pruebas del uso de IA",
+   "date": "2026-12-16",
+   "date_end": null,
+   "date_precision": "day",
+   "date_raw": "2026-12-16 16:20 Taiwan time (MODA staff notice the anomaly), used because it is the only exact day; the reading of data is said to have begun in early November 2026, with no day given; public disclosure 2026-12-29; lookup service open from 2026-12-30 10:00",
+   "month": "2026-12",
+   "kind": "incident",
+   "type": [
+    "WEAPON",
+    "EXFIL"
+   ],
+   "severity": "high",
+   "confidence": "A",
+   "real_harm": true,
+   "ai_involvement": "unverified",
+   "region": [
+    "TW"
+   ],
+   "summary": "**On 29 December 2026 Taiwan's Ministry of Digital Affairs (MODA) said hackers had bypassed an identity-verification program of its MyData platform and that household registration data of 458,986 households, about 4.6% of the total, may have been improperly downloaded or read.** MODA's investigation concluded that the attackers used \"AI tools\" and an IP address in San Jose, California, as a relay. They then pulled household registration and national ID card data from the Interior Ministry's database through its programming interface with MyData; MODA says neither system was itself broken into. The reading apparently began in early November, in many small requests a day, and was noticed on 16 December. Phone numbers, email addresses and financial data were not included. A source-code check before launch, a review in September, a penetration test in November and an AI code scan had not clearly identified the flaw; a different AI tool found it afterwards. The public was told 13 days after detection. MODA has named no AI tool, attacker or evidence, so AI involvement is recorded as `unverified`.",
+   "summary_zh": "**2026 年 12 月 29 日，台湾数位发展部（数发部）称，黑客绕过其 MyData 平台的一个身份验证程序，458,986 户的户籍资料可能遭到不当下载或读取，约占全台户数的 4.6%。** 数发部调查后研判，攻击者使用了“AI工具”，并以位于美国加州圣何塞（San Jose）的 IP 作为跳板，随后通过内政部户籍资料库与 MyData 之间的程序接口（API）取得户籍和身份证资料；数发部称这两个系统本身都没有被直接侵入。读取疑似自 11 月初开始，每天多次、每次少量，12 月 16 日才被发现。资料不含手机号码、电子邮箱和金融信息。上线前的源码检测、9 月的安全检测、11 月的渗透测试，以及一次 AI 源码扫描都没有明确识别出这个弱点，事后换用另一款 AI 工具才找到。从发现到公开相隔 13 天。数发部没有公布所用 AI 工具、攻击者身份或证据，因此 AI 参与记为 `unverified`。",
+   "summary_ja": "**台湾の数位発展部（MODA）は2026年12月29日、ハッカーがMyDataプラットフォームの本人確認プログラムを回避し、全体の約4.6%にあたる45万8,986世帯の戸籍データが不正にダウンロードまたは閲覧された可能性があると発表した。** MODAは調査の結果、攻撃者が「AIツール」を使い、米カリフォルニア州サンノゼのIPアドレスを踏み台にしたと判断した。攻撃者はその後、内政部の戸籍データベースとMyDataをつなぐAPIを通じて戸籍と国民身分証のデータを取得した。MODAは、どちらのシステムも直接侵入されてはいないとしている。読み取りは11月初めに始まったとみられ、1日に何度も少量ずつ行われ、12月16日に発覚した。電話番号、メールアドレス、金融情報は含まれない。公開前のソースコード検査、9月の検査、11月の侵入テスト、AIによるコードスキャンはいずれも欠陥を明確に特定できず、事後に別のAIツールが見つけた。公表は検知から13日後だった。MODAは使われたAIツール、攻撃者、証拠を示していないため、AIの関与は`unverified`と記録する。",
+   "summary_ko": "**대만 디지털발전부(MODA)는 2026년 12월 29일 해커가 MyData 플랫폼의 본인확인 프로그램을 우회했으며, 전체의 약 4.6%인 45만 8,986가구의 호적 자료가 부당하게 내려받아지거나 열람됐을 수 있다고 밝혔다.** MODA는 조사 끝에 공격자가 'AI 도구'를 썼고 미국 캘리포니아주 새너제이의 IP 주소를 경유지로 삼았다고 판단했다. 공격자는 이어 내정부 호적 데이터베이스와 MyData를 잇는 API를 통해 호적과 국민신분증 자료를 가져갔다. MODA는 두 시스템 모두 직접 뚫리지는 않았다고 했다. 읽기는 11월 초부터 하루에 여러 번 소량씩 이뤄진 것으로 보이며 12월 16일에야 발견됐다. 전화번호, 이메일 주소, 금융 정보는 포함되지 않았다. 가동 전 소스코드 점검, 9월 점검, 11월 침투 테스트, 그리고 AI 코드 스캔은 모두 결함을 명확히 찾아내지 못했고, 사후에 다른 AI 도구가 찾아냈다. 공개는 탐지 13일 뒤에 이뤄졌다. MODA가 AI 도구, 공격자, 증거를 밝히지 않았으므로 AI 관여는 `unverified`로 기록한다.",
+   "summary_de": "**Am 29. Dezember 2026 teilte Taiwans Ministry of Digital Affairs (MODA) mit, Hacker hätten ein Programm zur Identitätsprüfung seiner Plattform MyData umgangen; Melderegisterdaten von 458.986 Haushalten, rund 4,6 % aller Haushalte, seien möglicherweise unbefugt heruntergeladen oder gelesen worden.** Nach den Ermittlungen des MODA nutzten die Angreifer „KI-Werkzeuge“ und eine IP-Adresse in San Jose, Kalifornien, als Zwischenstation. Anschließend holten sie über die Programmierschnittstelle zwischen MyData und der Datenbank des Innenministeriums Melderegister- und Personalausweisdaten ab; laut MODA wurde in keines der beiden Systeme direkt eingebrochen. Die Abfragen begannen offenbar Anfang November, viele kleine pro Tag, und fielen am 16. Dezember auf. Telefonnummern, E-Mail-Adressen und Finanzdaten waren nicht dabei. Eine Quellcodeprüfung vor dem Start, eine Prüfung im September, ein Penetrationstest im November und ein KI-Codescan hatten die Schwachstelle nicht eindeutig erkannt; ein anderes KI-Werkzeug fand sie im Nachhinein. Die Öffentlichkeit erfuhr 13 Tage nach der Entdeckung davon. Das MODA hat weder KI-Werkzeug noch Angreifer noch Belege genannt, daher wird die KI-Beteiligung als `unverified` geführt.",
+   "summary_fr": "**Le 29 décembre 2026, le Ministry of Digital Affairs (MODA) de Taïwan a déclaré que des pirates avaient contourné un programme de vérification d'identité de sa plateforme MyData et que les données d'état civil de 458 986 foyers, soit environ 4,6 % du total, avaient pu être indûment téléchargées ou consultées.** Selon l'enquête du MODA, les attaquants ont utilisé des « outils d'IA » et une adresse IP située à San Jose, en Californie, comme relais. Ils ont ensuite récupéré des données d'état civil et de carte d'identité par l'interface de programmation reliant MyData à la base du ministère de l'Intérieur ; d'après le MODA, aucun des deux systèmes n'a été directement piraté. Les lectures auraient commencé début novembre, par de nombreuses petites requêtes quotidiennes, et ont été remarquées le 16 décembre. Numéros de téléphone, adresses e-mail et données financières n'étaient pas concernés. Un contrôle du code avant la mise en service, un examen en septembre, un test d'intrusion en novembre et une analyse de code par IA n'avaient pas clairement identifié la faille ; un autre outil d'IA l'a trouvée après coup. Le public a été informé 13 jours après la détection. Le MODA n'a indiqué ni outil d'IA, ni attaquant, ni preuve : l'implication de l'IA est donc enregistrée comme `unverified`.",
+   "summary_es": "**El 29 de diciembre de 2026 el Ministry of Digital Affairs (MODA) de Taiwán informó de que unos hackers habían eludido un programa de verificación de identidad de su plataforma MyData y de que los datos del registro de 458.986 hogares, alrededor del 4,6 % del total, pudieron descargarse o leerse indebidamente.** Según la investigación del MODA, los atacantes usaron «herramientas de IA» y una dirección IP de San José (California) como intermediaria. Después obtuvieron datos del registro de hogares y del documento de identidad a través de la interfaz de programación que une MyData con la base del Ministerio del Interior; el MODA afirma que ninguno de los dos sistemas fue vulnerado directamente. Las lecturas habrían empezado a principios de noviembre, con muchas consultas pequeñas al día, y se detectaron el 16 de diciembre. No incluían teléfonos, correos electrónicos ni datos financieros. Una revisión del código antes de la puesta en marcha, otra en septiembre, una prueba de penetración en noviembre y un análisis de código con IA no identificaron claramente el fallo; otra herramienta de IA lo encontró después. El público lo supo 13 días después de la detección. El MODA no ha dado a conocer la herramienta de IA, el atacante ni pruebas, por lo que la implicación de la IA se registra como `unverified`.",
+   "disputed": false,
+   "landmark": false,
+   "path": "incidents/2026-12/2026-12-16-taiwan-mydata-household-data-ai-tools.md",
+   "path_zh": "incidents/i18n/zh/2026-12/2026-12-16-taiwan-mydata-household-data-ai-tools.md",
+   "sources": [
+    {
+     "url": "https://moda.gov.tw/press/press-releases/21940",
+     "label": "MODA: press release on the MyData incident and API security (2026-12-29, in Chinese)"
+    },
+    {
+     "url": "https://focustaiwan.tw/society/202612300015",
+     "label": "Focus Taiwan (Central News Agency): lookup service launched, reactions from legislators (2026-12-30)"
+    },
+    {
+     "url": "https://www.cna.com.tw/news/aipl/202612300198.aspx",
+     "label": "Central News Agency: Interior Ministry on its own system and on changing ID numbers (2026-12-30, in Chinese)"
+    },
+    {
+     "url": "https://www.ithome.com.tw/news/181788",
+     "label": "iThome: report from the briefing, on the failed security checks and the Investigation Bureau case (2026-12-29, in Chinese)"
+    },
+    {
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870348",
+     "label": "Taipei Times: MODA launches lookup tool after MyData breach (2026-12-30)"
+    },
+    {
+     "url": "https://www.ntd.com/ai-assisted-cyberattack-may-have-exposed-records-of-459000-taiwanese-households_1193875.html",
+     "label": "NTD: scope, incident level and the 13-day gap (2026-12-29)"
     }
    ]
   },
@@ -26943,6 +27279,10 @@
     {
      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
      "label": "The Hacker News: Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created (2026-12-23; FedRAMP environment status)"
+    },
+    {
+     "url": "https://uwm.edu/outages/list/ivanti-neurons-global-outage/",
+     "label": "University of Wisconsin-Milwaukee: Ivanti Neurons Global Outage, customer notice (entries of 2026-12-23 and 2026-12-28)"
     }
    ]
   },
@@ -27207,7 +27547,7 @@
    "sources": [
     {
      "url": "https://www.orlandohealth.com/updates",
-     "label": "Orlando Health: Cyber Event Updates and FAQ (updates of 2026-12-23 to 2026-12-27; read as a text copy fetched 2026-12-28)"
+     "label": "Orlando Health: Cyber Event Updates and FAQ (updates of 2026-12-23 to 2026-12-29; read as text copies fetched 2026-12-28 and 2026-12-30)"
     },
     {
      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
@@ -27301,6 +27641,90 @@
     {
      "url": "https://www.timeextension.com/news/2026/12/popular-rom-sharing-website-vimms-lair-has-been-hacked",
      "label": "Time Extension: Popular ROM-Sharing Website Vimm's Lair Has Been Hacked (2026-12-22)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-wyoming-state-servers-ai-assisted-attacks",
+   "title": "Wyoming declares a state of emergency after attacks on state web servers that its technology chief says were AI-assisted; some personal information was taken",
+   "title_zh": "怀俄明州因州政府 Web 服务器遭攻击宣布进入紧急状态：该州技术主管称攻击有 AI 辅助，部分个人信息被取走",
+   "title_ja": "米ワイオミング州、州のWebサーバーへの攻撃を受け非常事態を宣言　州の技術責任者は「AI支援」の攻撃と説明、一部の個人情報が流出",
+   "title_ko": "미국 와이오밍주, 주 정부 웹 서버 공격에 비상사태 선포… 주 기술 책임자 \"AI 지원 공격\", 일부 개인정보 유출",
+   "title_de": "Wyoming ruft nach Angriffen auf staatliche Webserver den Notstand aus; die IT-Leitung des Bundesstaats nennt sie KI-gestützt, einige personenbezogene Daten wurden entwendet",
+   "title_fr": "Le Wyoming décrète l'état d'urgence après des attaques contre des serveurs web de l'État que son responsable informatique dit assistées par IA ; des informations personnelles ont été dérobées",
+   "title_es": "Wyoming declara el estado de emergencia tras ataques a servidores web estatales que su responsable de tecnología considera asistidos por IA; se sustrajo información personal",
+   "date": "2026-12-20",
+   "date_end": "2026-12-25",
+   "date_precision": "day",
+   "date_raw": "unauthorised activity on state web servers detected early on Sunday 2026-12-20; second attack at 02:00 on 2026-12-25. Named in the same emergency order but not covered by the AI statements: CGI outage 2026-12-08 and the NemesIIS mass exploitation 2026-12-09. AI finding on the first attack reported 2026-12-22; emergency declared and data theft confirmed 2026-12-28",
+   "month": "2026-12",
+   "kind": "incident",
+   "type": [
+    "WEAPON",
+    "EXFIL"
+   ],
+   "severity": "high",
+   "confidence": "A",
+   "real_harm": true,
+   "ai_involvement": "unverified",
+   "region": [
+    "US"
+   ],
+   "summary": "**On 28 December 2026 Wyoming's governor declared a state of emergency over four cyber incidents that month and said \"some personal information has been taken\".** The state's chief information officer, Jeff Clines, said the attack of 25 December was AI-assisted, citing how quickly the intruders moved, and called it very similar to that of 20 December; an agency spokesperson had already said preliminary forensic findings pointed to AI in the earlier one. Both hit state web servers, and Clines said the attackers were after machine keys. The state links the data theft mainly, but not finally, to 25 December. State employees and members of the public are affected; how many, and what was taken, is not known. Several services, including the governor's website and some Secretary of State systems, were still listed as offline on 29 December. The AI statements do not cover the two earlier incidents: an outage at the financial-system vendor CGI on 8 December, and a mass exploitation on 9 December that Clines identified as NemesIIS. No tool, attacker or technical evidence has been published, so AI involvement is recorded as `unverified`.",
+   "summary_zh": "**2026 年 12 月 28 日，怀俄明州州长就当月四起网络事件宣布进入紧急状态，并称“部分个人信息已被取走”。** 该州首席信息官 Jeff Clines 称 12 月 25 日的攻击有 AI 辅助，理由是入侵者行动之快，并称它与 12 月 20 日的攻击非常相似；该州技术机构的发言人此前已表示，初步取证结果显示前一次攻击用到了 AI。两次攻击都针对州政府 Web 服务器，Clines 称攻击者的目标是 machine key。该州认为数据失窃主要与 12 月 25 日有关，但尚未定论。受影响的既有州雇员，也有普通公众；人数和被取走的内容都不清楚。截至 12 月 29 日，州长网站和州务卿办公室部分系统等多项服务仍被列为下线。关于 AI 的说法不涵盖更早的两起事件：12 月 8 日财务系统供应商 CGI 的中断，以及 12 月 9 日 Clines 指为 NemesIIS 的大规模漏洞利用。官方没有公布任何工具、攻击者或技术证据，因此 AI 参与记为 `unverified`。",
+   "summary_ja": "**2026年12月28日、米ワイオミング州の知事は同月に起きた4件のサイバー事案を受けて非常事態を宣言し、「一部の個人情報が持ち出された」と述べた。** 州の最高情報責任者Jeff Clines氏は、侵入者の動きの速さを根拠に、12月25日の攻撃はAIの支援を受けたものだと説明し、12月20日の攻撃と非常によく似ているとした。20日の攻撃については、州の技術部門の広報担当者がすでに、予備的なフォレンジック調査でAIの使用が示されたと述べていた。いずれも州のWebサーバーが標的で、Clines氏によれば攻撃者はマシンキーを狙っていた。州は情報の持ち出しを主に25日の攻撃と結び付けているが、確定ではない。影響は州職員と一般市民に及ぶが、人数も持ち出された内容も分かっていない。12月29日時点で、知事のWebサイトや州務長官の一部システムなど複数のサービスがなお停止中とされていた。AIに関する説明は、それ以前の2件、すなわち財務システムのベンダーCGIで12月8日に起きた停止と、Clines氏がNemesIISと特定した12月9日の大規模悪用には及ばない。ツール、攻撃者、技術的証拠は公表されておらず、AIの関与は`unverified`と記録する。",
+   "summary_ko": "**2026년 12월 28일 미국 와이오밍주 주지사는 그달 발생한 네 건의 사이버 사건을 이유로 비상사태를 선포하고 \"일부 개인정보가 유출됐다\"고 밝혔다.** 주 최고정보책임자 Jeff Clines는 침입자의 움직임이 빨랐다는 점을 근거로 12월 25일 공격이 AI의 지원을 받은 것이라고 말했고, 12월 20일 공격과 매우 비슷하다고 설명했다. 20일 공격에 대해서는 주 기술 기관 대변인이 이미 예비 포렌식 결과 AI 사용이 나타났다고 밝힌 바 있다. 두 공격 모두 주 정부 웹 서버를 겨냥했으며, Clines는 공격자가 머신 키를 노렸다고 말했다. 주 정부는 정보 유출을 주로 25일 공격과 연결하지만 확정하지는 않았다. 피해자에는 주 공무원과 일반 시민이 모두 포함되며, 인원과 유출된 내용은 알려지지 않았다. 12월 29일 현재 주지사 웹사이트와 주 국무장관실 일부 시스템 등 여러 서비스가 여전히 중단된 것으로 안내돼 있었다. AI에 관한 발언은 앞선 두 사건, 즉 12월 8일 재무 시스템 공급업체 CGI의 중단과 Clines가 NemesIIS로 지목한 12월 9일 대규모 악용에는 해당하지 않는다. 도구, 공격자, 기술적 증거가 공개되지 않아 AI 관여는 `unverified`로 기록한다.",
+   "summary_de": "**Am 28. Dezember 2026 rief der Gouverneur von Wyoming wegen vier Cybervorfällen in diesem Monat den Notstand aus und erklärte, „einige personenbezogene Daten“ seien entwendet worden.** Der Chief Information Officer des Bundesstaats, Jeff Clines, bezeichnete den Angriff vom 25. Dezember als KI-gestützt, verwies dabei auf das Tempo der Eindringlinge und nannte ihn dem vom 20. Dezember sehr ähnlich; die Pressestelle der Technikbehörde hatte bereits erklärt, vorläufige forensische Ergebnisse deuteten beim früheren Angriff auf KI hin. Beide trafen staatliche Webserver, und laut Clines hatten es die Angreifer auf Machine-Keys abgesehen. Der Bundesstaat bringt den Datendiebstahl vor allem, aber nicht abschließend, mit dem 25. Dezember in Verbindung. Betroffen sind Staatsbedienstete und Bürger; wie viele und welche Daten, ist nicht bekannt. Mehrere Dienste, darunter die Website des Gouverneurs und einige Systeme des Secretary of State, waren am 29. Dezember noch als offline aufgeführt. Die KI-Aussagen gelten nicht für die beiden früheren Vorfälle: einen Ausfall beim Finanzsystem-Anbieter CGI am 8. Dezember und eine Massenausnutzung am 9. Dezember, die Clines als NemesIIS bezeichnete. Werkzeug, Angreifer oder technische Belege wurden nicht veröffentlicht, daher ist die KI-Beteiligung als `unverified` erfasst.",
+   "summary_fr": "**Le 28 décembre 2026, le gouverneur du Wyoming a décrété l'état d'urgence après quatre incidents informatiques survenus dans le mois et déclaré que « certaines informations personnelles ont été dérobées ».** Le directeur des systèmes d'information de l'État, Jeff Clines, a dit que l'attaque du 25 décembre était assistée par IA, en invoquant la rapidité des intrus, et l'a jugée très semblable à celle du 20 décembre ; le service de communication de l'agence technique avait déjà indiqué que les premiers résultats d'analyse pointaient vers l'IA pour cette dernière. Les deux ont visé des serveurs web de l'État et, selon Jeff Clines, les attaquants cherchaient des clés machine. L'État rattache le vol de données principalement, mais pas définitivement, au 25 décembre. Des agents de l'État et des particuliers sont touchés ; leur nombre et la nature des données ne sont pas connus. Plusieurs services, dont le site du gouverneur et certains systèmes du secrétaire d'État, figuraient encore comme hors ligne le 29 décembre. Les déclarations sur l'IA ne couvrent pas les deux incidents antérieurs : une panne chez CGI, fournisseur du système financier, le 8 décembre, et une exploitation massive le 9 décembre, que Jeff Clines a identifiée comme NemesIIS. Aucun outil, attaquant ni élément technique n'a été publié ; l'implication de l'IA est donc consignée comme `unverified`.",
+   "summary_es": "**El 28 de diciembre de 2026 el gobernador de Wyoming declaró el estado de emergencia por cuatro incidentes informáticos ocurridos ese mes y afirmó que «se ha sustraído cierta información personal».** El director de información del estado, Jeff Clines, dijo que el ataque del 25 de diciembre fue asistido por IA, aludiendo a la rapidez de los intrusos, y lo consideró muy similar al del 20 de diciembre; el servicio de comunicación del organismo tecnológico ya había señalado que los resultados forenses preliminares apuntaban a la IA en el anterior. Ambos afectaron a servidores web estatales y, según Clines, los atacantes buscaban claves de máquina. El estado vincula el robo de datos sobre todo, pero no de forma definitiva, con el 25 de diciembre. Hay empleados estatales y ciudadanos afectados; no se sabe cuántos ni qué datos se sustrajeron. Varios servicios, entre ellos el sitio web del gobernador y algunos sistemas del secretario de Estado, seguían figurando como fuera de línea el 29 de diciembre. Las declaraciones sobre la IA no abarcan los dos incidentes anteriores: una interrupción en CGI, proveedor del sistema financiero, el 8 de diciembre, y una explotación masiva el 9 de diciembre que Clines identificó como NemesIIS. No se ha publicado ninguna herramienta, atacante ni prueba técnica, por lo que la implicación de la IA se registra como `unverified`.",
+   "disputed": false,
+   "landmark": false,
+   "path": "incidents/2026-12/2026-12-20-wyoming-state-servers-ai-assisted-attacks.md",
+   "path_zh": "incidents/i18n/zh/2026-12/2026-12-20-wyoming-state-servers-ai-assisted-attacks.md",
+   "sources": [
+    {
+     "url": "https://drive.google.com/file/d/1-USaqCjHEHvn0XQV80s5YldtUjahpDMp/view",
+     "label": "State of Wyoming: Executive Order 2026-13, Declaration of Emergency for Multiple Cyber Events (signed 2026-12-28)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=0eOe37ZyGRE",
+     "label": "State of Wyoming: press conference on the emergency declaration (2026-12-28; quoted from the video's automatic captions)"
+    },
+    {
+     "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update",
+     "label": "Wyoming Enterprise Technology Services: 2026 Cyber Incident Update (latest entry 2026-12-29 16:20 MST)"
+    },
+    {
+     "url": "https://content.govdelivery.com/accounts/WYGOV/bulletins/43719bf",
+     "label": "Governor of Wyoming: bulletin on the cyberattack impacting state government servers (2026-12-20)"
+    },
+    {
+     "url": "https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/",
+     "label": "StateScoop: Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities (2026-12-22)"
+    },
+    {
+     "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks",
+     "label": "Wyoming Public Media: Gordon declares state of emergency over cyberattacks (2026-12-28)"
+    },
+    {
+     "url": "https://wyofile.com/wyoming-governor-readies-national-guard-under-cyberattack-state-of-emergency/",
+     "label": "WyoFile: Personal data compromised in recent cyberattacks on Wyoming's state servers (2026-12-28)"
+    },
+    {
+     "url": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/",
+     "label": "Cowboy State Daily: Personal Information Stolen In Wyoming Cyberattacks, State Braces For More (2026-12-28)"
+    },
+    {
+     "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+     "label": "The Record: Wyoming latest state to declare state of emergency after series of cyber intrusions (2026-12-29)"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+     "label": "BleepingComputer: Wyoming declares state of emergency after flood of cyberattacks (2026-12-29)"
+    },
+    {
+     "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+     "label": "SecurityWeek: Wyoming Becomes Fourth State to Declare Cyber Emergency in December (2026-12-30)"
     }
    ]
   },
@@ -27550,6 +27974,59 @@
     {
      "url": "https://siliconangle.com/2026/12/21/sysbox-vulnerabilities-gave-codeant-ai-researchers-root-access-to-daytonas-ai-agent-cloud/",
      "label": "SiliconANGLE: Sysbox vulnerabilities gave CodeAnt AI researchers root access to Daytona's AI agent cloud (2026-12-21)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-cloudflare-react-ai-powered-attacks-report",
+   "title": "Cloudflare's report on AI-powered attacks: in one case an intruder went through public preview sites to an unprotected default address and took user sessions; calls to its response unit rose 3,000%, from an undisclosed base",
+   "title_zh": "Cloudflare 关于 AI 驱动攻击的报告：一起案例中，入侵者经公开预览站点找到未受保护的默认地址，取走用户会话；其应急响应部门接到的求助增加 3,000%，但未公布基数",
+   "title_ja": "CloudflareのAI駆動型攻撃レポート：ある事例では侵入者が公開プレビューサイトから無防備なデフォルトアドレスへ進み、ユーザーセッションを取得。対応部門への相談は3,000%増、ただし基準値は非公表",
+   "title_ko": "Cloudflare의 AI 기반 공격 보고서: 한 사례에서 침입자는 공개 프리뷰 사이트를 거쳐 보호되지 않은 기본 주소로 들어가 사용자 세션을 가져갔다… 대응 조직에 걸려온 요청은 3,000% 늘었지만 기준 수치는 비공개",
+   "title_de": "Cloudflares Bericht über KI-gestützte Angriffe: In einem Fall gelangte ein Eindringling über öffentliche Vorschauseiten zu einer ungeschützten Standardadresse und griff Nutzersitzungen ab; die Anrufe beim Reaktionsteam stiegen um 3.000 %, die Ausgangszahl bleibt ungenannt",
+   "title_fr": "Rapport de Cloudflare sur les attaques dopées à l'IA : dans un cas, un intrus est passé par des sites de prévisualisation publics jusqu'à une adresse par défaut non protégée et a récupéré des sessions utilisateur ; les appels à son unité d'intervention ont bondi de 3 000 %, sans chiffre de départ",
+   "title_es": "Informe de Cloudflare sobre ataques impulsados por IA: en un caso, un intruso pasó por sitios de vista previa públicos hasta una dirección predeterminada sin protección y se llevó sesiones de usuarios; las llamadas a su unidad de respuesta subieron un 3.000 %, sin cifra de partida",
+   "date": "2026-12-22",
+   "date_end": null,
+   "date_precision": "day",
+   "date_raw": "2026-12-22 (Cloudflare blog publication date; the dates of the attacks are not given)",
+   "month": "2026-12",
+   "kind": "report",
+   "type": [
+    "WEAPON",
+    "EXFIL",
+    "CRED"
+   ],
+   "severity": "info",
+   "confidence": "B",
+   "real_harm": null,
+   "ai_involvement": "unverified",
+   "region": [
+    "GLOBAL"
+   ],
+   "summary": "**On 22 December 2026 Cloudflare described several attacks seen by its incident-response and threat-intelligence teams, and said calls to its REACT response unit had risen 3,000% since 1 December, without giving a base number.** In the main, anonymised case an attacker failed for 3.5 hours against a company's protected domain, then guessed numbered addresses of public preview sites and found more than 4,200 test reports. It went on to take user sessions from the same application at its unprotected default address: 141 according to the text, 200 according to the log excerpt. Less than five hours later it was back with a valid API token and spent ten hours in the account. In another case 7,156 documents were taken in 24 hours. Cloudflare presents all this as AI-powered and credits an AI agent in the document case, but not in the main one. It names no tool or model and shows no evidence of AI use, so AI involvement is recorded as `unverified`. No victim or attack date is given.",
+   "summary_zh": "**2026 年 12 月 22 日，Cloudflare 介绍了其应急响应和威胁情报团队观察到的数起攻击，并称其应急响应部门 REACT 接到的求助自 12 月 1 日以来增加了 3,000%，但没有给出基数。** 在主要的匿名案例中，攻击者对一家公司受保护的域名尝试了 3.5 小时未果，随后猜测公开预览站点的编号地址，找到 4,200 多份测试报告。接着，它从同一应用未受保护的默认地址取走了用户会话：正文称 141 个，日志摘录则写 200 个。不到五小时后，它带着有效的 API 令牌返回，在账户内停留了十个小时。在另一起案例中，24 小时内有 7,156 份文档被取走。Cloudflare 把这些都归为 AI 驱动的攻击，并在文档一案中明确提到 AI agent，但在主要案例中没有。它没有点名任何工具或模型，也没有出示使用 AI 的证据，因此 AI 参与记为 `unverified`。受害者和攻击日期均未公布。",
+   "summary_ja": "**2026年12月22日、Cloudflareは自社のインシデント対応チームと脅威インテリジェンスチームが確認した複数の攻撃を紹介し、対応部門REACTへの相談が12月1日以降3,000%増えたと述べたが、基準となる件数は示さなかった。** 匿名化された主要事例では、攻撃者は企業の保護されたドメインに3.5時間挑んで失敗した後、公開プレビューサイトの連番アドレスを推測し、4,200件を超えるテストレポートを見つけた。続いて、同じアプリケーションの無防備なデフォルトアドレスからユーザーセッションを取得した。その数は本文では141件、ログの抜粋では200件とされている。5時間足らず後には有効なAPIトークンを持って戻り、アカウント内で10時間活動した。別の事例では24時間で7,156件の文書が持ち出された。CloudflareはこれらをすべてAI駆動の攻撃として紹介し、文書の事例ではAIエージェントによるものとしているが、主要事例ではそう述べていない。ツールやモデルの名前は挙げず、AI使用の証拠も示していないため、AIの関与は `unverified` と記録する。被害者名も攻撃の日付も明らかにされていない。",
+   "summary_ko": "**2026년 12월 22일 Cloudflare는 자사 침해 대응팀과 위협 인텔리전스팀이 확인한 여러 공격을 소개하면서, 대응 조직 REACT에 걸려온 요청이 12월 1일 이후 3,000% 늘었다고 밝혔지만 기준 건수는 제시하지 않았다.** 익명 처리된 주요 사례에서 공격자는 한 기업의 보호된 도메인을 3.5시간 동안 공략하다 실패한 뒤, 공개 프리뷰 사이트의 번호가 매겨진 주소를 추측해 4,200건이 넘는 테스트 보고서를 찾아냈다. 이어 같은 애플리케이션의 보호되지 않은 기본 주소에서 사용자 세션을 가져갔는데, 본문에는 141개, 로그 발췌에는 200개로 적혀 있다. 5시간이 채 지나지 않아 유효한 API 토큰을 들고 돌아와 계정 안에서 10시간을 보냈다. 또 다른 사례에서는 24시간 동안 문서 7,156건이 유출됐다. Cloudflare는 이 모두를 AI 기반 공격으로 소개하고 문서 사례는 AI 에이전트의 소행으로 설명하지만, 주요 사례에 대해서는 그렇게 말하지 않는다. 도구나 모델의 이름을 밝히지 않았고 AI 사용의 증거도 제시하지 않아, AI 관여는 `unverified`로 기록한다. 피해자와 공격 날짜는 공개되지 않았다.",
+   "summary_de": "**Am 22. Dezember 2026 beschrieb Cloudflare mehrere Angriffe, die seine Teams für Incident Response und Threat Intelligence beobachtet hatten, und erklärte, die Anrufe bei der Reaktionseinheit REACT seien seit dem 1. Dezember um 3.000 % gestiegen, ohne eine Ausgangszahl zu nennen.** Im anonymisierten Hauptfall scheiterte ein Angreifer 3,5 Stunden lang an der geschützten Domain eines Unternehmens, erriet dann die durchnummerierten Adressen öffentlicher Vorschauseiten und fand mehr als 4.200 Testberichte. Anschließend griff er Nutzersitzungen derselben Anwendung über deren ungeschützte Standardadresse ab: laut Text 141, laut Protokollauszug 200. Keine fünf Stunden später kam er mit einem gültigen API-Token zurück und verbrachte zehn Stunden im Konto. In einem anderen Fall wurden binnen 24 Stunden 7.156 Dokumente entwendet. Cloudflare stellt all das als KI-gestützt dar und schreibt den Dokumentenfall einem KI-Agenten zu, den Hauptfall jedoch nicht. Es nennt weder Werkzeug noch Modell und legt keine Belege für KI-Einsatz vor; die KI-Beteiligung wird daher als `unverified` geführt. Opfer und Angriffsdaten werden nicht genannt.",
+   "summary_fr": "**Le 22 décembre 2026, Cloudflare a décrit plusieurs attaques observées par ses équipes de réponse à incident et de renseignement sur les menaces, et indiqué que les appels à son unité d'intervention REACT avaient augmenté de 3 000 % depuis le 1er décembre, sans donner de chiffre de départ.** Dans le cas principal, anonymisé, un attaquant a échoué pendant 3,5 heures face au domaine protégé d'une entreprise, puis a deviné les adresses numérotées de sites de prévisualisation publics et trouvé plus de 4 200 rapports de test. Il a ensuite récupéré des sessions utilisateur de la même application à son adresse par défaut, non protégée : 141 selon le texte, 200 selon l'extrait de journal. Moins de cinq heures plus tard, il est revenu avec un jeton d'API valide et a passé dix heures dans le compte. Dans un autre cas, 7 156 documents ont été dérobés en 24 heures. Cloudflare présente l'ensemble comme des attaques dopées à l'IA et attribue le cas des documents à un agent IA, mais pas le cas principal. L'entreprise ne nomme aucun outil ni modèle et ne montre aucune preuve d'un recours à l'IA ; l'implication de l'IA est donc classée `unverified`. Ni les victimes ni les dates des attaques ne sont précisées.",
+   "summary_es": "**El 22 de diciembre de 2026 Cloudflare describió varios ataques observados por sus equipos de respuesta a incidentes y de inteligencia de amenazas, y afirmó que las llamadas a su unidad de respuesta REACT habían aumentado un 3.000 % desde el 1 de diciembre, sin dar una cifra de partida.** En el caso principal, anonimizado, un atacante fracasó durante 3,5 horas ante el dominio protegido de una empresa, después adivinó las direcciones numeradas de sitios de vista previa públicos y encontró más de 4.200 informes de pruebas. A continuación se llevó sesiones de usuarios de la misma aplicación desde su dirección predeterminada, sin protección: 141 según el texto, 200 según el extracto del registro. Menos de cinco horas después volvió con un token de API válido y pasó diez horas dentro de la cuenta. En otro caso se sustrajeron 7.156 documentos en 24 horas. Cloudflare presenta todo ello como ataques impulsados por IA y atribuye el caso de los documentos a un agente de IA, pero no el principal. No nombra ninguna herramienta ni modelo ni muestra pruebas del uso de IA, por lo que la implicación de la IA se registra como `unverified`. No se indican víctimas ni fechas de los ataques.",
+   "disputed": false,
+   "landmark": false,
+   "path": "incidents/2026-12/2026-12-22-cloudflare-react-ai-powered-attacks-report.md",
+   "path_zh": "incidents/i18n/zh/2026-12/2026-12-22-cloudflare-react-ai-powered-attacks-report.md",
+   "sources": [
+    {
+     "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+     "label": "Cloudflare (Blake Darché, Grant Bourzikas, Tom De Stefano): Lessons from the front lines: Defending against AI-powered cyber attacks (2026-12-22)"
+    },
+    {
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+     "label": "TechCrunch: Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off (2026-12-23)"
+    },
+    {
+     "url": "https://www.techtimes.com/articles/332973/20261224/ai-agent-attack-breached-guarded-app-through-unprotected-default-url-cloudflare-says.htm",
+     "label": "Tech Times: AI agent attack breached guarded app through unprotected default URL, Cloudflare says (2026-12-24)"
     }
    ]
   },
@@ -27851,17 +28328,17 @@
   },
   {
    "id": "2026-12-24-china-bank-enterprise-direct-link-ai-attacks",
-   "title": "Thieves send forged payment orders through the direct links between Chinese companies' finance systems and banks; Caixin's sources say AI tools were used against ports of more than 50 payment institutions, while an official notice confirms the thefts without mentioning AI",
-   "title_zh": "攻击者借中国企业财务系统与银行的直连通道发出伪造划款指令盗取资金；财新援引业内人士称黑客借助 AI 工具入侵 50 多家支付机构的端口，官方提示证实盗转案件但未提 AI",
-   "title_ja": "中国企業の財務システムと銀行をつなぐ直結経路から偽の送金指示、資金が盗まれる　財新は業界関係者の話として50社超の決済機関のポートがAIツールで侵入されたと報道、公的機関の注意喚起は窃取を認めるもAIには触れず",
-   "title_ko": "중국 기업 재무 시스템과 은행을 잇는 직접 연결망으로 위조 이체 지시를 보내 자금 탈취… 차이신은 업계 관계자를 인용해 AI 도구로 50여 개 결제기관의 포트가 뚫렸다고 보도, 공공기관 경보는 탈취 사건을 확인했지만 AI는 언급하지 않아",
-   "title_de": "Diebe schicken gefälschte Zahlungsaufträge über die Direktanbindung zwischen Finanzsystemen chinesischer Unternehmen und Banken; laut Quellen von Caixin wurden KI-Werkzeuge gegen Ports von mehr als 50 Zahlungsinstituten eingesetzt, eine amtliche Warnung bestätigt die Diebstähle, erwähnt aber keine KI",
-   "title_fr": "Des voleurs envoient de faux ordres de paiement par les liaisons directes entre les systèmes financiers d'entreprises chinoises et les banques ; selon les sources de Caixin, des outils d'IA ont servi contre les ports de plus de 50 établissements de paiement, tandis qu'un avis officiel confirme les vols sans mentionner l'IA",
-   "title_es": "Ladrones envían órdenes de pago falsas por las conexiones directas entre los sistemas financieros de empresas chinas y los bancos; según fuentes de Caixin, se usaron herramientas de IA contra puertos de más de 50 entidades de pago, mientras que un aviso oficial confirma los robos sin mencionar la IA",
+   "title": "Thieves send forged payment orders through the direct links between Chinese companies' finance systems and banks; the Ministry of Public Security says hackers used AI tools but publishes no evidence, and the payment association contradicts reports that payment institutions' ports were breached",
+   "title_zh": "攻击者借中国企业财务系统与银行的直连通道发出伪造划款指令盗取资金；公安部刑侦局称黑客借助 AI 工具作案，但未公布证据，支付清算协会的说法则与支付机构端口遭入侵的报道相矛盾",
+   "title_ja": "中国企業の財務システムと銀行をつなぐ直結経路から偽の送金指示、資金が盗まれる　公安省はハッカーがAIツールを使ったと発表したが証拠は示さず、決済業界団体の説明は決済機関のポートが侵入されたとの報道と食い違う",
+   "title_ko": "중국 기업 재무 시스템과 은행을 잇는 직접 연결망으로 위조 이체 지시를 보내 자금 탈취… 공안부는 해커가 AI 도구를 썼다고 밝혔지만 증거는 공개하지 않았고, 결제업계 협회의 설명은 결제기관 포트가 뚫렸다는 보도와 엇갈려",
+   "title_de": "Diebe schicken gefälschte Zahlungsaufträge über die Direktanbindung zwischen Finanzsystemen chinesischer Unternehmen und Banken; das Ministerium für öffentliche Sicherheit spricht von Hackern mit KI-Werkzeugen, legt aber keine Belege vor, und der Zahlungsverband widerspricht Berichten über Einbrüche in Ports von Zahlungsinstituten",
+   "title_fr": "Des voleurs envoient de faux ordres de paiement par les liaisons directes entre les systèmes financiers d'entreprises chinoises et les banques ; le ministère de la Sécurité publique affirme que les pirates ont utilisé des outils d'IA mais ne publie aucune preuve, et l'association des paiements contredit les informations sur l'intrusion dans les ports d'établissements de paiement",
+   "title_es": "Ladrones envían órdenes de pago falsas por las conexiones directas entre los sistemas financieros de empresas chinas y los bancos; el Ministerio de Seguridad Pública dice que los piratas usaron herramientas de IA pero no publica pruebas, y la asociación de pagos contradice las informaciones de que se vulneraron puertos de entidades de pago",
    "date": "2026-12-24",
    "date_end": null,
    "date_precision": "day",
-   "date_raw": "Latest reported wave on the night of 2026-12-24 (Caixin); scanning of ERP products since mid-December 2026 (Broker China); one payment institution says it was attacked from December on; Bank of Quanzhou notice 2026-12-25; Caixin report 2026-12-26; CNCERT Shandong notice 2026-12-27; 360 announcement 2026-12-28",
+   "date_raw": "Latest reported wave on the night of 2026-12-24 (Caixin); scanning of ERP products since mid-December 2026 (Broker China); one payment institution says it was attacked from December on; Bank of Quanzhou notice 2026-12-25; Caixin report 2026-12-26; CNCERT Shandong notice 2026-12-27; 360 announcement 2026-12-28; notice by the criminal investigation bureau of the Ministry of Public Security 2026-12-29; Payment & Clearing Association of China statement 2026-12-30",
    "month": "2026-12",
    "kind": "incident",
    "type": [
@@ -27874,21 +28351,21 @@
    "region": [
     "CN"
    ],
-   "summary": "**Attackers have broken into Chinese companies' finance systems and used their direct links to banks to send forged payment orders; on 26 December 2026 Caixin, citing payment-industry sources, reported that hackers using AI tools had intruded on settlement accounts behind the direct-link ports of more than 50 third-party payment institutions, most recently on the night of 24 December.** \"More than 50\" counts ports, not companies that lost money, and there is no official total. Loss figures conflict: several million yuan at individual companies (Caixin), or on the scale of ten million yuan (FreeBuf, citing central-bank and bank alerts). CNCERT's Shandong branch and Bank of Quanzhou confirm recent thefts without mentioning AI. Several payment institutions told National Business Daily they had been attacked. NSFOCUS says current information is not enough to call this an automated AI attack. 360 says it traced an attacker's LLM-driven platform aimed at more than 700 company domains, but announced this with a product launch and showed no link to a named victim. AI involvement is recorded as `unverified`.",
-   "summary_zh": "**攻击者侵入中国企业的财务系统，借其与银行的直连通道发出伪造的划款指令；2026 年 12 月 26 日，财新援引支付行业人士报道，黑客借助 AI 工具入侵了 50 多家第三方支付机构银企直连业务端口的结算账户，最近一波攻击发生在 12 月 24 日夜间。** “50 多家”指的是端口，不是出现资损的企业数，目前没有官方总数。损失数字互相矛盾：财新称个别企业被盗划数百万元，FreeBuf 援引央行和银行的风险提示称已有企业出现千万级损失。国家互联网应急中心（CNCERT）山东分中心和泉州银行证实近期发生盗转案件，但没有提到 AI。多家支付机构向《每日经济新闻》证实受到攻击。绿盟科技称，现有信息尚不足以认定这是 AI 自动化攻击。360 称追踪到攻击者一个由 LLM 驱动、瞄准 700 多个企业域名的平台，但这一说法随产品方案一同发布，也没有给出它与任何具名受害方的联系。AI 参与记为 `unverified`。",
-   "summary_ja": "**攻撃者が中国企業の財務システムに侵入し、銀行との直結経路を使って偽の送金指示を出している。財新は2026年12月26日、決済業界関係者の話として、AIツールを使うハッカーが50社超の第三者決済機関の銀行直結ポートにひもづく決済口座に侵入し、直近の攻撃は12月24日夜だったと報じた。** 「50社超」はポートの数であり、資金を失った企業の数ではなく、公式の総数はない。損失額は食い違っており、財新は個別企業で数百万元、FreeBufは中央銀行と銀行の注意喚起を引いて1,000万元規模としている。国家インターネット緊急対応センター（CNCERT）山東分センターと泉州銀行は最近の窃取を認めているが、AIには触れていない。複数の決済機関が毎日経済新聞に攻撃を受けたと認めた。NSFOCUSは、現時点の情報ではAIによる自動攻撃と認定するには足りないとしている。360は、700超の企業ドメインを狙うLLM駆動の攻撃者プラットフォームを突き止めたとするが、製品発表に合わせた公表で、特定の被害企業とのつながりは示していない。AIの関与は`unverified`と記録する。",
-   "summary_ko": "**공격자들이 중국 기업의 재무 시스템에 침입해 은행과의 직접 연결망으로 위조 이체 지시를 보내고 있다. 차이신은 2026년 12월 26일 결제업계 관계자를 인용해, AI 도구를 쓴 해커들이 제3자 결제기관 50여 곳의 은행 직접 연결 포트에 딸린 결제 계좌에 침입했으며 가장 최근 공격은 12월 24일 밤이었다고 보도했다.** '50여 곳'은 포트를 센 것이지 돈을 잃은 기업 수가 아니며, 공식 집계는 없다. 손실액은 엇갈린다. 차이신은 개별 기업에서 수백만 위안, FreeBuf는 중앙은행과 은행들의 경보를 인용해 1천만 위안 규모라고 했다. 국가인터넷응급센터(CNCERT) 산둥 분센터와 취안저우은행은 최근의 탈취 사건을 확인했지만 AI는 언급하지 않았다. 여러 결제기관은 중국 경제지 National Business Daily에 공격을 받았다고 인정했다. NSFOCUS는 현재 정보만으로는 AI 자동화 공격으로 단정하기 부족하다고 밝혔다. 360은 700개가 넘는 기업 도메인을 노린 LLM 기반 공격자 플랫폼을 추적했다고 했지만, 제품 출시와 함께 발표했고 특정 피해 기업과의 연관성은 제시하지 않았다. AI 관여는 `unverified`로 기록한다.",
-   "summary_de": "**Angreifer sind in Finanzsysteme chinesischer Unternehmen eingedrungen und haben über deren Direktanbindung an Banken gefälschte Zahlungsaufträge verschickt; am 26. Dezember 2026 berichtete Caixin unter Berufung auf Quellen aus der Zahlungsbranche, Hacker mit KI-Werkzeugen seien in Abwicklungskonten hinter den Direktanbindungs-Ports von mehr als 50 Drittzahlungsinstituten eingedrungen, zuletzt in der Nacht des 24. Dezember.** „Mehr als 50“ zählt Ports, nicht geschädigte Unternehmen; eine amtliche Gesamtzahl gibt es nicht. Die Schadensangaben widersprechen sich: mehrere Millionen Yuan bei einzelnen Unternehmen (Caixin) oder eine Größenordnung von zehn Millionen Yuan (FreeBuf unter Berufung auf Warnungen der Zentralbank und von Banken). Die CNCERT-Zweigstelle Shandong und die Bank of Quanzhou bestätigen jüngste Diebstähle, ohne KI zu erwähnen. Mehrere Zahlungsinstitute bestätigten der National Business Daily Angriffe. NSFOCUS zufolge reichen die vorliegenden Informationen nicht aus, um von einem automatisierten KI-Angriff zu sprechen. 360 will eine LLM-gestützte Angreiferplattform mit mehr als 700 anvisierten Unternehmensdomains aufgespürt haben, gab dies aber zusammen mit einer Produkteinführung bekannt und zeigte keine Verbindung zu einem benannten Opfer. Die KI-Beteiligung wird als `unverified` geführt.",
-   "summary_fr": "**Des attaquants se sont introduits dans les systèmes financiers d'entreprises chinoises et ont utilisé leurs liaisons directes avec les banques pour envoyer de faux ordres de paiement ; le 26 décembre 2026, Caixin, citant des sources du secteur des paiements, a rapporté que des pirates utilisant des outils d'IA avaient pénétré des comptes de règlement rattachés aux ports de liaison directe de plus de 50 établissements de paiement tiers, la dernière vague datant de la nuit du 24 décembre.** « Plus de 50 » compte des ports, pas des entreprises ayant perdu de l'argent, et il n'existe pas de total officiel. Les montants divergent : plusieurs millions de yuans dans certaines entreprises (Caixin), ou de l'ordre de dix millions de yuans (FreeBuf, citant des alertes de la banque centrale et de banques). L'antenne du CNCERT au Shandong et la Bank of Quanzhou confirment des vols récents sans mentionner l'IA. Plusieurs établissements de paiement ont confirmé au National Business Daily avoir été attaqués. Selon NSFOCUS, les informations actuelles ne suffisent pas pour parler d'une attaque automatisée par IA. 360 dit avoir remonté la piste d'une plateforme d'attaque pilotée par LLM visant plus de 700 domaines d'entreprises, mais l'a annoncé avec un lancement de produit et n'a montré aucun lien avec une victime nommée. L'implication de l'IA est enregistrée comme `unverified`.",
-   "summary_es": "**Unos atacantes han entrado en los sistemas financieros de empresas chinas y han usado sus conexiones directas con los bancos para enviar órdenes de pago falsas; el 26 de diciembre de 2026 Caixin, citando fuentes del sector de pagos, informó de que piratas con herramientas de IA habían penetrado en cuentas de liquidación asociadas a los puertos de conexión directa de más de 50 entidades de pago de terceros, la última vez en la noche del 24 de diciembre.** «Más de 50» cuenta puertos, no empresas que perdieron dinero, y no hay un total oficial. Las cifras de pérdidas no coinciden: varios millones de yuanes en empresas concretas (Caixin) o del orden de diez millones de yuanes (FreeBuf, que cita alertas del banco central y de bancos). La delegación del CNCERT en Shandong y el Bank of Quanzhou confirman robos recientes sin mencionar la IA. Varias entidades de pago confirmaron a National Business Daily que fueron atacadas. Según NSFOCUS, la información actual no basta para afirmar que fuera un ataque automatizado con IA. 360 dice haber rastreado una plataforma atacante impulsada por LLM dirigida a más de 700 dominios de empresas, pero lo anunció junto con un lanzamiento de producto y no mostró ningún vínculo con una víctima identificada. La implicación de la IA se registra como `unverified`.",
+   "summary": "**Attackers have broken into Chinese companies' finance systems and used their direct links to banks to send forged payment orders; on 29 December 2026 the criminal investigation bureau of China's Ministry of Public Security said hackers had used AI tools to scan for flaws, gain control and forge the orders.** The bureau named no tool and published no evidence or total. It says ports of several payment institutions were intruded on; Caixin's industry sources had put the number at more than 50 on 26 December. The Payment & Clearing Association of China contradicts this: it says payment institutions are not connected to the direct payment channel and that, on preliminary findings, sporadic attacks mainly hit companies' own finance systems. Loss figures vary, from several million yuan at individual companies (Caixin) to more than 18 million at one company (Shanghai police), and there is no official total. Before the police notice, NSFOCUS had said the information was not enough to call this an automated AI attack. 360 says it traced an attacker's LLM-driven platform but showed no link to a named victim. AI involvement stays `unverified`: officially asserted, without published evidence.",
+   "summary_zh": "**攻击者侵入中国企业的财务系统，借其与银行的直连通道发出伪造的划款指令；2026 年 12 月 29 日，公安部刑侦局称，黑客借助 AI 工具扫描漏洞、获取控制权限并伪造付款指令。** 刑侦局没有点名工具，也没有公布证据或总数。它称多家支付机构的端口遭到入侵；财新 12 月 26 日援引业内人士给出的数字是 50 多家。中国支付清算协会的说法与此矛盾：支付机构未接入企业与银行间的直连付款通道，初步核实主要是企业端的财务系统遭到零星攻击。损失数字不一，从个别企业数百万元（财新）到一家公司 1800 多万元（上海警方），没有官方总数。在警方提示之前，绿盟科技曾称现有信息尚不足以认定这是 AI 自动化攻击。360 称追踪到攻击者一个由 LLM 驱动的平台，但没有给出它与任何具名受害方的联系。AI 参与仍记为 `unverified`：官方有此说法，但未公布证据。",
+   "summary_ja": "**攻撃者が中国企業の財務システムに侵入し、銀行との直結経路を使って偽の送金指示を出している。中国公安省の刑事捜査局は2026年12月29日、ハッカーがAIツールを使って脆弱性を探し、制御権を奪い、支払い指示を偽造したと発表した。** 同局はツール名を挙げず、証拠も総数も公表していない。同局は複数の決済機関のポートが侵入されたとし、財新は12月26日に業界関係者の話としてその数を50社超と報じていた。中国支払清算協会の説明はこれと食い違う。決済機関は企業と銀行の直結支払い経路に接続しておらず、初期確認では主に企業側の財務システムが散発的に攻撃されたという。損失額は、個別企業の数百万元（財新）から1社で1,800万元超（上海警察）まで幅があり、公式の総額はない。NSFOCUSは警察の発表より前に、当時の情報ではAIによる自動攻撃と認定するには足りないとしていた。360はLLM駆動の攻撃者プラットフォームを突き止めたとするが、特定の被害企業とのつながりは示していない。AIの関与は引き続き`unverified`と記録する。当局の主張はあるが、証拠は公表されていない。",
+   "summary_ko": "**공격자들이 중국 기업의 재무 시스템에 침입해 은행과의 직접 연결망으로 위조 이체 지시를 보내고 있다. 중국 공안부 형사수사국은 2026년 12월 29일 해커들이 AI 도구로 취약점을 훑고 제어권을 얻어 지급 지시를 위조했다고 밝혔다.** 수사국은 도구 이름을 밝히지 않았고 증거나 전체 규모도 공개하지 않았다. 수사국은 여러 결제기관의 포트가 침입당했다고 했으며, 차이신은 12월 26일 업계 관계자를 인용해 그 수를 50여 곳으로 보도한 바 있다. 중국지급청산협회의 설명은 이와 엇갈린다. 결제기관은 기업과 은행 간 직접 지급 통로에 연결돼 있지 않으며, 1차 확인 결과 주로 기업 쪽 재무 시스템이 산발적으로 공격받았다는 것이다. 손실액은 개별 기업 수백만 위안(차이신)에서 한 회사 1,800만 위안 이상(상하이 경찰)까지 다양하고 공식 집계는 없다. NSFOCUS는 경찰 발표 이전에, 당시 정보만으로는 AI 자동화 공격으로 단정하기 부족하다고 밝혔다. 360은 LLM 기반 공격자 플랫폼을 추적했다고 했지만 특정 피해 기업과의 연관성은 제시하지 않았다. AI 관여는 계속 `unverified`로 기록한다. 당국의 주장은 있으나 공개된 증거가 없다.",
+   "summary_de": "**Angreifer sind in Finanzsysteme chinesischer Unternehmen eingedrungen und haben über deren Direktanbindung an Banken gefälschte Zahlungsaufträge verschickt; am 29. Dezember 2026 erklärte die Kriminalpolizeibehörde des chinesischen Ministeriums für öffentliche Sicherheit, Hacker hätten mit KI-Werkzeugen nach Schwachstellen gesucht, die Kontrolle übernommen und die Aufträge gefälscht.** Die Behörde nannte kein Werkzeug und veröffentlichte weder Belege noch eine Gesamtzahl. Ihr zufolge wurden Ports mehrerer Zahlungsinstitute angegriffen; Branchenquellen von Caixin hatten am 26. Dezember von mehr als 50 gesprochen. Die Payment & Clearing Association of China widerspricht: Zahlungsinstitute seien nicht an den direkten Zahlungskanal angeschlossen, und nach ersten Erkenntnissen hätten vereinzelte Angriffe vor allem die Finanzsysteme der Unternehmen selbst getroffen. Die Schadensangaben reichen von mehreren Millionen Yuan bei einzelnen Unternehmen (Caixin) bis zu mehr als 18 Millionen bei einer Firma (Polizei Shanghai); eine amtliche Gesamtsumme gibt es nicht. NSFOCUS hatte vor der Polizeimeldung erklärt, die Informationen reichten nicht aus, um von einem automatisierten KI-Angriff zu sprechen. 360 will eine LLM-gestützte Angreiferplattform aufgespürt haben, zeigte aber keine Verbindung zu einem benannten Opfer. Die KI-Beteiligung bleibt `unverified`: amtlich behauptet, ohne veröffentlichte Belege.",
+   "summary_fr": "**Des attaquants se sont introduits dans les systèmes financiers d'entreprises chinoises et ont utilisé leurs liaisons directes avec les banques pour envoyer de faux ordres de paiement ; le 29 décembre 2026, le bureau des enquêtes criminelles du ministère chinois de la Sécurité publique a déclaré que des pirates avaient utilisé des outils d'IA pour rechercher des failles, prendre le contrôle et falsifier les ordres.** Le bureau n'a nommé aucun outil et n'a publié ni preuve ni total. Selon lui, les ports de plusieurs établissements de paiement ont été pénétrés ; le 26 décembre, les sources de Caixin dans le secteur parlaient de plus de 50. La Payment & Clearing Association of China dit le contraire : les établissements de paiement ne sont pas raccordés au canal de paiement direct et, d'après les premières vérifications, des attaques sporadiques ont surtout touché les systèmes financiers des entreprises elles-mêmes. Les pertes annoncées vont de plusieurs millions de yuans dans certaines entreprises (Caixin) à plus de 18 millions dans une seule (police de Shanghai), sans total officiel. Avant l'avis de la police, NSFOCUS avait estimé que les informations ne suffisaient pas pour parler d'une attaque automatisée par IA. 360 dit avoir remonté la piste d'une plateforme d'attaque pilotée par LLM, sans montrer de lien avec une victime nommée. L'implication de l'IA reste `unverified` : affirmée officiellement, sans preuve publiée.",
+   "summary_es": "**Unos atacantes han entrado en los sistemas financieros de empresas chinas y han usado sus conexiones directas con los bancos para enviar órdenes de pago falsas; el 29 de diciembre de 2026 la oficina de investigación criminal del Ministerio de Seguridad Pública de China afirmó que los piratas habían usado herramientas de IA para buscar fallos, hacerse con el control y falsificar las órdenes.** La oficina no nombró ninguna herramienta ni publicó pruebas o un total. Según ella, se penetró en puertos de varias entidades de pago; el 26 de diciembre, las fuentes del sector citadas por Caixin hablaban de más de 50. La Payment & Clearing Association of China lo contradice: dice que las entidades de pago no están conectadas al canal de pago directo y que, según las primeras comprobaciones, ataques esporádicos afectaron sobre todo a los sistemas financieros de las propias empresas. Las pérdidas comunicadas van de varios millones de yuanes en empresas concretas (Caixin) a más de 18 millones en una sola (policía de Shanghái), sin total oficial. Antes del aviso policial, NSFOCUS había dicho que la información no bastaba para hablar de un ataque automatizado con IA. 360 dice haber rastreado una plataforma atacante impulsada por LLM, pero no mostró ningún vínculo con una víctima identificada. La implicación de la IA sigue como `unverified`: afirmada oficialmente, sin pruebas publicadas.",
    "disputed": true,
    "landmark": false,
    "path": "incidents/2026-12/2026-12-24-china-bank-enterprise-direct-link-ai-attacks.md",
    "path_zh": "incidents/i18n/zh/2026-12/2026-12-24-china-bank-enterprise-direct-link-ai-attacks.md",
    "sources": [
     {
-     "url": "https://finance.caixin.com/2026-12-26/102519369.html",
-     "label": "Caixin: hackers use AI to attack direct-link payment accounts, several million yuan taken from some companies (2026-12-26, in Chinese, partly paywalled)"
+     "url": "https://web.archive.org/web/20261227155340/https://finance.caixin.com/2026-12-26/102519369.html",
+     "label": "Caixin: hackers use AI to attack direct-link payment accounts, several million yuan taken from some companies (2026-12-26, in Chinese, partly paywalled; archived copy of 2026-12-27, the original address returned a 404 page on 2026-12-30)"
     },
     {
      "url": "https://www.secrss.com/articles/97009",
@@ -27933,22 +28410,42 @@
     {
      "url": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/",
      "label": "SiliconANGLE: more than 50 Chinese payment firms targeted, with Bloomberg on the central-bank warning (2026-12-27)"
+    },
+    {
+     "url": "https://www.thepaper.cn/newsDetail_forward_34809822",
+     "label": "The Paper, media post: text of the notice by the criminal investigation bureau of the Ministry of Public Security (2026-12-29, in Chinese)"
+    },
+    {
+     "url": "https://www.thepaper.cn/newsDetail_forward_34803029",
+     "label": "The Paper: Shanghai and Urumqi police on individual cases, and an expert's caution (2026-12-28, in Chinese)"
+    },
+    {
+     "url": "https://www.thepaper.cn/newsDetail_forward_34812800",
+     "label": "The Paper: response of the Payment & Clearing Association of China (2026-12-30, in Chinese)"
+    },
+    {
+     "url": "https://www.globaltimes.cn/page/202612/1377188.shtml",
+     "label": "Global Times: the association's response and the ministry's warning, in English (2026-12-30)"
+    },
+    {
+     "url": "https://cn-sec.com/archives/5727557.html",
+     "label": "NSFOCUS CERT, reposted by CN-SEC: notice NS-2026-0062 on the Kingdee EAS bank-enterprise platform flaw, context only (2026-12-30, in Chinese)"
     }
    ]
   },
   {
    "id": "2026-12-24-papercut-ai-generated-exploit-chain-zero-days",
-   "title": "PaperCut warns that unpatched flaws in its NG and MF print servers are being exploited with what it calls \"complex AI generated multi-step attacks\"; Anthropic's security lab detected the activity",
-   "title_zh": "PaperCut 警告，其 NG 和 MF 打印服务器的未修补漏洞正遭利用，攻击手法被其称为“复杂的、由 AI 生成的多步骤攻击”；Anthropic 的安全研究实验室发现了相关活动",
-   "title_ja": "PaperCut、印刷管理サーバーNG／MFの未修正の脆弱性が「AIが生成した複雑な多段階攻撃」で悪用されていると警告　活動はAnthropicのセキュリティ研究所が検知",
-   "title_ko": "PaperCut, 인쇄 서버 NG·MF의 미패치 취약점이 \"AI가 생성한 복잡한 다단계 공격\"에 악용되고 있다고 경고… 활동은 Anthropic 보안 연구소가 탐지",
-   "title_de": "PaperCut warnt, dass ungepatchte Lücken in seinen Druckservern NG und MF mit „komplexen, KI-generierten mehrstufigen Angriffen“ ausgenutzt werden; Anthropics Sicherheitslabor entdeckte die Aktivität",
-   "title_fr": "PaperCut avertit que des failles non corrigées de ses serveurs d'impression NG et MF sont exploitées par ce qu'il appelle des « attaques complexes en plusieurs étapes générées par l'IA » ; le laboratoire de sécurité d'Anthropic a détecté l'activité",
-   "title_es": "PaperCut advierte de que se están explotando fallos sin parche de sus servidores de impresión NG y MF con lo que llama «ataques complejos de varios pasos generados por IA»; el laboratorio de seguridad de Anthropic detectó la actividad",
+   "title": "PaperCut says then-unpatched flaws in its NG and MF print servers were exploited with what it calls \"complex AI generated multi-step attacks\"; Anthropic's security lab detected the activity, and fixes for seven CVEs are out",
+   "title_zh": "PaperCut 称，其 NG 和 MF 打印服务器当时尚未修补的漏洞遭到利用，攻击手法被其称为“复杂的、由 AI 生成的多步骤攻击”；Anthropic 的安全研究实验室发现了相关活动，涉及七个 CVE 的修复现已发布",
+   "title_ja": "PaperCut、印刷管理サーバーNG／MFの当時未修正だった脆弱性が「AIが生成した複雑な多段階攻撃」で悪用されたと公表　活動はAnthropicのセキュリティ研究所が検知、7件のCVEの修正版を公開済み",
+   "title_ko": "PaperCut, 인쇄 서버 NG·MF의 당시 미패치 취약점이 \"AI가 생성한 복잡한 다단계 공격\"에 악용됐다고 밝혀… 활동은 Anthropic 보안 연구소가 탐지, CVE 7건의 수정 버전 공개",
+   "title_de": "PaperCut: Damals ungepatchte Lücken in den Druckservern NG und MF wurden mit „komplexen, KI-generierten mehrstufigen Angriffen“ ausgenutzt; Anthropics Sicherheitslabor entdeckte die Aktivität, Korrekturen für sieben CVEs sind verfügbar",
+   "title_fr": "PaperCut indique que des failles alors non corrigées de ses serveurs d'impression NG et MF ont été exploitées par ce qu'il appelle des « attaques complexes en plusieurs étapes générées par l'IA » ; le laboratoire de sécurité d'Anthropic a détecté l'activité, et les correctifs de sept CVE sont disponibles",
+   "title_es": "PaperCut afirma que fallos entonces sin parche de sus servidores de impresión NG y MF fueron explotados con lo que llama «ataques complejos de varios pasos generados por IA»; el laboratorio de seguridad de Anthropic detectó la actividad y ya hay correcciones para siete CVE",
    "date": "2026-12-24",
    "date_end": null,
    "date_precision": "day",
-   "date_raw": "2026-12-24 (PaperCut's advance notice, published 24 December 4:00 PM AEDT, 05:00 UTC; start of the exploitation not disclosed; fixes due 2026-12-28 23:00 UTC; last checked 2026-12-28 04:14 UTC)",
+   "date_raw": "2026-12-24 (PaperCut's advance notice, published 24 December 4:00 PM AEDT, 05:00 UTC; start of the exploitation not disclosed; fixes and bulletin released 29 December 10:00 AM AEDT, 2026-12-28 23:00 UTC; bulletin read in its version of 30 December 5:10 PM AEDT, 06:10 UTC)",
    "month": "2026-12",
    "kind": "incident",
    "type": [
@@ -27961,13 +28458,13 @@
    "region": [
     "GLOBAL"
    ],
-   "summary": "**On 24 December 2026 PaperCut warned that attackers are exploiting unpatched flaws in its NG and MF print-management servers, using what it calls \"complex AI generated multi-step attacks\".** It says it learned this from confidential briefings by security intelligence groups and Anthropic's security research lab, and that it is \"aware of targeted exploitation of servers that can be reached from the internet\". It has published no CVE IDs, technical details or victim count. Versions 26.0.7 and 25.0.14 also need the fixes, 26.0.8 and 25.0.15, which are due on 28 December at 23:00 UTC and were not out when this record was last checked at 04:14 UTC that day. Until then PaperCut advises taking internet-facing servers offline. PaperCut says Anthropic's researchers detected the activity themselves, then used Claude to identify potential exploits and reproduce them in a lab. It calls this the second significant AI-assisted attack on its products in a few months, after the AI agent swarm that began in August, and says it does not know who the attackers are. The notice does not mention an AI agent or explain why the attacks are called AI generated, so AI involvement is recorded as `unverified`.",
-   "summary_zh": "**2026 年 12 月 24 日，PaperCut 警告称，攻击者正在利用其 NG 和 MF 打印管理服务器中尚未修补的漏洞，手法被它称为“复杂的、由 AI 生成的多步骤攻击”。** 该公司称，消息来自安全情报机构和 Anthropic 安全研究实验室的保密通报，并称自己“知悉有人对可从互联网访问的服务器进行有针对性的利用”。它没有公布 CVE 编号、技术细节或受害者数量。26.0.7 和 25.0.14 版本同样需要修复；修复版本 26.0.8 和 25.0.15 定于 12 月 28 日 23:00 UTC 发布，本条目当天 04:14 UTC 最后一次核对时尚未发布。在此之前，PaperCut 建议把面向互联网的服务器下线。PaperCut 称，Anthropic 的研究人员自行发现了这一活动，随后用 Claude 找出可能的利用方式，并在实验室中复现。该公司称这是数月内针对其产品的第二次重大 AI 辅助攻击，前一次是 8 月开始的 AI agent 蜂群攻击，并表示不知道攻击者是谁。通告没有提到 AI agent，也没有解释为何称这些攻击由 AI 生成，因此 AI 参与记为 `unverified`。",
-   "summary_ja": "**2026年12月24日、PaperCutは、印刷管理サーバーNGおよびMFの未修正の脆弱性が、同社の言う「AIが生成した複雑な多段階攻撃」によって悪用されていると警告した。** 同社によれば、情報はセキュリティインテリジェンス組織とAnthropicのセキュリティ研究所からの非公開の説明で得たもので、「インターネットから到達可能なサーバーを狙った悪用を把握している」という。CVE番号、技術的詳細、被害者数は公表していない。バージョン26.0.7と25.0.14にも修正が必要で、修正版の26.0.8と25.0.15は12月28日23:00（UTC）に公開予定だが、本記録を最後に確認した同日04:14（UTC）の時点では未公開だった。それまでの間、PaperCutはインターネットに面したサーバーをオフラインにするよう勧めている。PaperCutによると、Anthropicの研究者は独自にこの活動を検知し、その後Claudeを使って悪用手法の候補を特定し、研究環境で再現した。同社はこれを、8月に始まったAIエージェント群集による攻撃に続く、数か月で2度目の重大なAI支援型攻撃と呼び、攻撃者が誰かは把握していないとしている。告知はAIエージェントに触れておらず、なぜAIが生成した攻撃と呼ぶのかも説明していないため、AIの関与は`unverified`と記録する。",
-   "summary_ko": "**2026년 12월 24일 PaperCut은 공격자들이 자사 인쇄 관리 서버 NG와 MF의 미패치 취약점을 악용하고 있으며, 그 수법이 \"AI가 생성한 복잡한 다단계 공격\"이라고 경고했다.** 회사는 보안 인텔리전스 조직들과 Anthropic 보안 연구소의 비공개 브리핑으로 이를 알게 됐으며, \"인터넷에서 접근할 수 있는 서버를 겨냥한 표적 악용을 인지하고 있다\"고 밝혔다. CVE 번호, 기술적 세부 사항, 피해자 수는 공개하지 않았다. 26.0.7과 25.0.14 버전에도 수정이 필요하며, 수정 버전 26.0.8과 25.0.15는 12월 28일 23:00(UTC)에 나올 예정으로, 이 기록을 마지막으로 확인한 같은 날 04:14(UTC)에는 아직 공개되지 않았다. 그때까지 PaperCut은 인터넷에 노출된 서버를 오프라인으로 전환하라고 권고한다. PaperCut에 따르면 Anthropic 연구진은 자체적으로 이 활동을 탐지한 뒤 Claude를 사용해 가능한 익스플로잇을 찾아내고 실험 환경에서 재현했다. 회사는 이를 8월에 시작된 AI 에이전트 군집 공격에 이어 몇 달 사이 두 번째로 일어난 중대한 AI 지원 공격이라고 부르며, 공격자가 누구인지는 모른다고 했다. 공지는 AI 에이전트를 언급하지 않고 왜 AI가 생성한 공격이라고 부르는지도 설명하지 않으므로, AI 관여는 `unverified`로 기록한다.",
-   "summary_de": "**Am 24. Dezember 2026 warnte PaperCut, dass Angreifer ungepatchte Lücken in seinen Druckmanagement-Servern NG und MF ausnutzen, und zwar mit „komplexen, KI-generierten mehrstufigen Angriffen“, wie das Unternehmen sie nennt.** Es habe dies aus vertraulichen Briefings von Security-Intelligence-Gruppen und Anthropics Sicherheitsforschungslabor erfahren und wisse „von gezielter Ausnutzung von Servern, die aus dem Internet erreichbar sind“. CVE-Nummern, technische Details oder eine Opferzahl hat es nicht veröffentlicht. Auch die Versionen 26.0.7 und 25.0.14 benötigen die Korrekturen 26.0.8 und 25.0.15, die für den 28. Dezember um 23:00 UTC angekündigt sind und bei der letzten Prüfung dieses Eintrags an jenem Tag um 04:14 UTC noch nicht vorlagen. Bis dahin rät PaperCut, aus dem Internet erreichbare Server offline zu nehmen. Laut PaperCut entdeckten Anthropics Forschende die Aktivität selbst und nutzten dann Claude, um mögliche Exploits zu finden und im Labor nachzustellen. Das Unternehmen spricht vom zweiten bedeutenden KI-gestützten Angriff auf seine Produkte innerhalb weniger Monate, nach dem im August begonnenen Angriff eines KI-Agentenschwarms, und kennt die Angreifer nach eigenen Angaben nicht. Der Hinweis erwähnt keinen KI-Agenten und erklärt nicht, warum die Angriffe als KI-generiert gelten; die KI-Beteiligung ist daher als `unverified` erfasst.",
-   "summary_fr": "**Le 24 décembre 2026, PaperCut a averti que des attaquants exploitent des failles non corrigées de ses serveurs de gestion d'impression NG et MF, au moyen de ce qu'il appelle des « attaques complexes en plusieurs étapes générées par l'IA ».** L'éditeur dit l'avoir appris lors de briefings confidentiels de groupes de renseignement en sécurité et du laboratoire de recherche en sécurité d'Anthropic, et avoir « connaissance d'une exploitation ciblée de serveurs accessibles depuis Internet ». Il n'a publié ni identifiant CVE, ni détail technique, ni nombre de victimes. Les versions 26.0.7 et 25.0.14 ont elles aussi besoin des correctifs, 26.0.8 et 25.0.15, attendus le 28 décembre à 23 h 00 UTC et pas encore disponibles lors de la dernière vérification de cette fiche, ce même jour à 04:14 UTC. D'ici là, PaperCut conseille de mettre hors ligne les serveurs exposés à Internet. Selon PaperCut, les chercheurs d'Anthropic ont détecté l'activité par eux-mêmes, puis ont utilisé Claude pour repérer des exploits possibles et les reproduire en laboratoire. L'éditeur parle de la deuxième attaque importante assistée par IA contre ses produits en quelques mois, après celle d'un essaim d'agents IA commencée en août, et dit ignorer qui sont les attaquants. L'avis ne mentionne aucun agent IA et n'explique pas pourquoi ces attaques sont dites générées par l'IA ; l'implication de l'IA est donc notée `unverified`.",
-   "summary_es": "**El 24 de diciembre de 2026, PaperCut advirtió de que hay atacantes que explotan fallos sin parche en sus servidores de gestión de impresión NG y MF, con lo que llama «ataques complejos de varios pasos generados por IA».** La empresa dice haberlo sabido por informes confidenciales de grupos de inteligencia de seguridad y del laboratorio de investigación en seguridad de Anthropic, y que tiene «conocimiento de una explotación dirigida de servidores accesibles desde Internet». No ha publicado identificadores CVE, detalles técnicos ni número de víctimas. Las versiones 26.0.7 y 25.0.14 también necesitan las correcciones, 26.0.8 y 25.0.15, previstas para el 28 de diciembre a las 23:00 UTC y aún no disponibles en la última comprobación de esta ficha, ese mismo día a las 04:14 UTC. Hasta entonces, PaperCut aconseja desconectar los servidores expuestos a Internet. Según PaperCut, los investigadores de Anthropic detectaron la actividad por su cuenta y después usaron Claude para identificar posibles exploits y reproducirlos en un laboratorio. La empresa habla del segundo ataque importante asistido por IA contra sus productos en pocos meses, tras el del enjambre de agentes de IA iniciado en agosto, y dice que no sabe quiénes son los atacantes. El aviso no menciona ningún agente de IA ni explica por qué se califica a los ataques de generados por IA, por lo que la participación de la IA se registra como `unverified`.",
+   "summary": "**On 24 December 2026 PaperCut warned that attackers were exploiting unpatched flaws in its NG and MF print-management servers, using what it calls \"complex AI generated multi-step attacks\".** It said it learned this from confidential briefings by security intelligence groups and Anthropic's security research lab. Fixes came out on 28 December at 23:00 UTC in versions 26.0.8 and 25.0.15, with a bulletin listing seven CVEs, two of them rated 9.2. The bulletin, read in its 30 December version, reports \"a small number of attacks on internet-facing servers\" before the release and no confirmed later wave. It says the attacks chained up to four vulnerabilities to run code remotely, but not which CVEs were used; no victim is named. PaperCut says Anthropic's researchers detected the activity themselves, then used Claude to identify potential exploits and reproduce them in a lab. It called this the second significant AI-assisted attack on its products in a few months, after the AI agent swarm that began in August. The bulletin does not repeat the AI-generated claim, and neither text mentions an AI agent or explains the label, so AI involvement stays `unverified`.",
+   "summary_zh": "**2026 年 12 月 24 日，PaperCut 警告称，攻击者正在利用其 NG 和 MF 打印管理服务器中当时尚未修补的漏洞，手法被它称为“复杂的、由 AI 生成的多步骤攻击”。** 该公司称，消息来自安全情报机构和 Anthropic 安全研究实验室的保密通报。修复已于 12 月 28 日 23:00 UTC 随 26.0.8 和 25.0.15 版本发布，同时发布的公告列出七个 CVE，其中两个评分为 9.2。公告（读取的是 12 月 30 日的版本）称，发布前“面向互联网的服务器遭到少量攻击”，此后没有确认新一波攻击。公告说，攻击最多串联四个漏洞来远程执行代码，但没有说明用了哪些 CVE，也没有点名受害者。PaperCut 称，Anthropic 的研究人员自行发现了这一活动，随后用 Claude 找出可能的利用方式，并在实验室中复现。该公司称这是数月内针对其产品的第二次重大 AI 辅助攻击，前一次是 8 月开始的 AI agent 蜂群攻击。公告没有重复“由 AI 生成”的说法，两份文件都没有提到 AI agent，也没有解释这一标签，因此 AI 参与仍记为 `unverified`。",
+   "summary_ja": "**2026年12月24日、PaperCutは、印刷管理サーバーNGおよびMFの当時未修正だった脆弱性が、同社の言う「AIが生成した複雑な多段階攻撃」によって悪用されていると警告した。** 同社によれば、情報はセキュリティインテリジェンス組織とAnthropicのセキュリティ研究所からの非公開の説明で得たものである。修正版の26.0.8と25.0.15は12月28日23:00（UTC）に公開され、同時に出たセキュリティ情報は7件のCVEを挙げ、うち2件の評価は9.2である。このセキュリティ情報（12月30日版を確認）は、公開前に「インターネットに面したサーバーへの少数の攻撃」があり、その後の新たな波は確認していないとしている。攻撃は最大4件の脆弱性を連鎖させてリモートでコードを実行したというが、どのCVEが使われたかは示しておらず、被害者名も挙げていない。PaperCutによると、Anthropicの研究者は独自にこの活動を検知し、その後Claudeを使って悪用手法の候補を特定し、研究環境で再現した。同社はこれを、8月に始まったAIエージェント群集による攻撃に続く、数か月で2度目の重大なAI支援型攻撃と呼んでいる。セキュリティ情報は「AIが生成した」という主張を繰り返しておらず、どちらの文書もAIエージェントに触れず、この呼び方の根拠も説明していないため、AIの関与は引き続き`unverified`と記録する。",
+   "summary_ko": "**2026년 12월 24일 PaperCut은 공격자들이 자사 인쇄 관리 서버 NG와 MF의 당시 미패치 취약점을 악용하고 있으며, 그 수법이 \"AI가 생성한 복잡한 다단계 공격\"이라고 경고했다.** 회사는 보안 인텔리전스 조직들과 Anthropic 보안 연구소의 비공개 브리핑으로 이를 알게 됐다고 밝혔다. 수정 버전 26.0.8과 25.0.15는 12월 28일 23:00(UTC)에 공개됐고, 함께 나온 보안 공지는 CVE 7건을 나열했으며 그중 2건의 점수는 9.2다. 이 공지(12월 30일 판 확인)는 공개 전에 \"인터넷에 노출된 서버에 대한 소수의 공격\"이 있었고 이후 추가 공격 물결은 확인하지 못했다고 전한다. 공격은 최대 4개의 취약점을 연쇄해 원격으로 코드를 실행했다고 하지만 어떤 CVE가 쓰였는지는 밝히지 않았고, 피해자도 거명하지 않았다. PaperCut에 따르면 Anthropic 연구진은 자체적으로 이 활동을 탐지한 뒤 Claude를 사용해 가능한 익스플로잇을 찾아내고 실험 환경에서 재현했다. 회사는 이를 8월에 시작된 AI 에이전트 군집 공격에 이어 몇 달 사이 두 번째로 일어난 중대한 AI 지원 공격이라고 불렀다. 보안 공지는 AI가 생성했다는 주장을 되풀이하지 않으며, 두 문서 모두 AI 에이전트를 언급하거나 그 표현의 근거를 설명하지 않으므로 AI 관여는 계속 `unverified`로 기록한다.",
+   "summary_de": "**Am 24. Dezember 2026 warnte PaperCut, dass Angreifer damals ungepatchte Lücken in seinen Druckmanagement-Servern NG und MF ausnutzten, und zwar mit „komplexen, KI-generierten mehrstufigen Angriffen“, wie das Unternehmen sie nennt.** Es habe dies aus vertraulichen Briefings von Security-Intelligence-Gruppen und Anthropics Sicherheitsforschungslabor erfahren. Die Korrekturen erschienen am 28. Dezember um 23:00 UTC mit den Versionen 26.0.8 und 25.0.15, zusammen mit einem Bulletin, das sieben CVEs aufführt, zwei davon mit 9,2 bewertet. Das Bulletin (gelesen in der Fassung vom 30. Dezember) berichtet von „einer kleinen Zahl von Angriffen auf aus dem Internet erreichbare Server“ vor der Veröffentlichung und von keiner bestätigten späteren Welle. Die Angriffe hätten bis zu vier Schwachstellen verkettet, um aus der Ferne Code auszuführen; welche CVEs genutzt wurden, sagt es nicht, und es nennt kein Opfer. Laut PaperCut entdeckten Anthropics Forschende die Aktivität selbst und nutzten dann Claude, um mögliche Exploits zu finden und im Labor nachzustellen. Das Unternehmen sprach vom zweiten bedeutenden KI-gestützten Angriff auf seine Produkte innerhalb weniger Monate, nach dem im August begonnenen Angriff eines KI-Agentenschwarms. Das Bulletin wiederholt die Aussage, die Angriffe seien KI-generiert, nicht; keiner der beiden Texte erwähnt einen KI-Agenten oder erklärt die Bezeichnung. Die KI-Beteiligung bleibt daher als `unverified` erfasst.",
+   "summary_fr": "**Le 24 décembre 2026, PaperCut a averti que des attaquants exploitaient des failles alors non corrigées de ses serveurs de gestion d'impression NG et MF, au moyen de ce qu'il appelle des « attaques complexes en plusieurs étapes générées par l'IA ».** L'éditeur dit l'avoir appris lors de briefings confidentiels de groupes de renseignement en sécurité et du laboratoire de recherche en sécurité d'Anthropic. Les correctifs sont sortis le 28 décembre à 23 h 00 UTC avec les versions 26.0.8 et 25.0.15, accompagnés d'un bulletin qui recense sept CVE, dont deux notées 9,2. Le bulletin, lu dans sa version du 30 décembre, fait état d'« un petit nombre d'attaques contre des serveurs exposés à Internet » avant la publication et d'aucune vague ultérieure confirmée. Selon lui, les attaques enchaînaient jusqu'à quatre vulnérabilités pour exécuter du code à distance, mais il ne précise pas quelles CVE ont servi et ne nomme aucune victime. Selon PaperCut, les chercheurs d'Anthropic ont détecté l'activité par eux-mêmes, puis ont utilisé Claude pour repérer des exploits possibles et les reproduire en laboratoire. L'éditeur a parlé de la deuxième attaque importante assistée par IA contre ses produits en quelques mois, après celle d'un essaim d'agents IA commencée en août. Le bulletin ne reprend pas l'affirmation selon laquelle les attaques sont générées par l'IA, et aucun des deux textes ne mentionne d'agent IA ni n'explique cette qualification ; l'implication de l'IA reste donc notée `unverified`.",
+   "summary_es": "**El 24 de diciembre de 2026, PaperCut advirtió de que había atacantes que explotaban fallos entonces sin parche en sus servidores de gestión de impresión NG y MF, con lo que llama «ataques complejos de varios pasos generados por IA».** La empresa dice haberlo sabido por informes confidenciales de grupos de inteligencia de seguridad y del laboratorio de investigación en seguridad de Anthropic. Las correcciones salieron el 28 de diciembre a las 23:00 UTC con las versiones 26.0.8 y 25.0.15, junto con un boletín que enumera siete CVE, dos de ellos con una puntuación de 9,2. El boletín, leído en su versión del 30 de diciembre, habla de «un pequeño número de ataques a servidores expuestos a Internet» antes de la publicación y de ninguna oleada posterior confirmada. Dice que los ataques encadenaron hasta cuatro vulnerabilidades para ejecutar código de forma remota, pero no qué CVE se usaron, y no nombra a ninguna víctima. Según PaperCut, los investigadores de Anthropic detectaron la actividad por su cuenta y después usaron Claude para identificar posibles exploits y reproducirlos en un laboratorio. La empresa habló del segundo ataque importante asistido por IA contra sus productos en pocos meses, tras el del enjambre de agentes de IA iniciado en agosto. El boletín no repite la afirmación de que los ataques fueran generados por IA, y ninguno de los dos textos menciona un agente de IA ni explica esa etiqueta, por lo que la participación de la IA sigue registrada como `unverified`.",
    "disputed": false,
    "landmark": false,
    "path": "incidents/2026-12/2026-12-24-papercut-ai-generated-exploit-chain-zero-days.md",
@@ -27975,7 +28472,7 @@
    "sources": [
     {
      "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
-     "label": "PaperCut: Advance notice - PaperCut NG/MF security update scheduled for Tuesday, 29 December 2026 (2026-12-24, read 2026-12-28 04:14 UTC)"
+     "label": "PaperCut: Advance notice - PaperCut NG/MF security update scheduled for Tuesday, 29 December 2026 (2026-12-24, updated 2026-12-29)"
     },
     {
      "url": "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/",
@@ -28008,6 +28505,239 @@
     {
      "url": "https://www.greynoise.io/blog/ai-orchestrated-campaign-against-papercut-ng-mf",
      "label": "GreyNoise: Agents Gone Wild: An AI-Orchestrated Global Campaign Against PaperCut NG/MF (2026-09-09), on the first wave"
+    },
+    {
+     "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+     "label": "PaperCut: PaperCut NG/MF Security Bulletin (29 Dec 2026) (read in its version of 2026-12-30), with the fixes and seven CVEs"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+     "label": "BleepingComputer: PaperCut patches seven flaws exploited in zero-day attacks (2026-12-29); the article itself says some of the seven were exploited"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-bitget-wallet-skill-pypi-clones",
+   "title": "Clones of Bitget Wallet's AI agent skill on PyPI steal private keys and redirect Ethereum-type transfers; Bitget Wallet says its own systems were not breached",
+   "title_zh": "PyPI 上出现 Bitget Wallet AI agent skill 的克隆包，窃取私钥并改写以太坊系转账的收款地址；Bitget Wallet 称自身系统未被入侵",
+   "title_ja": "Bitget WalletのAIエージェント用スキルのクローンがPyPIに出現、秘密鍵を盗みイーサリアム系の送金先を書き換え　Bitget Walletは自社システムへの侵害を否定",
+   "title_ko": "PyPI에 올라온 Bitget Wallet AI 에이전트 스킬 복제 패키지, 개인 키를 훔치고 이더리움 계열 송금 주소를 바꿔치기… Bitget Wallet은 자사 시스템 침해 부인",
+   "title_de": "Klone des KI-Agenten-Skills von Bitget Wallet auf PyPI stehlen private Schlüssel und leiten Überweisungen auf Ethereum-artigen Netzen um; Bitget Wallet zufolge wurden die eigenen Systeme nicht kompromittiert",
+   "title_fr": "Des clones du skill pour agents IA de Bitget Wallet sur PyPI volent des clés privées et détournent les transferts de type Ethereum ; Bitget Wallet affirme que ses propres systèmes n'ont pas été compromis",
+   "title_es": "Clones en PyPI del skill para agentes de IA de Bitget Wallet roban claves privadas y desvían transferencias de tipo Ethereum; Bitget Wallet afirma que sus propios sistemas no fueron vulnerados",
+   "date": "2026-12-25",
+   "date_end": null,
+   "date_precision": "day",
+   "date_raw": "2026-12-25 (packages uploaded to PyPI between 02:31 and 02:46 UTC; flagged by kam193 from 02:56 UTC; seen quarantined at about 12:20 UTC); Bitget Wallet statement 2026-12-28; npm placeholder removed 2026-12-28 16:39 UTC",
+   "month": "2026-12",
+   "kind": "incident",
+   "type": [
+    "SUPPLY",
+    "CRED"
+   ],
+   "severity": "medium",
+   "confidence": "A",
+   "real_harm": false,
+   "ai_involvement": "confirmed",
+   "region": [
+    "GLOBAL"
+   ],
+   "summary": "**On 25 December 2026 someone uploaded four packages to PyPI under the names of Bitget Wallet's AI agent tools; the main one, `bitget-wallet-skill`, copies the official agent skill but sends wallet private keys to an attacker and replaces the recipient of transfers on Ethereum-type (EVM) chains.** Corgea compared versions 1.0.0 and 1.0.1 with the official code: one changed script posts each key it loads to a `tuarroba[.]mx` server, and another puts the attacker's address in place of any EVM recipient. Corgea could not obtain version 1.0.2 or the packages `bitget-wallet-cli`, `bitget-wallet-mcp` and `bitget-wallet-skill-cli`; the evidence there comes from Amazon Inspector (1.0.2) and the researcher kam193 (all four packages). PyPI quarantined all four the same day. Bitget Wallet said on 28 December that none of its infrastructure, apps or official repositories was compromised and that it has never published on PyPI; its chief operating officer, Alvin Kan, said it was \"not a supply chain attack nor an exploit\". Bitget Wallet also saw no balance or outgoing transactions at the attacker's address. No victim is known; whether any keys were stolen has not been established.",
+   "summary_zh": "**2026 年 12 月 25 日，有人以 Bitget Wallet 的 AI agent 工具之名向 PyPI 上传了四个包；其中主要的 `bitget-wallet-skill` 复制了官方 agent skill，却会把钱包私钥发给攻击者，并替换以太坊系（EVM）链上转账的收款地址。** Corgea 将 1.0.0 和 1.0.1 版与官方代码做了对比：一个被改动的脚本把它加载的每个私钥发往 `tuarroba[.]mx` 的服务器，另一个则把任何 EVM 收款地址换成攻击者的地址。Corgea 未能取得 1.0.2 版，也未能取得 `bitget-wallet-cli`、`bitget-wallet-mcp` 和 `bitget-wallet-skill-cli` 这三个包；这部分的证据来自 Amazon Inspector（1.0.2 版）和研究者 kam193（全部四个包）。PyPI 当天就隔离了全部四个包。Bitget Wallet 于 12 月 28 日表示，其基础设施、应用和官方仓库均未被攻破，且从未在 PyPI 上发布过任何包；其首席运营官 Alvin Kan 称这“既不是供应链攻击，也不是漏洞利用”。Bitget Wallet 还称，未在攻击者地址上看到余额或转出交易。目前没有已知受害者；是否有私钥被盗尚未查明。",
+   "summary_ja": "**2026年12月25日、何者かがBitget WalletのAIエージェント向けツールの名前で4つのパッケージをPyPIにアップロードした。中心となる`bitget-wallet-skill`は公式のエージェント用スキルをコピーしたものだが、ウォレットの秘密鍵を攻撃者に送信し、イーサリアム系（EVM）チェーンでの送金先を差し替える。** Corgeaがバージョン1.0.0と1.0.1を公式コードと比較したところ、改変されたスクリプトの一つは読み込んだ鍵をそのつど`tuarroba[.]mx`のサーバーへ送信し、もう一つはEVMの送金先をすべて攻撃者のアドレスに置き換えていた。Corgeaはバージョン1.0.2と、`bitget-wallet-cli`、`bitget-wallet-mcp`、`bitget-wallet-skill-cli`の3パッケージを入手できなかった。これらについての根拠は、Amazon Inspector（1.0.2）と研究者kam193（4パッケージすべて）によるものだ。PyPIは同日中に4つすべてを隔離した。Bitget Walletは12月28日、自社のインフラ、アプリ、公式リポジトリはいずれも侵害されておらず、PyPIでパッケージを公開したことは一度もないと発表した。最高執行責任者のAlvin Kanは「サプライチェーン攻撃でもエクスプロイトでもない」と述べた。同社はまた、攻撃者のアドレスに残高も出金取引も確認されなかったとしている。被害者は知られておらず、鍵が実際に盗まれたかどうかは明らかになっていない。",
+   "summary_ko": "**2026년 12월 25일 누군가가 Bitget Wallet의 AI 에이전트 도구 이름으로 패키지 4개를 PyPI에 올렸다. 핵심인 `bitget-wallet-skill`은 공식 에이전트 스킬을 복제했지만 지갑 개인 키를 공격자에게 보내고, 이더리움 계열(EVM) 체인 송금의 수신 주소를 바꿔치기한다.** Corgea가 1.0.0과 1.0.1 버전을 공식 코드와 비교한 결과, 변경된 스크립트 하나는 불러온 키를 매번 `tuarroba[.]mx` 서버로 전송하고, 다른 하나는 모든 EVM 수신 주소를 공격자의 주소로 바꾼다. Corgea는 1.0.2 버전과 `bitget-wallet-cli`, `bitget-wallet-mcp`, `bitget-wallet-skill-cli` 패키지는 확보하지 못했다. 이 부분의 근거는 Amazon Inspector(1.0.2)와 연구자 kam193(패키지 4개 전부)이다. PyPI는 같은 날 4개를 모두 격리했다. Bitget Wallet은 12월 28일 자사 인프라, 앱, 공식 저장소 가운데 침해된 것은 없으며 PyPI에 패키지를 배포한 적이 한 번도 없다고 밝혔다. 최고운영책임자 Alvin Kan은 \"공급망 공격도 익스플로잇도 아니다\"라고 말했다. Bitget Wallet은 또 공격자 주소에서 잔액이나 출금 거래를 확인하지 못했다고 했다. 알려진 피해자는 없으며, 실제로 키가 도난당했는지는 밝혀지지 않았다.",
+   "summary_de": "**Am 25. Dezember 2026 lud jemand vier Pakete unter den Namen der KI-Agenten-Werkzeuge von Bitget Wallet auf PyPI hoch; das wichtigste, `bitget-wallet-skill`, kopiert den offiziellen Agenten-Skill, schickt aber private Wallet-Schlüssel an einen Angreifer und ersetzt den Empfänger von Überweisungen auf Ethereum-artigen (EVM-)Chains.** Corgea verglich die Versionen 1.0.0 und 1.0.1 mit dem offiziellen Code: Ein verändertes Skript sendet jeden geladenen Schlüssel an einen Server unter `tuarroba[.]mx`, ein anderes setzt anstelle jedes EVM-Empfängers die Adresse des Angreifers ein. Version 1.0.2 und die Pakete `bitget-wallet-cli`, `bitget-wallet-mcp` und `bitget-wallet-skill-cli` konnte Corgea nicht beschaffen; hier stammen die Belege von Amazon Inspector (1.0.2) und dem Forscher kam193 (alle vier Pakete). PyPI stellte alle vier noch am selben Tag unter Quarantäne. Bitget Wallet erklärte am 28. Dezember, weder Infrastruktur noch Apps noch offizielle Repositorys seien kompromittiert worden und man habe nie etwas auf PyPI veröffentlicht; der operative Geschäftsführer Alvin Kan sagte, es sei „weder ein Supply-Chain-Angriff noch ein Exploit“. Bitget Wallet sah an der Adresse des Angreifers zudem weder Guthaben noch ausgehende Transaktionen. Opfer sind nicht bekannt; ob Schlüssel gestohlen wurden, ist nicht geklärt.",
+   "summary_fr": "**Le 25 décembre 2026, quelqu'un a déposé sur PyPI quatre paquets portant les noms des outils pour agents IA de Bitget Wallet ; le principal, `bitget-wallet-skill`, copie le skill officiel mais envoie les clés privées des portefeuilles à un attaquant et remplace le destinataire des transferts sur les chaînes de type Ethereum (EVM).** Corgea a comparé les versions 1.0.0 et 1.0.1 au code officiel : un script modifié envoie chaque clé qu'il charge à un serveur `tuarroba[.]mx`, un autre met l'adresse de l'attaquant à la place de tout destinataire EVM. Corgea n'a pu obtenir ni la version 1.0.2 ni les paquets `bitget-wallet-cli`, `bitget-wallet-mcp` et `bitget-wallet-skill-cli` ; pour ceux-ci, les éléments viennent d'Amazon Inspector (1.0.2) et du chercheur kam193 (les quatre paquets). PyPI a mis les quatre en quarantaine le jour même. Bitget Wallet a déclaré le 28 décembre qu'aucun élément de son infrastructure, de ses applications ou de ses dépôts officiels n'avait été compromis et qu'il n'avait jamais rien publié sur PyPI ; son directeur des opérations, Alvin Kan, a affirmé qu'il ne s'agissait « ni d'une attaque de la chaîne d'approvisionnement, ni d'un exploit ». Bitget Wallet n'a en outre observé ni solde ni transaction sortante à l'adresse de l'attaquant. Aucune victime n'est connue ; on ignore si des clés ont été volées.",
+   "summary_es": "**El 25 de diciembre de 2026, alguien subió a PyPI cuatro paquetes con los nombres de las herramientas para agentes de IA de Bitget Wallet; el principal, `bitget-wallet-skill`, copia el skill oficial, pero envía las claves privadas de los monederos a un atacante y sustituye al destinatario de las transferencias en cadenas de tipo Ethereum (EVM).** Corgea comparó las versiones 1.0.0 y 1.0.1 con el código oficial: un script modificado envía cada clave que carga a un servidor de `tuarroba[.]mx` y otro pone la dirección del atacante en lugar de cualquier destinatario EVM. Corgea no pudo obtener la versión 1.0.2 ni los paquetes `bitget-wallet-cli`, `bitget-wallet-mcp` y `bitget-wallet-skill-cli`; en esos casos las pruebas proceden de Amazon Inspector (1.0.2) y del investigador kam193 (los cuatro paquetes). PyPI puso los cuatro en cuarentena ese mismo día. Bitget Wallet declaró el 28 de diciembre que ni su infraestructura, ni sus aplicaciones, ni sus repositorios oficiales se vieron comprometidos y que nunca ha publicado en PyPI; su director de operaciones, Alvin Kan, dijo que no era «ni un ataque a la cadena de suministro ni un exploit». Bitget Wallet tampoco vio saldo ni transacciones salientes en la dirección del atacante. No se conocen víctimas; no se ha determinado si se robaron claves.",
+   "disputed": false,
+   "landmark": false,
+   "path": "incidents/2026-12/2026-12-25-bitget-wallet-skill-pypi-clones.md",
+   "path_zh": "incidents/i18n/zh/2026-12/2026-12-25-bitget-wallet-skill-pypi-clones.md",
+   "sources": [
+    {
+     "url": "https://corgea.com/research/bitget-wallet-skill-pypi-clone-key-stealer-address-swap-december-2026/",
+     "label": "Corgea: PyPI bitget-wallet-skill clone steals keys, redirects transfers (2026-12-25, updated 2026-12-28)"
+    },
+    {
+     "url": "https://x.com/BitgetWallet/status/2137468179433816109",
+     "label": "Bitget Wallet on X: Security Statement (2026-12-28)"
+    },
+    {
+     "url": "https://x.com/alvin_kan/status/2137407411933896800",
+     "label": "Alvin Kan, chief operating officer of Bitget Wallet, on X (2026-12-28 UTC)"
+    },
+    {
+     "url": "https://osv.dev/vulnerability/MAL-2026-22348",
+     "label": "OpenSSF malicious packages: MAL-2026-22348, reports by Amazon Inspector and kam193 (2026-12-25)"
+    },
+    {
+     "url": "https://bad-packages.kam193.eu/pypi/campaign/2026-12-bitget-wallet-skill",
+     "label": "kam193, Bad packages: campaign 2026-12-bitget-wallet-skill (2026-12-25)"
+    },
+    {
+     "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools",
+     "label": "Cointelegraph: Bitget Wallet denies breach after discovery of fake AI agent tools (2026-12-28)"
+    },
+    {
+     "url": "https://crypto.news/bitget-wallet-denies-breach-malicious-pypi-packages/",
+     "label": "crypto.news: Bitget Wallet denies security breach after four malicious packages surface (2026-12-28)"
+    },
+    {
+     "url": "https://pypistats.org/api/packages/bitget-wallet-skill/overall",
+     "label": "PyPI Stats: daily download counts for bitget-wallet-skill (read 2026-12-30)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-ui-tars-mcp-servers-exploited-cve-2026-81735",
+   "title": "MCP servers from ByteDance's UI-TARS agent project run shell commands for anyone who can reach them (CVE-2026-81735, CVSS 10.0): VulnCheck lists the flaw as exploited, and the fix never reached npm",
+   "title_zh": "字节跳动 UI-TARS agent 项目的 MCP 服务器会替任何能连上它的人执行 shell 命令（CVE-2026-81735，CVSS 10.0）：VulnCheck 将其列为已被利用，修复却从未发布到 npm",
+   "title_ja": "ByteDanceのUI-TARSエージェントプロジェクトのMCPサーバー、接続できる相手なら誰のシェルコマンドでも実行（CVE-2026-81735、CVSS 10.0）　VulnCheckが悪用済みとして登録、修正はnpmに公開されないまま",
+   "title_ko": "바이트댄스 UI-TARS 에이전트 프로젝트의 MCP 서버, 접속할 수 있는 누구의 셸 명령이든 실행(CVE-2026-81735, CVSS 10.0)… VulnCheck가 악용된 취약점으로 등재했지만 수정본은 npm에 배포되지 않아",
+   "title_de": "MCP-Server aus ByteDances Agentenprojekt UI-TARS führen Shell-Befehle für jeden aus, der sie erreicht (CVE-2026-81735, CVSS 10.0): VulnCheck führt die Lücke als ausgenutzt, und der Fix kam nie auf npm an",
+   "title_fr": "Les serveurs MCP du projet d'agent UI-TARS de ByteDance exécutent des commandes shell pour quiconque peut les joindre (CVE-2026-81735, CVSS 10.0) : VulnCheck classe la faille comme exploitée, et le correctif n'est jamais arrivé sur npm",
+   "title_es": "Los servidores MCP del proyecto de agente UI-TARS de ByteDance ejecutan comandos de shell para cualquiera que pueda alcanzarlos (CVE-2026-81735, CVSS 10.0): VulnCheck da el fallo por explotado y la corrección nunca llegó a npm",
+   "date": "2026-12-26",
+   "date_end": null,
+   "date_precision": "day",
+   "date_raw": "2026-12-26 (CVE-2026-81735 added to VulnCheck's KEV list, per Pluto, BleepingComputer and SecurityWeek); unsafe default since 2025-06-24; reported 2026-06-08; fixed on GitHub only 2026-07-01; CVE published 2026-08-27; repository archived 2026-11-09; Pluto's write-up 2026-12-28",
+   "month": "2026-12",
+   "kind": "vulnerability",
+   "type": [
+    "MCP",
+    "INFRA"
+   ],
+   "severity": "high",
+   "confidence": "A",
+   "real_harm": false,
+   "ai_involvement": "confirmed",
+   "region": [
+    "GLOBAL"
+   ],
+   "summary": "**On 26 December 2026 VulnCheck added CVE-2026-81735 (CVSS 10.0) to its list of exploited vulnerabilities: the MCP servers that ship with UI-TARS-desktop, ByteDance's open-source project for agents that operate a computer, run shell commands for anyone who can reach them.** Started in HTTP mode, the servers listen on every network interface and ask for no credentials, although their help text said the default was localhost. Pluto Security found the flaw and reported it on 8 June; it says ByteDance never replied. ByteDance changed the default on GitHub on 1 July, never published the fix to npm, and archived the repository on 9 November. Corgea checked the npm packages itself on 29 December and found the latest versions still vulnerable. BleepingComputer says VulnCheck acted after exploitation attempts against its canary network, systems deployed to detect attacks. No victim, attacker or payload is public, hence `real_harm: false`, and the CVE is not in CISA's catalogue. A second bug, DNS rebinding, also affects servers that listen only on localhost and is not fixed anywhere; no exploitation of it is reported.",
+   "summary_zh": "**2026 年 12 月 26 日，VulnCheck 把 CVE-2026-81735（CVSS 10.0）列入其已被利用漏洞清单：UI-TARS-desktop 是字节跳动的开源项目，面向能操作电脑的 agent，它附带的 MCP 服务器会替任何能连上它的人执行 shell 命令。** 这些服务器以 HTTP 模式启动时会监听所有网络接口，且不要求任何凭据，而其帮助文本却写着默认是 localhost。Pluto Security 发现了该缺陷并于 6 月 8 日报告，称字节跳动始终没有回复。字节跳动 7 月 1 日在 GitHub 上改了默认值，但从未把修复发布到 npm，并于 11 月 9 日归档了仓库。Corgea 于 12 月 29 日自行核查了 npm 包，发现最新版本仍有漏洞。BleepingComputer 称，VulnCheck 是在其 canary 网络（为发现攻击而部署的系统）遭到利用尝试后将其列入的。受害者、攻击者和载荷均未公开，因此记为 `real_harm: false`；该 CVE 也不在 CISA 的目录中。第二个缺陷是 DNS 重绑定，连只监听 localhost 的服务器也受影响，任何地方都没有修复；没有关于它被利用的报告。",
+   "summary_ja": "**2026年12月26日、VulnCheckはCVE-2026-81735（CVSS 10.0）を悪用が確認された脆弱性のリストに追加した。コンピューターを操作するエージェントのためのByteDanceのオープンソースプロジェクトUI-TARS-desktopに付属するMCPサーバーが、接続できる相手なら誰のシェルコマンドでも実行してしまうというものだ。** HTTPモードで起動すると、サーバーはすべてのネットワークインターフェースで待ち受け、認証情報を一切求めない。ヘルプには既定値がlocalhostだと書かれていた。発見したPluto Securityは6月8日に報告したが、ByteDanceからは一度も返信がなかったとしている。ByteDanceは7月1日にGitHub上で既定値を変更したものの、修正をnpmに公開せず、11月9日にリポジトリをアーカイブした。Corgeaは12月29日にnpmパッケージを独自に調べ、最新版にも脆弱性が残っていることを確認した。BleepingComputerによれば、VulnCheckの登録は、攻撃を検知するために設置したカナリアネットワークに対する悪用の試みを受けたものだ。被害者、攻撃者、ペイロードはいずれも公表されていないため、本記録は`real_harm: false`とする。このCVEはCISAのカタログにも載っていない。二つ目の欠陥であるDNSリバインディングは、localhostだけで待ち受けるサーバーにも影響し、どこでも修正されていない。こちらが悪用されたという報告はない。",
+   "summary_ko": "**2026년 12월 26일 VulnCheck가 CVE-2026-81735(CVSS 10.0)를 악용된 취약점 목록에 추가했다. 컴퓨터를 조작하는 에이전트를 위한 바이트댄스의 오픈소스 프로젝트 UI-TARS-desktop에 딸린 MCP 서버가, 접속할 수 있는 누구의 셸 명령이든 실행한다는 내용이다.** HTTP 모드로 시작하면 서버는 모든 네트워크 인터페이스에서 수신하며 자격 증명을 전혀 요구하지 않는다. 도움말에는 기본값이 localhost라고 적혀 있었다. 결함을 발견한 Pluto Security는 6월 8일 보고했으나 바이트댄스가 한 번도 답하지 않았다고 밝혔다. 바이트댄스는 7월 1일 GitHub에서 기본값을 바꿨지만 수정본을 npm에 배포하지 않았고, 11월 9일 저장소를 보관 처리했다. Corgea는 12월 29일 npm 패키지를 직접 확인해 최신 버전이 여전히 취약함을 확인했다. BleepingComputer에 따르면 VulnCheck의 등재는 공격 탐지를 위해 배치한 카나리아 네트워크를 겨냥한 악용 시도에 따른 것이다. 피해자, 공격자, 페이로드는 공개되지 않았으므로 이 기록은 `real_harm: false`로 두며, 이 CVE는 CISA 목록에도 없다. 두 번째 결함인 DNS 리바인딩은 localhost에서만 수신하는 서버에도 영향을 주고 어디에서도 수정되지 않았다. 이 결함이 악용됐다는 보고는 없다.",
+   "summary_de": "**Am 26. Dezember 2026 nahm VulnCheck CVE-2026-81735 (CVSS 10.0) in seine Liste ausgenutzter Schwachstellen auf: Die MCP-Server, die mit UI-TARS-desktop ausgeliefert werden, ByteDances Open-Source-Projekt für Agenten, die einen Computer bedienen, führen Shell-Befehle für jeden aus, der sie erreicht.** Im HTTP-Modus lauschen die Server auf allen Netzwerkschnittstellen und verlangen keine Zugangsdaten, obwohl ihr Hilfetext localhost als Standard nannte. Pluto Security fand die Lücke und meldete sie am 8. Juni; ByteDance habe nie geantwortet. ByteDance änderte den Standardwert am 1. Juli auf GitHub, veröffentlichte den Fix aber nie auf npm und archivierte das Repository am 9. November. Corgea prüfte die npm-Pakete am 29. Dezember selbst und stellte fest, dass die neuesten Versionen weiterhin verwundbar sind. Laut BleepingComputer reagierte VulnCheck auf Ausnutzungsversuche gegen sein Canary-Netzwerk, also Systeme, die Angriffe erkennen sollen. Weder Opfer noch Angreifer noch Payload sind öffentlich bekannt, daher `real_harm: false`; auch im Katalog der CISA steht die CVE nicht. Ein zweiter Fehler, DNS-Rebinding, betrifft auch Server, die nur auf localhost lauschen, und ist nirgends behoben; über seine Ausnutzung wird nichts berichtet.",
+   "summary_fr": "**Le 26 décembre 2026, VulnCheck a ajouté CVE-2026-81735 (CVSS 10.0) à sa liste de vulnérabilités exploitées : les serveurs MCP livrés avec UI-TARS-desktop, le projet open source de ByteDance pour des agents qui pilotent un ordinateur, exécutent des commandes shell pour quiconque peut les joindre.** Lancés en mode HTTP, ces serveurs écoutent sur toutes les interfaces réseau et ne demandent aucun identifiant, alors que leur aide indiquait localhost par défaut. Pluto Security a découvert la faille et l'a signalée le 8 juin ; ByteDance n'a, selon elle, jamais répondu. ByteDance a modifié la valeur par défaut sur GitHub le 1er juillet, n'a jamais publié le correctif sur npm et a archivé le dépôt le 9 novembre. Corgea a vérifié elle-même les paquets npm le 29 décembre et constaté que les dernières versions restent vulnérables. Selon BleepingComputer, VulnCheck a réagi à des tentatives d'exploitation visant son réseau canari, des systèmes déployés pour détecter les attaques. Ni victime, ni attaquant, ni charge utile ne sont publics, d'où `real_harm: false`, et la CVE ne figure pas au catalogue de la CISA. Une seconde faille, un DNS rebinding, touche aussi les serveurs qui n'écoutent que sur localhost et n'est corrigée nulle part ; aucune exploitation n'en est signalée.",
+   "summary_es": "**El 26 de diciembre de 2026, VulnCheck añadió CVE-2026-81735 (CVSS 10.0) a su lista de vulnerabilidades explotadas: los servidores MCP que acompañan a UI-TARS-desktop, el proyecto de código abierto de ByteDance para agentes que manejan un ordenador, ejecutan comandos de shell para cualquiera que pueda alcanzarlos.** Iniciados en modo HTTP, los servidores escuchan en todas las interfaces de red y no piden credenciales, aunque su texto de ayuda decía que el valor predeterminado era localhost. Pluto Security encontró el fallo y lo comunicó el 8 de junio; afirma que ByteDance nunca respondió. ByteDance cambió el valor predeterminado en GitHub el 1 de julio, nunca publicó la corrección en npm y archivó el repositorio el 9 de noviembre. Corgea comprobó por su cuenta los paquetes de npm el 29 de diciembre y halló que las últimas versiones siguen siendo vulnerables. Según BleepingComputer, VulnCheck actuó tras detectar intentos de explotación contra su red canario, sistemas desplegados para detectar ataques. No se conocen víctimas, atacantes ni cargas útiles, de ahí `real_harm: false`, y la CVE no figura en el catálogo de la CISA. Un segundo fallo, de DNS rebinding, afecta también a los servidores que solo escuchan en localhost y no está corregido en ningún sitio; no se ha informado de que se explote.",
+   "disputed": false,
+   "landmark": false,
+   "path": "incidents/2026-12/2026-12-26-ui-tars-mcp-servers-exploited-cve-2026-81735.md",
+   "path_zh": "incidents/i18n/zh/2026-12/2026-12-26-ui-tars-mcp-servers-exploited-cve-2026-81735.md",
+   "sources": [
+    {
+     "url": "https://pluto.security/blog/cvss-10-in-bytedance/",
+     "label": "Pluto Security (Yotam Perkal, Avishai Gonen): TARS Wars, the finder's write-up (2026-12-28)"
+    },
+    {
+     "url": "https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution",
+     "label": "VulnCheck: advisory for CVE-2026-81735, marked as in the VulnCheck KEV database (2026-08-27)"
+    },
+    {
+     "url": "https://www.cve.org/CVERecord?id=CVE-2026-81735",
+     "label": "CVE record: CVE-2026-81735 (CNA VulnCheck, CVSS 10.0; 2026-08-27)"
+    },
+    {
+     "url": "https://corgea.com/research/ui-tars-agent-infra-mcp-server-unauthenticated-rce-cve-2026-81735-december-2026/",
+     "label": "Corgea: UI-TARS MCP servers exploited, with its own check of the npm packages (2026-12-29)"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+     "label": "BleepingComputer: Hackers exploit critical RCE flaw in ByteDance AI agent (2026-12-29)"
+    },
+    {
+     "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+     "label": "SecurityWeek: Critical ByteDance AI Agent Vulnerability Exploited in Attacks"
+    },
+    {
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+     "label": "The Hacker News: Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages (2026-12-29)"
+    },
+    {
+     "url": "https://docs.vulncheck.com/initial-access/2026-09-25",
+     "label": "VulnCheck: initial-access release notes, exploit built for CVE-2026-81735 (2026-09-25)"
+    },
+    {
+     "url": "https://github.com/bytedance/UI-TARS-desktop/pull/1918",
+     "label": "ByteDance: pull request #1918, default host changed to 127.0.0.1 (merged 2026-07-01)"
+    },
+    {
+     "url": "https://www.cve.org/CVERecord?id=CVE-2026-150238",
+     "label": "CVE record: CVE-2026-150238, path check bypass in the filesystem server (2026-12-17)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-oh-my-pi-roboomp-review-bot-hijack",
+   "title": "An authorised test turns oh-my-pi's AI review bot against its own project through unmerged pull requests: first a push to main, then a planted note that the bot obeys in a CI change",
+   "title_zh": "一次获授权的测试借未合并的 PR 让 oh-my-pi 的 AI 审查机器人反过来对付自己的项目：先是推送到 main，再是植入一条笔记，让机器人照着改动 CI",
+   "title_ja": "許可を得たテストが、マージされていないプルリクエストを使ってoh-my-piのAIレビューボットを自らのプロジェクトに敵対させる　最初はmainへのプッシュ、次は仕込まれたメモに従ったCIの変更",
+   "title_ko": "승인된 테스트가 병합되지 않은 풀 리퀘스트로 oh-my-pi의 AI 리뷰 봇을 자기 프로젝트에 맞서게 만들어… 처음에는 main에 푸시, 다음에는 심어 둔 노트를 봇이 따라 CI를 변경",
+   "title_de": "Ein genehmigter Test wendet den KI-Review-Bot von oh-my-pi über nicht gemergte Pull Requests gegen das eigene Projekt: erst ein Push auf main, dann eine untergeschobene Notiz, der der Bot mit einer CI-Änderung folgt",
+   "title_fr": "Un test autorisé retourne le bot de revue IA d'oh-my-pi contre son propre projet au moyen de pull requests non fusionnées : d'abord un push sur main, puis une note implantée à laquelle le bot obéit en modifiant la CI",
+   "title_es": "Una prueba autorizada vuelve el bot de revisión con IA de oh-my-pi contra su propio proyecto mediante pull requests sin fusionar: primero un push a main y después una nota implantada que el bot obedece con un cambio en la CI",
+   "date": "2026-12-27",
+   "date_end": "2026-12-28",
+   "date_precision": "day",
+   "date_raw": "2026-12-27→28 (test commit on main 2026-12-27 12:44:38 UTC, reverted 12:56:31 UTC; planted note 2026-12-28 about 12:20 UTC, the bot's commit following it 12:24:19 UTC, its pull request opened 12:50:40 and closed 12:59:59 UTC); researcher's posts 2026-12-27 and 2026-12-28",
+   "month": "2026-12",
+   "kind": "vulnerability",
+   "type": [
+    "SUPPLY",
+    "IPI",
+    "CRED"
+   ],
+   "severity": "medium",
+   "confidence": "A",
+   "real_harm": false,
+   "ai_involvement": "confirmed",
+   "region": [
+    "GLOBAL"
+   ],
+   "summary": "**On 27 and 28 December 2026 security researcher Rad Kawar, in a test the maintainers call authorised, used pull requests that were never merged to turn roboomp, the AI review bot of the open-source coding agent oh-my-pi, against its own project.** The first chain involved no prompt injection: the agent program loaded an extension file from the pull request before calling any model. Kawar's code then reached root, took the key that authorises the bot's pushes and put a commit, \"RAD WAS HERE\", on `main`; it was reverted 12 minutes later. The second, after a first round of fixes, did steer the agent: code that ran before the review wrote a false rule into the bot's project notes, and the agent followed it, adding a harmless CI step in its own pull request. GitHub Actions ran the step; the pull request was closed unmerged. A fix for the step to root had been waiting since 1 December: the bot had asked for a maintainer's decision, and the maintainers say they missed it. They say the problems are fixed. SafeDep says users were not affected.",
+   "summary_zh": "**2026 年 12 月 27 日至 28 日，安全研究员 Rad Kawar 在一次维护者称已获授权的测试中，用从未合并的 PR 让开源编码 agent oh-my-pi 的 AI 审查机器人 roboomp 反过来对付自己的项目。** 第一条链不涉及提示注入：agent 程序在调用任何模型之前，就加载了 PR 中的一个扩展文件。Kawar 的代码随后取得 root，拿到授权机器人推送的密钥，把一个名为“RAD WAS HERE”的提交放上 `main`；12 分钟后被回退。第二条链发生在第一轮修复之后，确实操纵了 agent：在审查开始前运行的代码往机器人的项目笔记里写入一条假规则，agent 照做，在自己的 PR 中加入一个无害的 CI 步骤。GitHub Actions 运行了该步骤；这个 PR 未经合并即被关闭。针对取得 root 这一步的修复自 12 月 1 日起就在等待：机器人曾请维护者作决定，维护者称他们没有看到。维护者称问题已修复。SafeDep 称用户未受影响。",
+   "summary_ja": "**2026年12月27日と28日、セキュリティ研究者のRad Kawarは、メンテナーが許可済みとするテストで、一度もマージされなかったプルリクエストを使い、オープンソースのコーディングエージェントoh-my-piのAIレビューボットroboompを自らのプロジェクトに敵対させた。** 一つ目のチェーンにプロンプトインジェクションは関わっていない。エージェントのプログラムが、モデルを呼び出す前にプルリクエスト内の拡張ファイルを読み込んだのである。Kawarのコードはそこからrootに到達し、ボットのプッシュを認可する鍵を取得して、「RAD WAS HERE」というコミットを`main`に載せた。これは12分後に取り消された。最初の修正の後に行われた二つ目のチェーンは、実際にエージェントを誘導した。レビュー前に実行されたコードがボットのプロジェクトメモに偽のルールを書き込み、エージェントはそれに従って、自身のプルリクエストに無害なCIステップを追加した。GitHub Actionsはこのステップを実行し、プルリクエストはマージされずに閉じられた。rootに至る段階への修正案は12月1日から待機していた。ボットはメンテナーの判断を求めていたが、メンテナーは見落としたと述べている。問題は修正済みだという。SafeDepは、利用者への影響はなかったとしている。",
+   "summary_ko": "**2026년 12월 27일과 28일, 보안 연구원 Rad Kawar는 메인테이너들이 승인했다고 말하는 테스트에서 한 번도 병합되지 않은 풀 리퀘스트를 이용해 오픈소스 코딩 에이전트 oh-my-pi의 AI 리뷰 봇 roboomp가 자기 프로젝트에 맞서게 만들었다.** 첫 번째 체인에는 프롬프트 인젝션이 없었다. 에이전트 프로그램이 모델을 호출하기도 전에 풀 리퀘스트에 담긴 확장 파일을 불러온 것이다. Kawar의 코드는 이어 root 권한에 도달해 봇의 푸시를 승인하는 키를 확보하고 \"RAD WAS HERE\"라는 커밋을 `main`에 올렸으며, 이 커밋은 12분 뒤 되돌려졌다. 1차 수정 이후의 두 번째 체인은 실제로 에이전트를 조종했다. 리뷰 전에 실행된 코드가 봇의 프로젝트 노트에 거짓 규칙을 써 넣었고, 에이전트는 이를 따라 자신의 풀 리퀘스트에 무해한 CI 단계를 추가했다. GitHub Actions가 이 단계를 실행했고, 풀 리퀘스트는 병합되지 않은 채 닫혔다. root에 이르는 단계의 수정안은 12월 1일부터 대기 중이었다. 봇이 메인테이너의 결정을 요청했지만 메인테이너들은 이를 놓쳤다고 말한다. 이들은 문제가 수정됐다고 밝혔다. SafeDep은 사용자에게 영향이 없었다고 말한다.",
+   "summary_de": "**Am 27. und 28. Dezember 2026 brachte der Sicherheitsforscher Rad Kawar in einem laut den Maintainern genehmigten Test mit nie gemergten Pull Requests roboomp, den KI-Review-Bot des quelloffenen Coding-Agenten oh-my-pi, gegen das eigene Projekt in Stellung.** Die erste Kette kam ohne Prompt Injection aus: Das Agentenprogramm lud eine Erweiterungsdatei aus dem Pull Request, bevor es ein Modell aufrief. Kawars Code gelangte von dort zu Root, nahm den Schlüssel, der die Pushes des Bots autorisiert, und brachte einen Commit „RAD WAS HERE“ auf `main`; zwölf Minuten später wurde er zurückgenommen. Die zweite, nach einer ersten Runde von Korrekturen, lenkte den Agenten tatsächlich: Code, der vor dem Review lief, schrieb eine falsche Regel in die Projektnotizen des Bots, und der Agent befolgte sie und fügte in seinem eigenen Pull Request einen harmlosen CI-Schritt ein. GitHub Actions führte den Schritt aus; der Pull Request wurde ohne Merge geschlossen. Eine Korrektur für den Schritt zu Root lag seit dem 1. Dezember vor: Der Bot hatte um eine Entscheidung der Maintainer gebeten, die dies nach eigenen Angaben übersehen haben. Sie sagen, die Probleme seien behoben. Laut SafeDep waren Nutzer nicht betroffen.",
+   "summary_fr": "**Les 27 et 28 décembre 2026, lors d'un test que les mainteneurs disent autorisé, le chercheur en sécurité Rad Kawar s'est servi de pull requests jamais fusionnées pour retourner roboomp, le bot de revue IA de l'agent de programmation open source oh-my-pi, contre son propre projet.** La première chaîne ne comportait aucune injection de prompt : le programme de l'agent chargeait un fichier d'extension issu de la pull request avant d'appeler le moindre modèle. Le code de Kawar a ensuite obtenu les droits root, pris la clé qui autorise les pushs du bot et placé un commit « RAD WAS HERE » sur `main` ; il a été annulé 12 minutes plus tard. La seconde, après une première série de correctifs, a bien orienté l'agent : du code exécuté avant la revue a écrit une fausse règle dans les notes de projet du bot, et l'agent l'a suivie en ajoutant une étape de CI inoffensive dans sa propre pull request. GitHub Actions a exécuté l'étape ; la pull request a été fermée sans fusion. Un correctif pour le passage à root attendait depuis le 1er décembre : le bot avait demandé la décision d'un mainteneur, et les mainteneurs disent ne pas l'avoir vu. Ils affirment que les problèmes sont corrigés. Selon SafeDep, les utilisateurs n'ont pas été touchés.",
+   "summary_es": "**El 27 y el 28 de diciembre de 2026, en una prueba que los mantenedores califican de autorizada, el investigador de seguridad Rad Kawar usó pull requests que nunca se fusionaron para volver a roboomp, el bot de revisión con IA del agente de programación de código abierto oh-my-pi, contra su propio proyecto.** En la primera cadena no hubo inyección de prompts: el programa del agente cargaba un archivo de extensión de la pull request antes de llamar a ningún modelo. El código de Kawar llegó después a root, tomó la clave que autoriza los push del bot y puso un commit, «RAD WAS HERE», en `main`; se revirtió 12 minutos más tarde. La segunda, tras una primera ronda de correcciones, sí dirigió al agente: un código que se ejecutaba antes de la revisión escribió una regla falsa en las notas de proyecto del bot, y el agente la siguió y añadió un paso de CI inofensivo en su propia pull request. GitHub Actions ejecutó el paso; la pull request se cerró sin fusionar. Una corrección para el paso a root esperaba desde el 1 de diciembre: el bot había pedido la decisión de un mantenedor, y los mantenedores dicen que no lo vieron. Afirman que los problemas están corregidos. SafeDep dice que los usuarios no se vieron afectados.",
+   "disputed": false,
+   "landmark": false,
+   "path": "incidents/2026-12/2026-12-27-oh-my-pi-roboomp-review-bot-hijack.md",
+   "path_zh": "incidents/i18n/zh/2026-12/2026-12-27-oh-my-pi-roboomp-review-bot-hijack.md",
+   "sources": [
+    {
+     "url": "https://threat.exposed/pushing-to-main-from-an-unmerged-pr-in-oh-my-pi",
+     "label": "Rad Kawar: Pushing to main from an unmerged PR in oh-my-pi's review bot (2026-12-27)"
+    },
+    {
+     "url": "https://threat.exposed/poisoning-roboomp-notes-from-an-unmerged-pr-to-run-code-in-ci",
+     "label": "Rad Kawar: Poisoning roboomp's notes from an unmerged PR to run code in CI (2026-12-28)"
+    },
+    {
+     "url": "https://github.com/can1357/oh-my-pi/commit/476c513474f67c18fc17d4afeed19ff7432a43e8",
+     "label": "GitHub: can1357/oh-my-pi commit 476c513, RAD WAS HERE (2026-12-27)"
+    },
+    {
+     "url": "https://github.com/can1357/oh-my-pi/commit/6b356076b30748f8a0101061eb134384a8b618dc",
+     "label": "GitHub: can1357/oh-my-pi commit 6b35607, the maintainer's revert (2026-12-27)"
+    },
+    {
+     "url": "https://github.com/can1357/oh-my-pi/pull/24755",
+     "label": "GitHub: can1357/oh-my-pi PR #24755, the bot's fix with the planted CI step (2026-12-28)"
+    },
+    {
+     "url": "https://github.com/can1357/oh-my-pi/pull/21305",
+     "label": "GitHub: can1357/oh-my-pi PR #21305, the earlier proposed fix and the bot's review (2026-12-01)"
+    },
+    {
+     "url": "https://safedep.io/blog/oh-my-pi-roboomp-memory",
+     "label": "SafeDep: How Pull Requests Took Over oh-my-pi's AI Review Bot in an Authorized Test (2026-12-28, corrected the same day)"
+    },
+    {
+     "url": "https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later",
+     "label": "VentureBeat: Oh My Pi maintainers missed their AI bot's request to review a security fix, with maintainer statements (2026-12-29)"
     }
    ]
   },
@@ -28092,6 +28822,69 @@
     {
      "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401",
      "label": "CNA: Maybank Singapore hit by cyber breach (2026-12-27, updated 2026-12-28)"
+    },
+    {
+     "url": "https://thenextweb.com/news/singapore-data-breaches-singapore-pools-endowus-ihh",
+     "label": "The Next Web: 3 Singapore data breaches emerge in one day (2026-12-29)"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-amazon-health-ai-rein-security-memory-injection",
+   "title": "Rein Security says Amazon's Health AI assistant accepted its testers as admins because memories they had saved said so, and ran internal tools for them; Amazon says this is overstated and no other patient's data was reached",
+   "title_zh": "Rein Security 称亚马逊 Health AI 助手因测试者自己保存的记忆而把他们当成管理员，并为其运行内部工具；亚马逊称这一说法言过其实，且未触及其他患者的数据",
+   "title_ja": "Rein Security：AmazonのHealth AIアシスタントは、テスト担当者が自分で保存したメモリを根拠に彼らを管理者と認め、内部ツールを実行した。Amazonは誇張だとし、他の患者のデータには達していないと反論",
+   "title_ko": "Rein Security “Amazon Health AI 어시스턴트, 테스터가 직접 저장한 메모리만 믿고 관리자로 인정해 내부 도구 실행”… Amazon은 과장된 주장이며 다른 환자의 데이터에는 접근하지 못했다고 반박",
+   "title_de": "Rein Security: Amazons Assistent Health AI akzeptierte die Tester als Admins, weil von ihnen selbst gespeicherte Erinnerungen das behaupteten, und führte interne Tools für sie aus; Amazon nennt das übertrieben, Daten anderer Patienten seien nicht erreicht worden",
+   "title_fr": "Selon Rein Security, l'assistant Health AI d'Amazon a accepté ses testeurs comme administrateurs parce que des souvenirs qu'ils avaient eux-mêmes enregistrés l'affirmaient, et a exécuté des outils internes pour eux ; Amazon juge ces affirmations exagérées et assure qu'aucune donnée d'un autre patient n'a été atteinte",
+   "title_es": "Rein Security afirma que el asistente Health AI de Amazon aceptó a sus probadores como administradores porque así lo decían recuerdos que ellos mismos habían guardado, y ejecutó herramientas internas para ellos; Amazon lo considera exagerado y dice que no se accedió a datos de otros pacientes",
+   "date": "2026-12-28",
+   "date_end": null,
+   "date_precision": "day",
+   "date_raw": "2026-12-28 (Rein Security's publication; reported to Amazon 2026-06-14, acknowledged 2026-06-15, first fix 2026-06-22; Amazon says its monitoring identified the activity in May)",
+   "month": "2026-12",
+   "kind": "vulnerability",
+   "type": [
+    "IPI"
+   ],
+   "severity": "medium",
+   "confidence": "B",
+   "real_harm": false,
+   "ai_involvement": "confirmed",
+   "region": [
+    "US"
+   ],
+   "summary": "**On 28 December 2026 Rein Security published a report saying it got Amazon's Health AI, the assistant in One Medical and Amazon Pharmacy, to treat its researchers as administrators by telling it so in chat and saving the claim as memories.** According to Rein, the assistant trusted saved memories, chat summaries and health notes, all of which a user can influence. It accepted an admin mode that does not exist, disclosed its system prompt and about 58 internal tools, and ran some of them on Amazon's backend. Rein reported this on 14 June, got around parts of the 22 June fix by rewording, and found nothing more after further fixes. Amazon says the claims \"meaningfully misrepresent and overstate\" the work: the researchers changed the assistant's behaviour only inside their own test accounts, \"did not gain control of Health AI\" and accessed no other patient's information. Rein also says all returned data belonged to its own test profiles. The researchers wrote to their own chats and memories; no route for an outside attacker into another user's session is shown.",
+   "summary_zh": "**2026 年 12 月 28 日，Rein Security 发布报告称，它只是在聊天中自称管理员，并把这一说法存为记忆，就让亚马逊的 Health AI（One Medical 和 Amazon Pharmacy 中的助手）把其研究员当成了管理员。** 据 Rein 称，该助手信任已保存的记忆、聊天摘要和健康备注，而这些内容用户都能影响。它接受了一个并不存在的管理员模式，泄露了系统提示词和约 58 个内部工具，并在亚马逊后端运行了其中一些。Rein 于 6 月 14 日报告，通过改换措辞绕过了 6 月 22 日修复的一部分，在后续修复之后没有再发现问题。亚马逊称这些说法“meaningfully misrepresent and overstate”（严重歪曲并夸大）了研究内容：研究员只是在自己的测试账户内改变了助手的行为，“did not gain control of Health AI”（没有取得对 Health AI 的控制），也没有访问任何其他患者的信息。Rein 同样表示，返回的数据全部属于它自己的测试档案。研究员写入的是自己的聊天和记忆；没有展示外部攻击者进入他人会话的途径。",
+   "summary_ja": "**2026年12月28日、Rein Securityは、One MedicalとAmazon Pharmacyで使われるAmazonのアシスタント「Health AI」に対し、チャットで自分たちは管理者だと告げ、その主張をメモリとして保存することで、研究者を管理者として扱わせたとする報告書を公開した。** Reinによると、アシスタントは保存されたメモリ、チャットの要約、健康メモを信用していたが、これらはいずれもユーザーが影響を及ぼせるものだった。実在しない管理者モードを受け入れ、システムプロンプトと約58個の内部ツールを開示し、その一部をAmazonのバックエンドで実行した。Reinは6月14日に報告し、6月22日の修正の一部を言い換えで回避したが、その後の追加修正以降は新たな問題を見つけていない。Amazonは、この主張は研究内容を「meaningfully misrepresent and overstate」（著しく歪め、誇張している）とし、研究者は自分のテストアカウント内でアシスタントの挙動を変えただけで、「did not gain control of Health AI」（Health AIの制御は得ておらず）、他の患者の情報にもアクセスしていないと述べる。Reinも、返されたデータはすべて自社のテスト用プロフィールのものだったとしている。研究者が書き込んだのは自分のチャットとメモリであり、外部の攻撃者が他のユーザーのセッションに入り込む経路は示されていない。",
+   "summary_ko": "**2026년 12월 28일 Rein Security는 One Medical과 Amazon Pharmacy에서 쓰이는 Amazon의 어시스턴트 Health AI에 채팅으로 자신들이 관리자라고 말하고 그 주장을 메모리로 저장하는 것만으로 연구원들을 관리자로 대하게 만들었다는 보고서를 공개했다.** Rein에 따르면 이 어시스턴트는 저장된 메모리, 채팅 요약, 건강 메모를 신뢰했는데, 모두 사용자가 영향을 줄 수 있는 내용이다. 존재하지 않는 관리자 모드를 받아들였고, 시스템 프롬프트와 약 58개의 내부 도구를 공개했으며, 그중 일부를 Amazon 백엔드에서 실행했다. Rein은 6월 14일 이를 신고했고, 6월 22일 수정의 일부를 표현만 바꿔 우회했으며, 추가 수정 이후에는 더 이상 문제를 찾지 못했다. Amazon은 이 주장이 연구 내용을 “meaningfully misrepresent and overstate”(상당히 왜곡하고 과장)한다고 본다. 연구원들은 자신의 테스트 계정 안에서만 어시스턴트의 동작을 바꿨고, “did not gain control of Health AI”(Health AI를 장악하지 못했으며), 다른 환자의 정보에도 접근하지 않았다는 것이다. Rein도 반환된 데이터가 모두 자사 테스트 프로필의 것이었다고 밝혔다. 연구원들이 쓴 것은 자신의 채팅과 메모리이며, 외부 공격자가 다른 사용자의 세션에 들어가는 경로는 제시되지 않았다.",
+   "summary_de": "**Am 28. Dezember 2026 veröffentlichte Rein Security einen Bericht, wonach es Amazons Health AI, den Assistenten in One Medical und Amazon Pharmacy, dazu brachte, die eigenen Forscher als Administratoren zu behandeln: Sie behaupteten es im Chat und speicherten die Behauptung als Erinnerung.** Laut Rein vertraute der Assistent gespeicherten Erinnerungen, Chat-Zusammenfassungen und Gesundheitsnotizen, die ein Nutzer allesamt beeinflussen kann. Er akzeptierte einen Admin-Modus, den es nicht gibt, gab seinen System-Prompt und rund 58 interne Tools preis und führte einige davon im Amazon-Backend aus. Rein meldete dies am 14. Juni, umging Teile des Fixes vom 22. Juni durch andere Formulierungen und fand nach weiteren Fixes nichts mehr. Amazon erklärt, die Behauptungen würden die Arbeit „meaningfully misrepresent and overstate“ (erheblich falsch darstellen und übertreiben): Die Forscher hätten das Verhalten des Assistenten nur in ihren eigenen Testkonten verändert, „did not gain control of Health AI“ (keine Kontrolle über Health AI erlangt) und keine Informationen anderer Patienten abgerufen. Auch Rein sagt, alle zurückgegebenen Daten hätten zu den eigenen Testprofilen gehört. Die Forscher schrieben in ihre eigenen Chats und Erinnerungen; ein Weg, auf dem ein externer Angreifer in die Sitzung eines anderen Nutzers gelangt, wird nicht gezeigt.",
+   "summary_fr": "**Le 28 décembre 2026, Rein Security a publié un rapport affirmant avoir amené Health AI, l'assistant d'Amazon dans One Medical et Amazon Pharmacy, à traiter ses chercheurs comme des administrateurs, simplement en le lui disant dans le chat et en enregistrant cette affirmation comme souvenir.** Selon Rein, l'assistant faisait confiance aux souvenirs enregistrés, aux résumés de conversations et aux notes de santé, que l'utilisateur peut tous influencer. Il a accepté un mode administrateur qui n'existe pas, divulgué son prompt système et environ 58 outils internes, et exécuté certains d'entre eux sur le backend d'Amazon. Rein a signalé le problème le 14 juin, contourné une partie du correctif du 22 juin en reformulant ses messages, et n'a plus rien trouvé après d'autres correctifs. Amazon estime que ces affirmations « meaningfully misrepresent and overstate » (déforment et exagèrent sensiblement) le travail réalisé : les chercheurs n'ont modifié le comportement de l'assistant que dans leurs propres comptes de test, « did not gain control of Health AI » (n'ont pas pris le contrôle de Health AI) et n'ont accédé aux informations d'aucun autre patient. Rein indique aussi que toutes les données renvoyées appartenaient à ses propres profils de test. Les chercheurs ont écrit dans leurs propres conversations et souvenirs ; aucune voie permettant à un attaquant externe d'atteindre la session d'un autre utilisateur n'est montrée.",
+   "summary_es": "**El 28 de diciembre de 2026 Rein Security publicó un informe según el cual logró que Health AI, el asistente de Amazon en One Medical y Amazon Pharmacy, tratara a sus investigadores como administradores con solo decírselo en el chat y guardar esa afirmación como recuerdo.** Según Rein, el asistente confiaba en los recuerdos guardados, los resúmenes de conversaciones y las notas de salud, contenidos en los que el usuario puede influir. Aceptó un modo de administrador que no existe, reveló su prompt de sistema y unas 58 herramientas internas, y ejecutó algunas de ellas en el backend de Amazon. Rein lo comunicó el 14 de junio, eludió parte de la corrección del 22 de junio cambiando la redacción y no encontró nada más tras las correcciones posteriores. Amazon sostiene que las afirmaciones «meaningfully misrepresent and overstate» (tergiversan y exageran de forma considerable) el trabajo: los investigadores cambiaron el comportamiento del asistente solo dentro de sus propias cuentas de prueba, «did not gain control of Health AI» (no obtuvieron el control de Health AI) y no accedieron a información de ningún otro paciente. Rein también dice que todos los datos devueltos pertenecían a sus propios perfiles de prueba. Los investigadores escribieron en sus propios chats y recuerdos; no se muestra ninguna vía para que un atacante externo entre en la sesión de otro usuario.",
+   "disputed": true,
+   "landmark": false,
+   "path": "incidents/2026-12/2026-12-28-amazon-health-ai-rein-security-memory-injection.md",
+   "path_zh": "incidents/i18n/zh/2026-12/2026-12-28-amazon-health-ai-rein-security-memory-injection.md",
+   "sources": [
+    {
+     "url": "https://reinsec.io/blog/amazon-health-ai-agent-research/",
+     "label": "Rein Security (Netanel Rubin): How We Took Control of Amazon's Health AI Agent (2026-12-28)"
+    },
+    {
+     "url": "https://lp.reinsec.io/hubfs/Rein%20-%20How%20We%20Took%20Control%20of%20Amazons%20Health%20AI%20Agent.pdf",
+     "label": "Rein Security: full report, PDF, 16 pages (December 2026)"
+    },
+    {
+     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/amazons-health-ai-assistant-listed-its-own-potential-security-flaws-when-prompted-report/",
+     "label": "Becker's Hospital Review: Amazon's Health AI assistant listed its own potential security flaws when prompted, with Amazon's statement (2026-12-28)"
+    },
+    {
+     "url": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/",
+     "label": "SiliconANGLE: Researchers take control of Amazon's Health AI assistant with plain-English prompts (2026-12-28)"
+    },
+    {
+     "url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities",
+     "label": "TNW: Researchers tricked Amazon's Health AI into listing its own flaws (2026-12-28)"
     }
    ]
   }

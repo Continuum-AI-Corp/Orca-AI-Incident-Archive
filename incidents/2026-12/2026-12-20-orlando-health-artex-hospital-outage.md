@@ -43,7 +43,7 @@ summary_es: |
 
 sources:
   - url: https://www.orlandohealth.com/updates
-    label: "Orlando Health: Cyber Event Updates and FAQ (updates of 2026-12-23 to 2026-12-27; read as a text copy fetched 2026-12-28)"
+    label: "Orlando Health: Cyber Event Updates and FAQ (updates of 2026-12-23 to 2026-12-29; read as text copies fetched 2026-12-28 and 2026-12-30)"
   - url: https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
     label: "BleepingComputer (2026-12-26)"
   - url: https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals
@@ -96,7 +96,7 @@ flowchart LR
 
 **Size.** The Next Web and Chief Healthcare Executive give 28 hospitals and 15 freestanding emergency rooms; Cybersecurity Dive writes "more than two dozen hospitals", 15 standalone emergency rooms and 145 outpatient clinics. These figures describe the whole group. Cybersecurity Dive notes that Orlando Health has not said whether all locations were affected.
 
-**Recovery.** On 23 December the group said the threat was "significantly contained" and that bringing systems back could take "a few days to a few weeks"; on 25 December it still spoke of progress "in containing the Artex threat". MyChart returned on 24 December for some health information only, without appointment booking, bill payment or prescription refills. Epic supplied 400 Chromebooks, and staff had to go through several password resets. On 26 December the group wrote: "Based on our investigation to date, we believe the incident is contained", adding that its consultants still had to attest to a "clean bill of health". On 27 December it planned to start reloading the hospital census into Epic that night and then to test the system at one facility.
+**Recovery.** On 23 December the group said the threat was "significantly contained" and that bringing systems back could take "a few days to a few weeks"; on 25 December it still spoke of progress "in containing the Artex threat". MyChart returned on 24 December for some health information only, without appointment booking, bill payment or prescription refills. Epic supplied 400 Chromebooks, and staff had to go through several password resets. On 26 December the group wrote: "Based on our investigation to date, we believe the incident is contained", adding that its consultants still had to attest to a "clean bill of health". On 27 December it planned to start reloading the hospital census into Epic that night and then to test the system at one facility. By 28 December that census work was complete at five hospitals. On 29 December the group expected to finish it everywhere by midday and said it "will begin bringing the organization back on Epic Thursday morning" (31 December), which it called "an aggressive schedule"; neither update mentions data access.
 
 **Lawsuits and the earlier extortion claim.** Two proposed class actions filed on 23 December say that a ransomware and extortion group called Vortex listed Orlando Health on its leak site on 19 November and claimed 10.91 GB of data in more than 21,000 files (WKMG). That is a month before the outage. Orlando Health has not confirmed the claim, and a spokesperson told WKMG they could not help with questions about it. The Next Web found no public evidence linking Vortex to the December attack. It is recorded here as an allegation only and is not part of the classification. A third suit, by a nurse, concerns disability benefits she says she lost because claims staff could not reach the hospital during the outage (The Next Web, citing the Orlando Sentinel).
 
@@ -108,7 +108,7 @@ flowchart LR
 
 | # | Source | Link |
 |---|---|---|
-| 1 | Orlando Health: Cyber Event Updates and FAQ (updates of 2026-12-23 to 2026-12-27; read as a text copy fetched 2026-12-28) | <https://www.orlandohealth.com/updates> |
+| 1 | Orlando Health: Cyber Event Updates and FAQ (updates of 2026-12-23 to 2026-12-29; read as text copies fetched 2026-12-28 and 2026-12-30) | <https://www.orlandohealth.com/updates> |
 | 2 | BleepingComputer (2026-12-26) | <https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/> |
 | 3 | The Next Web (read via a Wayback Machine capture of 2026-12-28) | <https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals> |
 | 4 | WKMG News 6: two lawsuits over an earlier data-theft claim, and the ARTEX statement (2026-12-24) | <https://www.clickorlando.com/news/local/2026/12/24/before-orlando-health-cyber-event-extortion-group-executed-data-breach-lawsuit-says/> |

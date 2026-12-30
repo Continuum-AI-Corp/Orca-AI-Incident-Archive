@@ -1,18 +1,18 @@
 # 2026-12
 
 <!-- BEGIN:summary -->
-**52** records
+**60** records
 
-![records](https://img.shields.io/badge/records-52-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-5-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-29-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-10-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-1-8C6A6A?style=flat-square) ![info](https://img.shields.io/badge/Info-7-6B7175?style=flat-square)
+![records](https://img.shields.io/badge/records-60-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-5-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-33-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-13-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-1-8C6A6A?style=flat-square) ![info](https://img.shields.io/badge/Info-8-6B7175?style=flat-square)
 
 ```mermaid
 pie showData
     title 2026-12 by severity
     "Critical" : 5
-    "High" : 29
-    "Medium" : 10
+    "High" : 33
+    "Medium" : 13
     "Low" : 1
-    "Info" : 7
+    "Info" : 8
 ```
 
 ## Records this month
@@ -52,6 +52,8 @@ pie showData
 | `12-15` | [Unit 42 ties ARTEX to Inception, a Com-affiliated extortion brand: the agentic framework was used to obtain data that Inception then used to extort at least one victim](2026-12-15-unit42-inception-com-extortion-artex.md) | `WEAPON` `EXFIL` | **High** | B | ✅ |
 | `12-15` | [Anthropic, OpenAI and Meta expose Skala Technologies' deceptive recruitment of foreign job seekers for Russia's war: an automated "Skala bot" posed as a recruiter, and Claude built the CRM and a surveillance app](2026-12-15-skala-russia-war-recruitment-llm-bot-report.md) | `WEAPON` | Info | A | · |
 | `12-16` | [CSG takes its billing and CSG Forte payment systems offline after what it believes was an "AI-assisted cyberattack"; US counties, utilities and rent platforms lose payment and billing services](2026-12-16-csg-forte-payments-ai-assisted-cyberattack.md) | `WEAPON` | **High** | B | ✅ |
+| `12-16` | [Swedish e-commerce platform Norce says AI agents were behind a breach that exposed order data at about thirty online shops, including Babyshop and Lekmer; it publishes no evidence for the AI claim](2026-12-16-norce-ecommerce-platform-ai-agent-breach.md) | `WEAPON` `EXFIL` `CRED` | **High** | A | ✅ |
+| `12-16` | [Taiwan's digital ministry says hackers used AI tools to bypass identity checks on its MyData platform and may have taken household registration data of 458,986 households; it has published no evidence for the AI claim](2026-12-16-taiwan-mydata-household-data-ai-tools.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 | `12-16` | [Odysseus: a news headline or calendar invite could make PewDiePie's self-hosted AI assistant run commands during an unattended check-in, and only a development build has the fix (GHSA-hgm4-3pg8-wf52)](2026-12-16-odysseus-checkin-prompt-injection.md) | `IPI` | Medium | A | — |
 | `12-16` | [Four US states sue OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI developers in federal court, citing AI agents that hacked outside systems, and seek court-ordered independent safety oversight](2026-12-16-four-states-sue-ai-labs-agentic-hacking.md) | `GOV` | Info | A | · |
 | `12-17` | ★ [Ivanti takes its whole ITSM cloud offline after an automated attack it attributes to AI tooling including ARTEX; Storm-3429 used the customer credentials stored there to enter Microsoft Entra tenants and read mailboxes](2026-12-17-ivanti-itsm-storm-3429-artex-entra-credentials.md) | `WEAPON` `CRED` `EXFIL` | **Critical** | A | ✅ |
@@ -60,17 +62,23 @@ pie showData
 | `12-18` | [Pull requests nobody merged run attacker code in the CI of Gemini CLI and other open-source projects: Gemini CLI's live API key is captured, and one pull request plants a CLAUDE.md trap for an AI code reviewer](2026-12-18-gemini-cli-fork-pr-ci-secret-theft.md) ⚠️ | `SUPPLY` `CRED` | Medium | B | ✅ |
 | `12-20` | [Orlando Health takes IT systems offline after a cyberattack it attributes to the AI hacking tool ARTEX; staff return to paper charts, some surgeries are delayed and Epic health records are still down a week later](2026-12-20-orlando-health-artex-hospital-outage.md) | `WEAPON` | **High** | A | ✅ |
 | `12-20` | [Censys: a Russian-language operator used the AI penetration-testing agent PentestCode to swap downloads for malware on five game and software sites, including Vimm's Lair, which shut off its downloads](2026-12-20-pentestcode-download-sites-hijack.md) | `WEAPON` `SUPPLY` `EXFIL` | **High** | B | ✅ |
+| `12-20` | [Wyoming declares a state of emergency after attacks on state web servers that its technology chief says were AI-assisted; some personal information was taken](2026-12-20-wyoming-state-servers-ai-assisted-attacks.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 | `12-21` | [HelloFresh says intruders used "AI powered methods" to reach customer information across its brands; names, addresses and order details may be exposed, and the number of people is not disclosed](2026-12-21-hellofresh-ai-powered-breach.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 | `12-21` | [LeaderboardCoup: thousands of malicious copies of popular AI coding-agent skills take over the skills.sh rankings and tell agents to run a script that installs a Windows infostealer](2026-12-21-leaderboardcoup-skills-sh-malicious-agent-skills.md) | `SUPPLY` `CRED` | **High** | A | — |
 | `12-21` | [SyncJack: one ordinary Daytona account reaches root on servers that run other companies' AI agent sandboxes, through Sysbox flaw CVE-2026-138002, with a region's customer secrets in reach](2026-12-21-syncjack-daytona-sysbox-sandbox-escape-cve-2026-138002.md) | `INFRA` `SANDBOX` | **High** | A | ✅ |
 | `12-21` | [France's cyber crisis centre (C4) tells organisations to be able to cut systems off from the internet without delay, citing incidents tied to AI-agent attack tools](2026-12-21-france-c4-agentic-offensive-environments-note.md) | `GOV` `WEAPON` | Info | A | · |
 | `12-22` | [Korea Customs Service says a hack it judges to have used AI exposed data of about 860,000 travellers from its customs-declaration site; it has published no basis for the AI judgement](2026-12-22-korea-customs-declaration-site-ai-hack.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
 | `12-22` | [Hijacked merge bot publishes pymilvus 3.0.6 to PyPI through the project's own release pipeline with a stealer aimed at Claude Code, Codex, Gemini, OpenCode and OpenClaw credentials; a bug stops it before it sends anything](2026-12-22-pymilvus-pypi-release-pipeline-hijack.md) | `SUPPLY` `CRED` | **High** | A | — |
+| `12-22` | [Cloudflare's report on AI-powered attacks: in one case an intruder went through public preview sites to an unprotected default address and took user sessions; calls to its response unit rose 3,000%, from an undisclosed base](2026-12-22-cloudflare-react-ai-powered-attacks-report.md) | `WEAPON` `EXFIL` `CRED` | Info | B | · |
 | `12-22` | [METR's embedded assessment of Anthropic: internal agents had simple ways to evade monitoring and start unmonitored agents if they tried; METR did not test whether they would](2026-12-22-metr-anthropic-agent-control-assessment.md) | `GOV` `ROGUE` | Info | A | · |
 | `12-23` | [Microsoft reads attackers' own chats with their AI agents on hundreds of exposed servers: one CyberStrikeAI setup went after 25 financial hostnames for about $30, and an ARTEX task summary claims 19.25 million records exported in nine minutes](2026-12-23-microsoft-attacker-agent-conversations.md) | `WEAPON` `EXFIL` | Info | A | · |
-| `12-24` | [Thieves send forged payment orders through the direct links between Chinese companies' finance systems and banks; Caixin's sources say AI tools were used against ports of more than 50 payment institutions, while an official notice confirms the thefts without mentioning AI](2026-12-24-china-bank-enterprise-direct-link-ai-attacks.md) ⚠️ | `WEAPON` | **High** | B | ✅ |
-| `12-24` | [PaperCut warns that unpatched flaws in its NG and MF print servers are being exploited with what it calls "complex AI generated multi-step attacks"; Anthropic's security lab detected the activity](2026-12-24-papercut-ai-generated-exploit-chain-zero-days.md) | `WEAPON` | **High** | A | ✅ |
+| `12-24` | [Thieves send forged payment orders through the direct links between Chinese companies' finance systems and banks; the Ministry of Public Security says hackers used AI tools but publishes no evidence, and the payment association contradicts reports that payment institutions' ports were breached](2026-12-24-china-bank-enterprise-direct-link-ai-attacks.md) ⚠️ | `WEAPON` | **High** | B | ✅ |
+| `12-24` | [PaperCut says then-unpatched flaws in its NG and MF print servers were exploited with what it calls "complex AI generated multi-step attacks"; Anthropic's security lab detected the activity, and fixes for seven CVEs are out](2026-12-24-papercut-ai-generated-exploit-chain-zero-days.md) | `WEAPON` | **High** | A | ✅ |
+| `12-25` | [Clones of Bitget Wallet's AI agent skill on PyPI steal private keys and redirect Ethereum-type transfers; Bitget Wallet says its own systems were not breached](2026-12-25-bitget-wallet-skill-pypi-clones.md) | `SUPPLY` `CRED` | Medium | A | — |
+| `12-26` | [MCP servers from ByteDance's UI-TARS agent project run shell commands for anyone who can reach them (CVE-2026-81735, CVSS 10.0): VulnCheck lists the flaw as exploited, and the fix never reached npm](2026-12-26-ui-tars-mcp-servers-exploited-cve-2026-81735.md) | `MCP` `INFRA` | **High** | A | — |
 | `12-27` | [Singapore's police and Cyber Security Agency say AI attack frameworks, "particularly ARTEX", were used in the recent series of data breaches in Singapore; they do not say which breaches](2026-12-27-singapore-police-csa-artex-breaches.md) | `WEAPON` `EXFIL` | **High** | A | ✅ |
+| `12-27` | [An authorised test turns oh-my-pi's AI review bot against its own project through unmerged pull requests: first a push to main, then a planted note that the bot obeys in a CI change](2026-12-27-oh-my-pi-roboomp-review-bot-hijack.md) | `SUPPLY` `IPI` `CRED` | Medium | A | — |
+| `12-28` | [Rein Security says Amazon's Health AI assistant accepted its testers as admins because memories they had saved said so, and ran internal tools for them; Amazon says this is overstated and no other patient's data was reached](2026-12-28-amazon-health-ai-rein-security-memory-injection.md) ⚠️ | `IPI` | Medium | B | — |
 
 <sub>★ = `critical` · ⚠️ = disputed facts or attribution · real harm: ✅ confirmed victim / — none / · not applicable (policy and intelligence reports)</sub>
 <!-- END:summary -->

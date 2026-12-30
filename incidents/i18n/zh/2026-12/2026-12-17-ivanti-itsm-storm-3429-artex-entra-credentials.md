@@ -33,7 +33,7 @@ flowchart LR
 
 ## 详情
 
-**Ivanti 这边发生了什么。** Ivanti ITSM（原名 Neurons for ITSM）是一个云端服务台平台。据 CyberScoop、BleepingComputer 和 Nomios 转述的公告，首次可疑活动于 12 月 17 日出现在 Ivanti 的华盛顿（WAZ）区域。Ivanti 随后停用了 VPN、BIDS 和匿名用户服务；到 12 月 20 日，更多环境中出现可疑登录，最初来自香港、中国和新加坡，Ivanti 于 12 月 21 日暂停了全部 ITSM 云环境。其状态页在当天 03:22 UTC 开立该事件，到 12 月 23 日仍写着 Ivanti“已主动暂停 ITSM 服务”。12 月 27 日（19:33 UTC）的后续通知称“最初的服务中断仍在持续”，列出 13 个受影响环境，除 ITSM 外还包括 IT 资产管理（IT Asset Management）；Ivanti 表示今后会减少主动发布，有变化时请客户查看其知识库文章。据 The Hacker News 报道，独立的 FedRAMP 环境保持在线，未观察到影响。Ivanti 没有给出恢复日期；据 The Register 报道，Ivanti 称这次攻击的性质使其无法把客户切换到灾备基础设施。
+**Ivanti 这边发生了什么。** Ivanti ITSM（原名 Neurons for ITSM）是一个云端服务台平台。据 CyberScoop、BleepingComputer 和 Nomios 转述的公告，首次可疑活动于 12 月 17 日出现在 Ivanti 的华盛顿（WAZ）区域。Ivanti 随后停用了 VPN、BIDS 和匿名用户服务；到 12 月 20 日，更多环境中出现可疑登录，最初来自香港、中国和新加坡，Ivanti 于 12 月 21 日暂停了全部 ITSM 云环境。其状态页在当天 03:22 UTC 开立该事件，到 12 月 23 日仍写着 Ivanti“已主动暂停 ITSM 服务”。12 月 27 日（19:33 UTC）的后续通知称“最初的服务中断仍在持续”，列出 13 个受影响环境，除 ITSM 外还包括 IT 资产管理（IT Asset Management）；Ivanti 表示今后会减少主动发布，有变化时请客户查看其知识库文章。据 The Hacker News 报道，独立的 FedRAMP 环境保持在线，未观察到影响。Ivanti 没有给出恢复日期；据 The Register 报道，Ivanti 称这次攻击的性质使其无法把客户切换到灾备基础设施。客户之一威斯康星大学密尔沃基分校 12 月 23 日写道，“Ivanti confirmed that a rebuild of its core infrastructure is required”（Ivanti 确认需要重建其核心基础设施），12 月 28 日又称恢复和重建工作将延续到 2027 年 1 月，没有确定的日期。该校 12 月 28 日的条目还称，取证分析显示客户数据“has not been impacted”（未受影响），这与下文 Ivanti 所说的可能受影响和已确认的案例不一致。12 月 30 日，Ivanti 的状态页仍显示全部 13 个环境处于重大中断，没有提到重建。
 
 **被取走的是什么。** Ivanti 称，一个存放客户共享给 ITSM 的凭据的数据库遭到访问。The Hacker News 转载了要求客户轮换的凭据种类清单：Exchange 与 Microsoft Graph 客户端密钥、Entra ID 与 SSO 密钥、LDAP 与 SAML 材料、数据库密码、所连接产品的 API 密钥等。12 月 22 日 Ivanti 澄清，对所有商业版 ITSM 客户而言，这些凭据“应视为已泄露并应轮换”。Ivanti 没有说明攻击者如何访问到该数据库。
 
@@ -93,6 +93,7 @@ Obsidian Security 在其客户日志中记录到了同一时刻的活动。12 �
 | 10 | Ivanti Cloud Status：关于 ITSM 与 IT 资产管理服务中断的后续通知（2026-12-27 19:33 UTC；“最初的服务中断仍在持续”） | <https://status.ivanticloud.com/incidents/zjskqxlv6tcq> |
 | 11 | Obsidian Security：多个客户租户中针对 Ivanti 集成应用的可疑客户端密钥登录（2026-12-21；自有监测数据） | <https://www.obsidiansecurity.com/incident-watch/ivanti-integration-suspicious-client-secret-sign-ins-in-multiple-customer-tenants> |
 | 12 | The Hacker News：Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created（2026-12-23；FedRAMP 环境状态） | <https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html> |
+| 13 | 威斯康星大学密尔沃基分校：Ivanti Neurons 全球中断，客户通告（2026-12-23 和 2026-12-28 的条目，英文） | <https://uwm.edu/outages/list/ivanti-neurons-global-outage/> |
 
 ## 元数据
 

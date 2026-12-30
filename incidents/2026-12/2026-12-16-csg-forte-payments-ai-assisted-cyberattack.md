@@ -8,7 +8,7 @@ title_de: "CSG nimmt Abrechnungssysteme und die Zahlungsplattform CSG Forte nach
 title_fr: "CSG met hors ligne ses systèmes de facturation et de paiement CSG Forte après ce qu'elle pense être une « cyberattaque assistée par IA » ; paiements et factures perturbés pour des comtés, des services publics et des plateformes de loyers aux États-Unis"
 title_es: "CSG desconecta sus sistemas de facturación y de pagos CSG Forte tras lo que cree que fue un «ciberataque asistido por IA»; condados, empresas de servicios públicos y plataformas de alquiler de EE. UU. sufren cortes de pagos y facturación"
 date: 2026-12-16
-date_raw: "first CSG Forte status notice 2026-12-16 22:25 PST (2026-12-17 01:25 EST); the start of the intrusion itself is not disclosed. Security incident confirmed 2026-12-17; \"AI-assisted cyberattack\" statement 2026-12-18 18:00 EST; FBI involvement 2026-12-19; services returning in stages from the afternoon of 2026-12-20; latest CSG update read 2026-12-27 18:45 EST"
+date_raw: "first CSG Forte status notice 2026-12-16 22:25 PST (2026-12-17 01:25 EST); the start of the intrusion itself is not disclosed. Security incident confirmed 2026-12-17; \"AI-assisted cyberattack\" statement 2026-12-18 18:00 EST; FBI involvement 2026-12-19; services returning in stages from the afternoon of 2026-12-20; latest CSG update read 2026-12-29 17:45 EST"
 date_precision: day
 
 kind: incident
@@ -43,7 +43,7 @@ summary_es: |
 
 sources:
   - url: https://www.csgi.com/csg-service-update
-    label: "CSG: Service Disruption Incident Updates (page shows only the latest update; read in the 2026-12-22 17:15 EST and 2026-12-27 18:45 EST versions)"
+    label: "CSG: Service Disruption Incident Updates (page shows only the latest update; read in the 2026-12-22 17:15 EST, 2026-12-27 18:45 EST and 2026-12-29 17:45 EST versions)"
   - url: https://web.archive.org/web/20261220074302/https://www.csgi.com/csg-service-update
     label: "CSG: the 2026-12-19 18:30 EST update on FBI involvement (Wayback Machine copy)"
   - url: https://status.forte.net/
@@ -101,7 +101,7 @@ flowchart LR
 
 ## Details
 
-**Timeline.** CSG Forte, the payment platform owned by CSG, posted its first notice at 22:25 Pacific time on 16 December (01:25 Eastern on 17 December), saying it was aware of "an issue that may affect the availability or performance of some services". On the afternoon of 17 December it said it was "actively responding to a security incident", had brought in outside cybersecurity firms and would restore services in phases only after security checks. At 18:00 Eastern on 18 December the parent company published the "AI-assisted" statement on its own update page. At 18:30 Eastern on 19 December it added that it was "collaborating with the FBI and other federal authorities in response to the cyberattack". On 20 December it said services had begun coming back in stages that afternoon. Its update of 17:15 Eastern on 22 December says recovery continues, that timing varies by customer and platform, and that "this incident did not affect all CSG customers". The update of 18:45 Eastern on 27 December repeats those points, expects to bring additional customers back in the week ahead, and mentions neither AI nor data.
+**Timeline.** CSG Forte, the payment platform owned by CSG, posted its first notice at 22:25 Pacific time on 16 December (01:25 Eastern on 17 December), saying it was aware of "an issue that may affect the availability or performance of some services". On the afternoon of 17 December it said it was "actively responding to a security incident", had brought in outside cybersecurity firms and would restore services in phases only after security checks. At 18:00 Eastern on 18 December the parent company published the "AI-assisted" statement on its own update page. At 18:30 Eastern on 19 December it added that it was "collaborating with the FBI and other federal authorities in response to the cyberattack". On 20 December it said services had begun coming back in stages that afternoon. Its update of 17:15 Eastern on 22 December says recovery continues, that timing varies by customer and platform, and that "this incident did not affect all CSG customers". The update of 18:45 Eastern on 27 December repeats those points, expects to bring additional customers back in the week ahead, and mentions neither AI nor data. The update of 17:45 Eastern on 29 December speaks of "additional customers being brought back online each day", again without a word on AI or data; on 30 December the same 7 of 30 Forte components were still degraded.
 
 **The "AI-assisted" statement.** As quoted by ForeThreat, the 18 December text reads: "CSG was recently the subject of what we believe to be a sophisticated, AI-assisted cyberattack. Given the nature and speed of the attack, we made the difficult decision to immediately take our systems offline to protect the interests of our customers and their customers." On data it says: "We are still assessing the nature, scope and potential impact of the incident and are not in a position to draw conclusions around potential impact on data at this time." Village News, a local paper in California, quotes the same key phrase and time in an update of 19 December. DysruptionHub, which logged CSG's statement page on 19 December, records that CSG described "what it believed was an AI-assisted cyberattack" and did not explain how it assessed AI involvement. Cord Cutters News reports it more strongly, as "an AI-powered cyberattack"; CSG's own wording is a belief and says "assisted". CSG's page keeps only its latest update; the archived copies checked, from 20 and 21 December, no longer contain the statement.
 
@@ -121,7 +121,7 @@ flowchart LR
 
 | # | Source | Link |
 |---|---|---|
-| 1 | CSG: Service Disruption Incident Updates (page shows only the latest update; read in the 2026-12-22 17:15 EST and 2026-12-27 18:45 EST versions) | <https://www.csgi.com/csg-service-update> |
+| 1 | CSG: Service Disruption Incident Updates (page shows only the latest update; read in the 2026-12-22 17:15 EST, 2026-12-27 18:45 EST and 2026-12-29 17:45 EST versions) | <https://www.csgi.com/csg-service-update> |
 | 2 | CSG: the 2026-12-19 18:30 EST update on FBI involvement (Wayback Machine copy) | <https://web.archive.org/web/20261220074302/https://www.csgi.com/csg-service-update> |
 | 3 | CSG Forte status page: "Forte Degraded Performance" (from 2026-12-16 22:25 PST) | <https://status.forte.net/> |
 | 4 | Village News (updated 2026-12-19; quotes the 18 December statement) | <https://www.villagenews.com/story/2026/12/17/news/security-incident-at-major-payment-vendor-disrupts-isp-billing-equipment-activations-and-online-portals/83438.html> |
@@ -139,7 +139,7 @@ flowchart LR
 
 | Field | Value |
 |---|---|
-| Date | `2026-12-16` (raw: first CSG Forte status notice 2026-12-16 22:25 PST (2026-12-17 01:25 EST); the start of the intrusion itself is not disclosed. Security incident confirmed 2026-12-17; "AI-assisted cyberattack" statement 2026-12-18 18:00 EST; FBI involvement 2026-12-19; services returning in stages from the afternoon of 2026-12-20; latest CSG update read 2026-12-27 18:45 EST, precision `day`) |
+| Date | `2026-12-16` (raw: first CSG Forte status notice 2026-12-16 22:25 PST (2026-12-17 01:25 EST); the start of the intrusion itself is not disclosed. Security incident confirmed 2026-12-17; "AI-assisted cyberattack" statement 2026-12-18 18:00 EST; FBI involvement 2026-12-19; services returning in stages from the afternoon of 2026-12-20; latest CSG update read 2026-12-29 17:45 EST, precision `day`) |
 | Kind | Real incident `incident` |
 | Type | [`WEAPON`](../../taxonomy/types.md#weapon) |
 | Severity | **High** `high` |

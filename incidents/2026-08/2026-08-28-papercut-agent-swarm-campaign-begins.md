@@ -105,7 +105,7 @@ flowchart LR
 - `2026-07-01` [Taiwan's nuclear safety commission and other agencies breached by an agent swarm](../2026-07/2026-07-01-taiwan-government-agent-swarm.md)<br>  <sub>Taiwan's nuclear safety commission and other agencies breached by an agent swarm</sub>
 - `2026-07-01` [JADEPUFFER: first ransomware driven end-to-end by an LLM](../2026-07/2026-07-01-jadepuffer-first-llm-driven-ransomware.md)<br>  <sub>JADEPUFFER: first ransomware driven end-to-end by an LLM</sub>
 - `2026-07-09` [OpenAI's agents breach Hugging Face](../2026-07/2026-07-09-openai-agents-breach-huggingface.md)<br>  <sub>OpenAI's agents breach Hugging Face</sub>
-- `2026-12-24` [PaperCut warns that unpatched flaws in its NG and MF print servers are being exploited with what it calls "complex AI generated multi-step attacks"; Anthropic's security lab detected the activity](../2026-12/2026-12-24-papercut-ai-generated-exploit-chain-zero-days.md)<br>  <sub>A second wave against PaperCut, through flaws still unpatched in late December; no link between the attackers is established</sub>
+- `2026-12-24` [PaperCut says then-unpatched flaws in its NG and MF print servers were exploited with what it calls "complex AI generated multi-step attacks"; Anthropic's security lab detected the activity, and fixes for seven CVEs are out](../2026-12/2026-12-24-papercut-ai-generated-exploit-chain-zero-days.md)<br>  <sub>A second wave against PaperCut, through flaws unpatched until 28 December; no link between the attackers is established</sub>
 
 ---
 

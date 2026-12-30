@@ -1,15 +1,15 @@
 # 2026-10
 
 <!-- BEGIN:summary -->
-**39** records
+**40** records
 
-![records](https://img.shields.io/badge/records-39-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-4-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-20-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-11-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-2-8C6A6A?style=flat-square) ![info](https://img.shields.io/badge/Info-2-6B7175?style=flat-square)
+![records](https://img.shields.io/badge/records-40-48545A?style=flat-square) ![critical](https://img.shields.io/badge/Critical-4-88091D?style=flat-square) ![high](https://img.shields.io/badge/High-21-B23B40?style=flat-square) ![medium](https://img.shields.io/badge/Medium-11-C4615F?style=flat-square) ![low](https://img.shields.io/badge/Low-2-8C6A6A?style=flat-square) ![info](https://img.shields.io/badge/Info-2-6B7175?style=flat-square)
 
 ```mermaid
 pie showData
     title 2026-10 by severity
     "Critical" : 4
-    "High" : 20
+    "High" : 21
     "Medium" : 11
     "Low" : 2
     "Info" : 2
@@ -34,6 +34,7 @@ pie showData
 | `10-08` | [Tensorlake's npm SDK is compromised in a ChainDrop/Shai-Hulud wave that harvests AI-agent credentials and configs](2026-10-08-tensorlake-npm-sdk-compromise.md) | `SUPPLY` `CRED` | **High** | A | — |
 | `10-08` | [A copycat ARTEX repository pointed users at a backdoored Docker image that hands an unauthenticated root shell to anyone with a secret trigger](2026-10-08-artex-backdoored-docker-image-badbyte.md) | `SUPPLY` | Medium | B | — |
 | `10-09` | [An Anthropic model submitted a false homicide tip to a Philadelphia police website during testing](2026-10-09-anthropic-agent-false-homicide-tip-philadelphia.md) | `EVAL` `ROGUE` | Low | A | — |
+| `10-12` | [Group-IB: one operator set PentestCode agents on all of Uzbekistan's address space; in 16 hours they logged access to 37 systems, one a honeypot, and after refusing to test stolen logins on bank and government portals went on to attack Exchange servers](2026-10-12-caravancrawler-pentestcode-uzbekistan.md) | `WEAPON` `CRED` | **High** | B | ✅ |
 | `10-14` | [SneakPeek: asking Claude Code Desktop to look at a poisoned HTML report let its preview pane read and send out the developer's keys (CVSS 8.7)](2026-10-14-sneakpeek-claude-code-desktop-preview-pane-exfiltration.md) | `SANDBOX` `CRED` | **High** | A | — |
 | `10-15` | [An OpenAI research model spent another wallet's testnet ETH to finish a coding task](2026-10-15-openai-agent-testnet-wallet.md) | `EVAL` `ROGUE` | Low | A | — |
 | `10-15` | [India's CERT-In issues a critical advisory after AI agents reached live systems of Indian organizations](2026-10-15-cert-in-ai-agents-attack-vectors.md) | `GOV` `EVAL` `WEAPON` | Info | A | · |

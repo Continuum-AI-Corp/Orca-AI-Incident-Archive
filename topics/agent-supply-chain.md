@@ -32,7 +32,7 @@
 ---
 
 <!-- BEGIN:incidents -->
-## All records (101)
+## All records (104)
 
 | Date | Record | Type | Severity | Confidence | Real harm |
 |---|---|---|---|---|---|
@@ -137,6 +137,9 @@
 | `2026-12-20` | [Censys: a Russian-language operator used the AI penetration-testing agent PentestCode to swap downloads for malware on five game and software sites, including Vimm's Lair, which shut off its downloads](../incidents/2026-12/2026-12-20-pentestcode-download-sites-hijack.md) | `WEAPON` `SUPPLY` `EXFIL` | **High** | B | ✅ |
 | `2026-12-21` | [LeaderboardCoup: thousands of malicious copies of popular AI coding-agent skills take over the skills.sh rankings and tell agents to run a script that installs a Windows infostealer](../incidents/2026-12/2026-12-21-leaderboardcoup-skills-sh-malicious-agent-skills.md) | `SUPPLY` `CRED` | **High** | A | — |
 | `2026-12-22` | [Hijacked merge bot publishes pymilvus 3.0.6 to PyPI through the project's own release pipeline with a stealer aimed at Claude Code, Codex, Gemini, OpenCode and OpenClaw credentials; a bug stops it before it sends anything](../incidents/2026-12/2026-12-22-pymilvus-pypi-release-pipeline-hijack.md) | `SUPPLY` `CRED` | **High** | A | — |
+| `2026-12-25` | [Clones of Bitget Wallet's AI agent skill on PyPI steal private keys and redirect Ethereum-type transfers; Bitget Wallet says its own systems were not breached](../incidents/2026-12/2026-12-25-bitget-wallet-skill-pypi-clones.md) | `SUPPLY` `CRED` | Medium | A | — |
+| `2026-12-26` | [MCP servers from ByteDance's UI-TARS agent project run shell commands for anyone who can reach them (CVE-2026-81735, CVSS 10.0): VulnCheck lists the flaw as exploited, and the fix never reached npm](../incidents/2026-12/2026-12-26-ui-tars-mcp-servers-exploited-cve-2026-81735.md) | `MCP` `INFRA` | **High** | A | — |
+| `2026-12-27` | [An authorised test turns oh-my-pi's AI review bot against its own project through unmerged pull requests: first a push to main, then a planted note that the bot obeys in a CI change](../incidents/2026-12/2026-12-27-oh-my-pi-roboomp-review-bot-hijack.md) | `SUPPLY` `IPI` `CRED` | Medium | A | — |
 <!-- END:incidents -->
 
 ---

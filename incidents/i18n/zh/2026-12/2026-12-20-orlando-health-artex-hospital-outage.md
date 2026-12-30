@@ -39,7 +39,7 @@ flowchart LR
 
 **规模。** The Next Web 和 Chief Healthcare Executive 给出的数字是 28 家医院和 15 家独立急诊室；Cybersecurity Dive 写的是“二十多家医院”、15 家独立急诊室和 145 家门诊诊所。这些数字指整个集团。Cybersecurity Dive 指出，Orlando Health 没有说明是否所有院区都受影响。
 
-**恢复。** 12 月 23 日，集团称威胁已“得到显著控制”，系统恢复可能需要“几天到几周”；12 月 25 日它仍说在“控制 Artex 威胁”方面取得进展。MyChart 于 12 月 24 日恢复，但只能查看部分健康信息，不能预约、付账单或续配处方。Epic 提供了 400 台 Chromebook，员工需要多次重置密码。12 月 26 日，集团写道：“Based on our investigation to date, we believe the incident is contained”（根据迄今的调查，我们相信事件已得到控制），并称顾问仍需出具系统“健康证明”。12 月 27 日，它计划当晚开始把住院患者名册重新载入 Epic，然后在一处院区测试系统。
+**恢复。** 12 月 23 日，集团称威胁已“得到显著控制”，系统恢复可能需要“几天到几周”；12 月 25 日它仍说在“控制 Artex 威胁”方面取得进展。MyChart 于 12 月 24 日恢复，但只能查看部分健康信息，不能预约、付账单或续配处方。Epic 提供了 400 台 Chromebook，员工需要多次重置密码。12 月 26 日，集团写道：“Based on our investigation to date, we believe the incident is contained”（根据迄今的调查，我们相信事件已得到控制），并称顾问仍需出具系统“健康证明”。12 月 27 日，它计划当晚开始把住院患者名册重新载入 Epic，然后在一处院区测试系统。到 12 月 28 日，五家医院的名册核对已经完成。12 月 29 日，集团预计当天中午前全部完成，并称将从周四（12 月 31 日）上午开始让整个机构恢复使用 Epic，自称这是“an aggressive schedule”（一个很紧的时间表）；两次更新都没有提到数据是否被访问。
 
 **诉讼与更早的勒索说法。** 12 月 23 日提起的两起拟议集体诉讼称，名为 Vortex 的勒索软件与数据勒索团伙于 11 月 19 日在其泄露网站上列出 Orlando Health，并声称掌握 10.91 GB、超过 21,000 个文件的数据（WKMG）。那是系统中断前一个月。Orlando Health 没有证实这一说法，发言人告诉 WKMG 无法就相关问题提供协助。The Next Web 没有找到把 Vortex 与 12 月攻击联系起来的公开证据。本条只把它记为指控，不作为分类依据。第三起诉讼由一名护士提起，她称理赔人员在系统中断期间联系不上医院，自己因此失去了伤残津贴（The Next Web 援引《奥兰多哨兵报》）。
 
@@ -51,7 +51,7 @@ flowchart LR
 
 | # | 来源 | 链接 |
 |---|---|---|
-| 1 | Orlando Health：网络事件更新与常见问题（2026-12-23 至 2026-12-27 的更新；通过 2026-12-28 抓取的文本副本阅读） | <https://www.orlandohealth.com/updates> |
+| 1 | Orlando Health：网络事件更新与常见问题（2026-12-23 至 2026-12-29 的更新；通过 2026-12-28 和 2026-12-30 抓取的文本副本阅读） | <https://www.orlandohealth.com/updates> |
 | 2 | BleepingComputer（2026-12-26） | <https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/> |
 | 3 | The Next Web（通过 Wayback Machine 2026-12-28 的存档阅读） | <https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals> |
 | 4 | WKMG News 6：两起涉及更早窃取数据说法的诉讼，以及 ARTEX 声明（2026-12-24） | <https://www.clickorlando.com/news/local/2026/12/24/before-orlando-health-cyber-event-extortion-group-executed-data-breach-lawsuit-says/> |
